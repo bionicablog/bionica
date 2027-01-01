@@ -728,6 +728,11 @@ img { display: block; }
   line-height: 1.7;
 }
 
+#aContent a {
+  color: var(--forest); text-decoration: underline;
+  text-underline-offset: 3px; overflow-wrap: anywhere;
+}
+
 /* CTA inline artículo */
 .inline-cta {
   background: var(--forest);

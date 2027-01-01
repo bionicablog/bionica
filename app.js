@@ -133,7 +133,7 @@ Si hay patología concreta —Parkinson, hemiplejía, artrosis avanzada— la el
     id: 3,
     cat: 'deporte',
     title: 'Pronación al correr: cuándo es normal y cuándo es un problema',
-    excerpt: 'La pronación tiene mala fama, pero en realidad es un movimiento natural y necesario. El problema no es pronar: es pronar en exceso o de forma asimétrica. Te explicamos la diferencia y cuándo actuar.',
+    excerpt: 'La pronación tiene mala fama, pero es un movimiento natural del pie. Te explico por qué una etiqueta no describe toda tu pisada y qué se puede observar en un estudio.',
     date: '1 mar 2025',
     readTime: '7 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
@@ -142,30 +142,38 @@ Si hay patología concreta —Parkinson, hemiplejía, artrosis avanzada— la el
 
 ## Qué es la pronación
 
-La pronación es la rotación interna del pie que ocurre de forma natural cuando el talón contacta con el suelo. El arco se aplana ligeramente, el tobillo gira hacia dentro y la pierna rota internamente. Es un mecanismo de absorción de impacto fundamental: sin pronación, cada paso transmitiría toda la energía del choque directamente hacia arriba.
+La pronación es un movimiento natural que combina varios giros del pie después de que el talón contacte con el suelo. El arco baja ligeramente, el talón se inclina hacia dentro y la pierna acompaña el giro. Ayuda al pie a adaptarse al suelo y a repartir la carga.
 
-## Pronación normal vs. hiperpronación
+## La pisada cambia dentro del mismo paso
 
-La **pronación neutra** implica una rotación de unos 4-6 grados. Es perfectamente funcional y no necesita corrección.
+Una persona puede entrar en pronación y despegar en supinación. También puede haber diferencias entre un paso y el siguiente, o entre un pie y el otro. Por eso «pronador» o «supinador» se queda corto si solo describe una fase.
 
-La **hiperpronación** ocurre cuando el pie rota más de lo necesario —habitualmente más de 10 grados— y no recupera la posición neutra de forma eficiente. El talón cae hacia dentro, el arco colapsa y la rodilla tiende a girar hacia adentro. Con el tiempo, esto genera tensiones repetitivas en tendones, fascia plantar y rodilla.
+Se habla de **hiperpronación** cuando ese movimiento parece mayor o más prolongado de lo esperado. No hay un número de grados que, por sí solo, separe una pisada sana de una que da problemas.
 
-> El problema no es cuánto pronas, sino si tu sistema muscular puede controlar ese movimiento.
+> Pronar no es una lesión. Lo que importa es cómo te mueves, qué notas y si algo ha cambiado.
 
-## Hiperpronación: síntomas habituales
+## Qué conviene contar en la consulta
 
-- Desgaste excesivo en la zona interna del talón de la zapatilla
-- Dolor en la cara interna de la rodilla (síndrome de la cintilla)
-- Fascitis plantar recurrente
-- Molestias en el arco interno del pie
+- Dónde te molesta y desde cuándo
+- En qué momento de la carrera aparece
+- Si has cambiado de zapatillas, de terreno o de volumen de entrenamiento
+- Si el desgaste de una zapatilla es muy distinto al de la otra
+
+El desgaste da pistas sobre el apoyo, pero no demuestra la causa de un dolor. Y una aclaración: la molestia de la cintilla iliotibial se nota en la **cara externa** de la rodilla, no en la interna. Lo cuento en [Rodilla del corredor](/bionica/rodilla-del-corredor-por-que-aparece-y-como-prevenirla-de).
 
 ## Las zapatillas de control no siempre son la solución
 
-La industria del running lleva años vendiendo zapatillas de "control de movimiento" como respuesta automática a la hiperpronación. Sin embargo, la evidencia científica actual muestra que la zapatilla correcta depende de muchos factores: peso, patrón de pisada, historial de lesiones y estructura del pie. Comprar por categoría sin análisis previo puede agravar el problema.
+Durante años se han vendido zapatillas de «control de movimiento» como respuesta automática a la pronación. Una categoría en la caja no basta para elegir: cuentan el ajuste, la comodidad, tu actividad y cómo toleras el cambio.
 
 ## Qué tiene de valor un análisis de pisada real
 
-Un análisis en plataforma de presiones registra la distribución de carga en cada fase del paso, la simetría entre ambos pies y el tiempo de contacto. Con esos datos es posible determinar si la hiperpronación necesita corrección y qué tipo: plantilla, calzado, ejercicio o una combinación de los tres.`
+Si quieres saber cómo apoyas, para esa valoración utilizo calzado neutro y me baso en los datos del estudio. La plataforma registra el reparto de presiones y la secuencia del paso, y permite comparar un pie con el otro.
+
+Con eso puedo describir el apoyo y la marcha. Si hay dolor o hace falta un tratamiento, esos datos acompañan la valoración del facultativo, pero no la sustituyen.
+
+## Fuentes
+
+- [AAOS: síndrome de la cintilla iliotibial](https://orthoinfo.aaos.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/) (en inglés)`
   },
 
   /* ── 4. MOVILIDAD ── */
@@ -269,7 +277,7 @@ Una plantilla ortopédica personalizada cuesta más que una de serie. Pero compa
     id: 6,
     cat: 'dolor',
     title: 'Dolor lumbar: qué lo causa realmente y cuándo preocuparse',
-    excerpt: 'El 80% de la población sufrirá lumbalgia en algún momento de su vida. La mayoría de los casos se resuelven solos, pero hay señales que indican que necesitas una valoración urgente. Aprende a distinguirlas.',
+    excerpt: 'La mayoría de los dolores lumbares mejoran en unas semanas, pero hay señales que necesitan atención urgente. Aprende a distinguirlas y a saber qué puedes esperar de la ortopedia.',
     date: '5 abr 2025',
     readTime: '7 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
@@ -280,7 +288,7 @@ Una plantilla ortopédica personalizada cuesta más que una de serie. Pero compa
 
 La columna lumbar soporta el peso de todo el tronco, media entre la movilidad del torso y la estabilidad de la pelvis, y aloja raíces nerviosas que inervan piernas y pies. Es una zona sometida a una tensión constante y multidireccional. Los tejidos que pueden ser fuente de dolor son muy variados: músculos, ligamentos, discos intervertebrales, articulaciones facetarias y nervios.
 
-> La mayoría de las lumbalgias agudas —más del 90%— son de origen mecánico: tensión muscular o sobrecarga postural sin daño estructural relevante.
+> La mayoría de los dolores lumbares mejoran en unas semanas. Lo importante es reconocer los pocos casos que no pueden esperar.
 
 ## Los tres tipos principales
 
@@ -290,22 +298,43 @@ La columna lumbar soporta el peso de todo el tronco, media entre la movilidad de
 
 **Lumbalgia inflamatoria**: de origen reumático o autoinmune. Empeora con el reposo y mejora con la actividad. Suele aparecer antes de los 40 años y necesita diagnóstico médico específico.
 
-## Señales de alerta que requieren atención urgente
+## Cuándo acudir a urgencias
 
-- Dolor que aparece sin causa aparente en personas mayores (posible origen vertebral)
-- Dolor nocturno intenso que no mejora con ninguna postura
-- Pérdida de fuerza o sensibilidad en piernas
-- Problemas de control de esfínteres
-- Fiebre asociada al dolor de espalda
-- Antecedentes de cáncer
+Llama al **112** o acude a urgencias si tienes dolor de espalda o ciática y aparece alguno de estos cambios:
+
+- Dificultad nueva para empezar a orinar, no poder orinar o no controlar la orina
+- No notar que necesitas ir al baño o no controlar las heces
+- Pérdida de sensibilidad en los genitales, alrededor del ano o en la zona que apoyas al sentarte
+- Debilidad o adormecimiento en las dos piernas, si es importante o va a más
+- Ciática en las dos piernas a la vez
+- Dolor que empieza tras un accidente grave, o acompañado de dolor en el pecho
+
+No esperes a una cita ni a que se pase solo: pueden ser signos de una compresión nerviosa grave.
+
+## Cuándo pedir valoración médica pronto
+
+- Fiebre, escalofríos o malestar general junto al dolor de espalda. Si el dolor es intenso y empeora deprisa, consulta el mismo día
+- Dolor que no mejora al descansar o empeora por la noche
+- Pérdida de peso sin buscarla o antecedentes de cáncer
+- Dolor sin causa aparente en una persona mayor
+- Pérdida de fuerza o de sensibilidad en una pierna
+- Dolor que no mejora tras unas semanas
 
 ## Qué puede hacer la ortopedia
 
-En muchos casos de lumbalgia mecánica recurrente, el origen está en un patrón de pisada alterado que genera compensaciones en cadena ascendente. Una valoración biomecánica completa puede identificar si el problema empieza en el pie y si una corrección ortopédica ayudaría a descargar la columna.
+Aquí conviene ser claro: una plantilla no es un tratamiento para el dolor lumbar. La guía británica NICE recomienda no ofrecer plantillas ni fajas para tratar la lumbalgia, con o sin ciática.
+
+Un estudio de la pisada sirve para describir cómo apoyas y cómo caminas. No dice por qué te duele la espalda. Si además tienes una molestia en el pie o una prescripción del facultativo, esos datos pueden ayudar a adaptar la pieza, pero la causa del dolor lumbar la valora el facultativo.
 
 ## Lo que sabemos con evidencia
 
-El reposo absoluto en cama está contraindicado. La actividad moderada adaptada acelera la recuperación. El ejercicio de fortalecimiento del core es el tratamiento conservador con más evidencia a largo plazo.`
+Mantenerte activo, dentro de lo que el dolor te permita, suele ayudar más que quedarte en cama. El ejercicio forma parte de las recomendaciones para la lumbalgia, y el tipo se elige según tus necesidades y tu capacidad. Si no sabes por dónde empezar, pregunta a tu facultativo o a fisioterapia.
+
+## Fuentes
+
+- [NHS: dolor de espalda](https://www.nhs.uk/conditions/back-pain/) (en inglés)
+- [NHS: ciática y signos de alarma](https://www.nhs.uk/conditions/Sciatica/) (en inglés)
+- [NICE NG59: lumbalgia y ciática](https://www.nice.org.uk/guidance/ng59/chapter/Recommendations) (en inglés)`
   },
 
   /* ── 7. MOVILIDAD ── */
@@ -318,7 +347,9 @@ El reposo absoluto en cama está contraindicado. La actividad moderada adaptada 
     readTime: '8 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['silla de ruedas', 'movilidad reducida', 'ortopedia', 'adaptación'],
-    content: `La silla de ruedas es, para muchas personas, una extensión de su cuerpo. Una elección incorrecta no solo genera incomodidad: puede causar úlceras por presión, lesiones en hombros por autopropulsión incorrecta o un deterioro progresivo de la postura. Merece la misma atención que cualquier otro producto ortopédico personalizado.
+    content: `La silla de ruedas es, para muchas personas, parte de su forma de moverse y de vivir. Una silla mal elegida puede resultar incómoda, favorecer lesiones por presión o hacer más difícil impulsarse. Merece una prueba con calma.
+
+Aquí explico los tipos y las medidas de la silla. Para la prueba y los fallos más comunes, sigue con [qué errores evitar al elegir una silla manual](/bionica/silla-de-ruedas-manual-como-elegir-la-correcta-y-que).
 
 ## Tipos de sillas de ruedas manuales
 
@@ -328,26 +359,33 @@ El reposo absoluto en cama está contraindicado. La actividad moderada adaptada 
 
 **De ruedas inclinadas (camber)**: las ruedas traseras están inclinadas hacia fuera. Mayor estabilidad lateral y mejor transferencia de fuerza en autopropulsión. Habitual en sillas de usuarios activos.
 
-**Ultraligeras**: chasis de aluminio o carbono. Fundamentales cuando el usuario va a propulsarse muchas horas al día. Reducen el riesgo de lesión por esfuerzo repetitivo en hombros.
+**Ultraligeras**: con chasis de materiales como el aluminio o el carbono. Interesan sobre todo cuando la persona se impulsa muchas horas al día, porque hay menos peso que mover.
 
 ## El dimensionamiento: lo más crítico
 
-> Una silla demasiado ancha provoca postura en cifosis y dificulta la autopropulsión. Una demasiado estrecha genera presiones laterales en caderas y muslos.
+> Una silla demasiado ancha puede dejar el cuerpo sin apoyo lateral y las ruedas lejos de las manos. Una demasiado estrecha aprieta en caderas y muslos.
 
 Los parámetros esenciales a medir:
 
-- **Anchura de asiento**: distancia entre trocánteres más 2-3 cm por cada lado
+- **Anchura de asiento**: como referencia aproximada de mi taller, la anchura de las caderas con la persona sentada más 2-3 cm de margen **en total**, no por cada lado. Ese margen tiene en cuenta la ropa de invierno
 - **Profundidad de asiento**: distancia desde el glúteo hasta la corva, menos 5 cm
 - **Altura de asiento**: debe permitir los pies apoyados en reposapiés con cadera y rodilla a 90°
 - **Altura de respaldo**: según necesidad de soporte de tronco
 
-## El rol del técnico ortopédico en la prescripción
+Son puntos de partida para elegir la silla de prueba. Un asiento a medida es otra cosa: ahí la holgura puede quedar casi a cero, según el apoyo que se busque.
 
-La prescripción de una silla de ruedas no es una compra estándar. Implica valoración de la función residual, del entorno habitual del usuario, del modo de transporte y de los objetivos de autonomía. Un técnico ortoprotésico puede acompañar ese proceso, recomendar accesorios específicos (cojines antiescaras, reposacabezas, soportes laterales) y realizar ajustes tras la entrega.
+## Quién prescribe y quién adapta
+
+La silla la prescribe el facultativo. En ortopedia se toman las medidas, se prueban las opciones y se ajusta conforme a esa indicación, teniendo en cuenta la casa, el transporte y lo que la persona quiere hacer. Los cojines, reposacabezas y soportes laterales también se eligen dentro de ese conjunto.
 
 ## Financiación y prestación ortoprotésica
 
-Las sillas de ruedas prescritas por un médico rehabilitador pueden estar cubiertas por la Seguridad Social dentro del catálogo de prestaciones ortoprotésicas. El importe varía según el modelo. Para usuarios con mayores necesidades, puede tramitarse una prestación complementaria a través de los servicios sociales de la comunidad autónoma.`
+En Andalucía, las sillas de ruedas forman parte de la prestación ortoprotésica del Servicio Andaluz de Salud, dentro de su Catálogo General. Hace falta la prescripción de un médico especialista del sistema público. Antes de comprar, pregunta qué modelo cubre tu prescripción y qué trámite corresponde, porque las condiciones pueden cambiar.
+
+## Fuentes
+
+- [OMS: guía sobre provisión de sillas de ruedas](https://www.who.int/publications/i/item/9789240074521/) (en inglés)
+- [Junta de Andalucía: prestación ortoprotésica](https://www.juntadeandalucia.es/temas/salud/derechos/ortoprotesica.html)`
   },
 
   /* ── 8. DEPORTE Y SALUD ── */
@@ -511,39 +549,49 @@ El calzado es igualmente crítico: ancho en la puntera, con suficiente altura en
     id: 12,
     cat: 'mayores',
     title: 'Artrosis de rodilla: qué es, qué no es, y cómo mejorar la calidad de vida',
-    excerpt: 'La artrosis de rodilla afecta a casi el 30% de los mayores de 60 años. Pero tenerla en la radiografía no significa estar condenado al dolor. Hay mucho margen para actuar, y no todo pasa por la cirugía.',
+    excerpt: 'Tener artrosis de rodilla en la radiografía no significa estar condenado al dolor. Te explico qué puede aportar la ortopedia, cuándo se plantea una plantilla y qué no se puede prometer.',
     date: '10 abr 2025',
     readTime: '8 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['artrosis', 'rodilla', 'personas mayores', 'ortesis'],
-    content: `La artrosis de rodilla —gonartrosís— es la degeneración progresiva del cartílago articular que protege los extremos de los huesos. Es la enfermedad reumática más prevalente en España, y la causa más frecuente de dolor crónico de rodilla en mayores de 50 años.
+    content: `La artrosis de rodilla, o gonartrosis, afecta al conjunto de la articulación: el cartílago, el hueso y los tejidos que la rodean. Es una causa frecuente de dolor y rigidez de rodilla, sobre todo con la edad.
 
 ## Lo que la artrosis ES y lo que NO ES
 
-La artrosis es una enfermedad degenerativa del cartílago, no una inflamación articular sistémica como la artritis reumatoide. El cartílago no tiene vascularización —no le llega sangre directamente— por lo que su capacidad de reparación es muy limitada. Una vez deteriorado, no se regenera.
+La artrosis no es lo mismo que la artritis reumatoide, que es una enfermedad inflamatoria del sistema inmunitario. En la artrosis puede haber momentos de hinchazón, pero el origen y el tratamiento son distintos.
 
 Pero —y esto es importante— **la imagen radiológica y el dolor no siempre correlacionan**. Hay personas con artrosis severa en la radiografía que tienen muy poco dolor, y personas con artrosis moderada que tienen gran limitación funcional. Lo que importa no es el grado radiológico sino el impacto en la vida diaria.
 
-## Factores que agravan la artrosis de rodilla
+## Factores que pueden influir
 
-- Sobrepeso: cada kilogramo extra multiplica la carga sobre la rodilla en marcha
-- Alineación en varo (piernas en "O") o valgo (piernas en "X"): concentra la presión en un compartimento
-- Debilidad del cuádriceps: el músculo es el principal estabilizador dinámico de la rodilla
-- Hiperpronación del pie: genera rotación interna de rodilla que aumenta el desgaste
+- El exceso de peso, porque aumenta la carga sobre la rodilla
+- La alineación de la pierna, en varo (piernas en «O») o en valgo (piernas en «X»)
+- La pérdida de fuerza, sobre todo en el cuádriceps
+- Lesiones u operaciones anteriores de la rodilla
+
+La forma de pisar es un dato más. Por sí sola no explica la artrosis ni dice cuánto va a doler.
 
 ## Lo que puede hacer la ortopedia técnica
 
-**Rodilleras funcionales**: en fases con dolor moderado-intenso, una ortesis de descarga puede redistribuir la carga hacia el compartimento menos afectado. No es solo inmovilización: hay rodilleras diseñadas específicamente para descargar el compartimento interno o externo según la localización de la artrosis.
+**Rodilleras funcionales**: hay modelos que sujetan y otros diseñados para descargar un lado de la rodilla. El facultativo indica el objetivo, y en ortopedia se comprueba que la rodillera ajuste y que puedas ponértela y usarla.
 
-**Plantillas con cuña de corrección**: en artrosis del compartimento interno con varo de rodilla, una cuña supinadora bajo el talón puede reducir el momento de varo y aliviar el dolor de forma significativa. Es una de las intervenciones conservadoras con más soporte en la literatura científica reciente.
+**Plantillas**: la plantilla ejecuta la prescripción del facultativo. Si busca una corrección o una descarga, ajusto la pieza para acercarme a ese objetivo y comparo los apoyos y la marcha con la plataforma durante la prueba. Lo que veo ahí es un cambio técnico en cómo apoyas. No demuestra que vaya a bajar el dolor.
 
-**Calzado con amortiguación**: una suela bien amortiguada reduce el impacto en cada paso. Parece obvio, pero muchas personas con artrosis siguen usando calzado completamente plano o de suela rígida.
+No hay una cuña que sirva para todas las rodillas con artrosis. La guía NICE recomienda no ofrecer de rutina plantillas, rodilleras ni otros soportes. Los reserva para casos con inestabilidad o una carga anómala, cuando el ejercicio no basta o no se puede hacer sin esa ayuda y se espera que mejore el movimiento y la función.
 
-> El ejercicio acuático y el fortalecimiento del cuádriceps tienen la evidencia más sólida para mejorar el dolor y la función en la artrosis de rodilla, incluso en grados avanzados.
+**Calzado**: busca un zapato estable, que sujete bien y te resulte cómodo al caminar. Si llevas plantilla, pruébalo con ella dentro.
+
+> El ejercicio adaptado a cada persona es la base del tratamiento de la artrosis, junto con el control del peso si hace falta. Al empezar puede molestar algo más; coméntalo para ajustar el programa.
 
 ## Cuándo plantearse la cirugía
 
-La prótesis total de rodilla es una de las cirugías con mejor relación beneficio-riesgo en ortopedia. Pero tiene indicaciones precisas: artrosis severa con limitación funcional importante que no responde al tratamiento conservador bien aplicado durante al menos 6-12 meses. No es el primer paso: es el último recurso cuando todo lo anterior ha fallado.`
+La prótesis se plantea cuando los síntomas limitan mucho la vida diaria y el tratamiento sin cirugía no es suficiente. No depende solo de la radiografía ni de la edad. El facultativo puede explicarte qué se espera mejorar, qué riesgos tiene y cómo es la recuperación.
+
+Si además te preocupa la cadera o el calzado diario, sigue con [Artrosis de cadera y rodilla](/bionica/artrosis-de-cadera-y-rodilla-como-el-calzado-y-las).
+
+## Fuentes
+
+- [NICE NG226: artrosis, recomendaciones](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations) (en inglés)`
   },
 
   /* ── 13. DEPORTE Y SALUD ── */
@@ -551,39 +599,48 @@ La prótesis total de rodilla es una de las cirugías con mejor relación benefi
     id: 13,
     cat: 'deporte',
     title: 'Tendinitis de Aquiles: la lesión que los deportistas ignoran hasta que no pueden ignorarla',
-    excerpt: 'El tendón de Aquiles es el más grueso y fuerte del cuerpo. Cuando se inflama, manda señales claras que a menudo se ignoran. Entender la diferencia entre tendinopatía y rotura puede salvar tu temporada.',
+    excerpt: 'El tendón de Aquiles suele avisar con molestias que van a más. Un chasquido con dolor brusco es otra cosa. Entender la diferencia entre una tendinopatía y una posible rotura te ayuda a saber cuándo acudir a urgencias.',
     date: '2 abr 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['tendón de Aquiles', 'tendinitis', 'running', 'deporte'],
-    content: `El tendón de Aquiles conecta el complejo muscular gemelo-sóleo con el hueso del talón. Transmite toda la fuerza que genera la musculatura posterior de la pierna hacia el suelo. En un corredor de fondo, ese tendón soporta entre 4 y 8 veces el peso corporal en cada zancada. Su resistencia es enorme. Su tolerancia al error de carga, no tanto.
+    content: `El tendón de Aquiles conecta los músculos de la pantorrilla con el hueso del talón y transmite su fuerza al suelo. Al correr soporta una carga muy superior al peso del cuerpo en cada zancada. Aguanta mucho, pero lleva mal los cambios bruscos de carga.
+
+## Si has notado un chasquido, acude a urgencias
+
+> Si notas de golpe un chasquido, un tirón o la sensación de que te han dado una patada detrás de la pierna, y después te cuesta mucho caminar, impulsarte o ponerte de puntillas, acude a urgencias. El tendón puede estar roto.
+
+El dolor puede bajar o incluso desaparecer al rato, así que no lo uses para descartar una rotura. Lo que sigue trata de otra situación: las molestias que aparecen poco a poco.
 
 ## Tendinopatía vs. tendinitis: una distinción importante
 
 Técnicamente, el término "tendinitis" implica inflamación activa. Las investigaciones recientes sugieren que en la mayoría de los casos crónicos no hay inflamación real, sino un proceso degenerativo del colágeno del tendón sin respuesta inflamatoria clásica. Por eso se prefiere el término "tendinopatía".
 
-La distinción importa porque el tratamiento es diferente: el hielo y los antiinflamatorios —útiles en la fase aguda— tienen poco efecto en la tendinopatía crónica, donde lo que funciona es la carga progresiva controlada.
+La distinción importa porque en las molestias de larga duración el trabajo suele centrarse en recuperar la tolerancia del tendón con carga progresiva, guiada por un profesional.
 
 ## Las dos zonas de afectación
 
 **Tendinopatía del cuerpo del tendón**: dolor 2-6 cm por encima del talón, en la zona central del tendón. Es la más frecuente en corredores. Se relaciona con sobrecarga mecánica acumulada.
 
-**Tendinopatía de inserción**: dolor justo en el punto donde el tendón se inserta en el talón. Más difícil de tratar. Se agrava con el estiramiento pasivo y con calzado de tacón bajo. Contraindicado el típico estiramiento de puntillas sobre un escalón.
+**Tendinopatía de inserción**: dolor justo en el punto donde el tendón se une al talón. Puede molestar más con el roce del calzado o al llevar el tobillo muy arriba, por ejemplo al bajar el talón por debajo de un escalón. Coméntalo antes de hacer ese ejercicio.
 
-## Señales de alerta que obligan a parar
+## Señales para parar y consultar
 
 - Dolor en reposo o nocturno
 - Engrosamiento visible del tendón
 - Crujidos o sensación de crepitación al mover el pie
 - Dolor que no cede con el calentamiento, sino que aumenta
 
-> Una rotura parcial o completa del tendón de Aquiles requiere tratamiento urgente. Si notas un "chasquido" en el talón seguido de imposibilidad para ponerte de puntillas, acude a urgencias.
+## El tratamiento: carga progresiva y paciencia
 
-## Tratamiento: la carga excéntrica como protagonista
+Los ejercicios de carga progresiva, como los excéntricos, se utilizan mucho en la tendinopatía del cuerpo del tendón. Piden semanas de constancia y deben adaptarse a la zona que duele y a tu actividad. El programa lo marca el facultativo o fisioterapia.
 
-El programa de ejercicios excéntricos (contracciones musculares durante el alargamiento del tendón) es el tratamiento con más evidencia en tendinopatía del cuerpo del tendón. El protocolo Alfredson —descenso de talón en escalón— ha demostrado buenos resultados aunque requiere constancia de 12 semanas.
+En ortopedia podemos adaptar una talonera o una plantilla si está indicada, comprobar cómo ajusta en el calzado y observar cómo caminas con ella. Es un apoyo, no sustituye el trabajo de carga.
 
-El papel de la ortopedia en este proceso incluye el uso de un tacón en el calzado para reducir la tensión sobre el tendón durante la fase aguda, y la corrección de la hiperpronación si está presente como factor contribuyente.`
+## Fuentes
+
+- [Cambridge University Hospitals: rotura del tendón de Aquiles](https://www.cuh.nhs.uk/patient-information/achilles-tendon-rupture-management-and-rehabilitation/) (en inglés)
+- [NHS: tendinitis](https://www.nhs.uk/conditions/tendonitis/) (en inglés)`
   },
 
   /* ── 14. MOVILIDAD ── */
@@ -833,41 +890,49 @@ El técnico ortoprotésico no trabaja solo. En el contexto del ictus, la relaci�
   {
     id: 20,
     cat: 'deporte',
-    title: 'Biomecánica del ciclismo: por qué el ajuste de la bici puede prevenir lesiones',
-    excerpt: 'La mayoría de las lesiones en ciclismo son por sobreuso, no por accidente. Y la mayoría del sobreuso tiene su origen en una posición incorrecta sobre la bicicleta. Un ajuste biomecánico adecuado cambia completamente el panorama.',
+    title: 'Biomecánica del ciclismo: qué se mira al ajustar la bici',
+    excerpt: 'En la bici se repite el mismo gesto miles de veces. Te explico qué se mira en el sillín, el manillar y los tacos, y por qué una molestia no siempre se debe a una sola medida.',
     date: '10 abr 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['ciclismo', 'biomecánica', 'bike fitting', 'lesión'],
-    content: `El ciclismo es un deporte de movimientos cíclicos repetitivos. Un ciclista que pedalea 150 km por semana realiza entre 8.000 y 12.000 pedaladas. Si la posición sobre la bicicleta no es la correcta, cada una de esas pedaladas añade una pequeña carga anómala sobre articulaciones, tendones y músculos. La acumulación de esas pequeñas cargas es lo que genera lesiones que parecen aparecer "de la nada".
+    content: `El ciclismo repite el mismo gesto miles de veces. Un ejemplo: 150 km a 25 km/h son 6 horas. Si pedaleas a 80 vueltas por minuto, son unas **28.800 vueltas de biela**. Con otra velocidad u otra cadencia, la cifra cambia.
 
-## Las lesiones más frecuentes por biomecánica incorrecta
+Por eso una posición incómoda puede acabar notándose. También influyen el volumen de entrenamiento, los cambios bruscos y el descanso.
 
-**Dolor anterior de rodilla**: casi siempre relacionado con el sillín demasiado bajo (exceso de flexión de rodilla en el punto muerto inferior) o con la posición del pie en el pedal. El síndrome patelofemoral es la consecuencia más frecuente.
+Una aclaración: este artículo es divulgativo. Actualmente no hago estudios ni ajustes sobre la bici.
 
-**Dolor en la cara externa de la rodilla (cintilla)**: sillín demasiado alto o taco del pedal con excesiva rotación interna del pie.
+## Molestias frecuentes y qué se suele revisar
 
-**Dolor lumbar**: posición de alcance demasiado larga, excesiva cifosis lumbar o diferencia de longitud de piernas no compensada.
+Estas relaciones orientan la revisión, pero no son un diagnóstico.
 
-**Dolor en la zona del periné**: habitualmente relacionado con la altura y la inclinación del sillín, y con la morfología de este.
+**Dolor en la parte delantera de la rodilla**: se suele revisar si el sillín está demasiado bajo y cómo se coloca el pie en el pedal.
 
-**Tendinopatía de Aquiles**: caída del talón excesiva durante el pedaleo, frecuentemente asociada a la posición de los tacos.
+**Dolor en la cara externa de la rodilla**: se suele revisar la altura del sillín y la orientación de los tacos.
 
-## Los parámetros de ajuste más importantes
+**Dolor lumbar**: se suele revisar la distancia y la altura del manillar.
 
-**Altura del sillín**: determina el ángulo de extensión de rodilla en el punto muerto inferior. El rango funcional generalmente aceptado es entre 25 y 35 grados de flexión residual. Un sillín demasiado bajo es tan problemático como uno demasiado alto.
+**Dolor o adormecimiento en el periné**: se suele revisar la altura, la inclinación y la forma del sillín. Si el adormecimiento se repite o no desaparece, consulta con un facultativo.
 
-**Retroceso del sillín**: determina el ángulo de la rodilla en el punto muerto anterior (las 3 en punto en la esfera del reloj). La rótula debe quedar aproximadamente sobre el eje del pedal.
+**Molestias en el tendón de Aquiles**: se suele revisar la altura del sillín y la posición de los tacos.
 
-**Altura del manillar**: la caída excesiva obliga a una flexión de tronco que puede ser funcional en ciclismo de competición pero genera sobrecarga lumbar y cervical en cicloturismo.
+## Las medidas que se ajustan
 
-**Posición del taco de pedal**: el eje del pedal debe quedar bajo la cabeza del primer metatarso. La orientación del pie (rotación interna o externa) debe respetar el ángulo natural de cada ciclista.
+**Altura del sillín**: determina cuánto se estira la rodilla en el punto más bajo del pedaleo. Se utiliza a menudo una referencia de 25 a 35 grados de flexión, que después se adapta a la persona.
 
-> Un ciclista con hiperpronación puede beneficiarse de plantillas específicas para ciclismo que corrijan la caída del arco bajo la carga del pedaleo. Es una intervención sencilla con resultados muy notorios.
+**Retroceso del sillín**: cambia la posición de la rodilla respecto al pedal. La rótula sobre el eje del pedal es una referencia clásica, no una regla que garantice evitar lesiones.
+
+**Altura del manillar**: cuanto más bajo, más se inclina el tronco. Una postura de competición puede no ser cómoda para salidas tranquilas.
+
+**Posición del taco**: se ajustan el punto de apoyo del antepié y el giro del pie, respetando una posición que resulte natural.
+
+> Cambia una sola cosa cada vez y anótala. Si mueves el sillín, el manillar y los tacos a la vez, no sabrás qué ha influido.
 
 ## La conexión entre el pie y la bicicleta
 
-El pie es el punto de contacto entre el ciclista y la bicicleta donde se transfiere la potencia. Una alteración biomecánica del pie —hiperpronación, pie cavo, diferencia de longitud de miembros inferiores— se transmite directamente hacia la rodilla y la cadera durante el pedaleo. Las plantillas para ciclismo están diseñadas para optimizar esa transferencia y reducir el estrés articular.`
+El pie transmite la fuerza al pedal a través de la zapatilla. Si aprieta, baila o concentra la presión en un punto, puede molestar. Conviene mirar primero la talla, la horma y el cierre.
+
+Una plantilla para ciclismo solo tiene sentido si hay un motivo para usarla y espacio dentro de la zapatilla. No asegura más rendimiento ni evita por sí sola una lesión. Si el dolor persiste, empieza por una valoración del facultativo.`
   },
 
 
@@ -1004,7 +1069,7 @@ Si notas hinchazón habitual en piernas o tobillos, sensación de pesadez que me
     id: 24,
     cat: 'consejos',
     title: 'Escoliosis en adolescentes: cuándo es necesario un corsé y cómo funciona',
-    excerpt: 'La escoliosis idiopática del adolescente es la más común. En muchos casos no requiere tratamiento activo, pero cuando la curva progresa en pleno crecimiento, el corsé ortopédico es la intervención más eficaz para detenerla sin cirugía.',
+    excerpt: 'Muchas escoliosis en adolescentes solo necesitan seguimiento. Cuando la curva avanza en pleno crecimiento, el facultativo puede plantear un corsé. Te explico cómo funciona y qué se comprueba en la prueba.',
     date: '18 jun 2025',
     readTime: '7 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
@@ -1015,40 +1080,48 @@ Si notas hinchazón habitual en piernas o tobillos, sensación de pesadez que me
 
 El diagnóstico se confirma con una radiografía de columna completa en bipedestación. El parámetro principal es el ángulo de Cobb, que mide el grado de curvatura. A partir de ahí se toman decisiones:
 
-- **Menos de 20°**: observación y seguimiento periódico
-- **Entre 20° y 40° con crecimiento activo**: corsé ortopédico
-- **Más de 45-50°**: valoración quirúrgica
+- **Curvas pequeñas**: observación y seguimiento periódico
+- **Curvas de unos 20° a 40° con crecimiento por delante**: el facultativo puede plantear un corsé
+- **Curvas mayores, desde unos 45-50°**: valoración de otras opciones, incluida la cirugía
+
+Son referencias. El facultativo decide según la curva, su evolución y el crecimiento que queda.
 
 El riesgo de progresión depende fundamentalmente de cuánto potencial de crecimiento le queda al adolescente. Cuanto más inmadurez ósea, mayor riesgo. Por eso es crítico detectar la curva antes de que el crecimiento se complete.
 
 ## Cómo funciona el corsé
 
-El corsé ortopédico para escoliosis actúa aplicando fuerzas de corrección sobre la columna a través del tronco. No es un aparato pasivo que solo sujeta: genera presiones en puntos específicos que buscan reducir la curva mientras se lleva puesto y, sobre todo, prevenir que aumente durante el crecimiento.
+El corsé aplica apoyos en puntos concretos del tronco y deja espacio en otros. La prescripción puede buscar corrección o mantener estable la curva mientras dura el crecimiento. Conviene preguntar desde el principio cuál es el objetivo.
 
 Existen diferentes modelos según el tipo y localización de la curva:
 
-**Corsé de Boston**: el más utilizado para curvas lumbares y toracolumbares. Fabricado a medida en termoplástico rígido.
+**Corsé de Boston**: corsé rígido de termoplástico que se utiliza sobre todo en curvas lumbares y toracolumbares.
 
-**Corsé de Cheneau y sus derivados (Rigo-Cheneau, Gensingen)**: diseñados para curvas torácicas y dobles, con principios de corrección tridimensional. Actualmente son los más prescritos en Europa para escoliosis torácica.
+**Corsé de Chêneau y sus derivados**: corsé rígido con apoyos y zonas de expansión que buscan una corrección en los tres planos.
 
-**Corsé de Providence**: diseñado para uso nocturno exclusivamente, con correcciones hipercorrectoras que solo son tolerables durante el sueño.
+**Corsé de Providence**: diseñado para uso nocturno.
 
-> La eficacia del corsé está directamente relacionada con las horas de uso. Los estudios clínicos más rigurosos (como el ensayo BRAIST) demuestran que más de 18 horas diarias de uso produce resultados significativamente mejores que menos horas.
+> En el ensayo BRAIST se pidió llevar el corsé al menos 18 horas al día. A más horas de uso, más casos evitaron que la curva avanzara hasta el umbral de cirugía. Eso no convierte las 18 horas en un corte válido para todos: las tuyas las marca la prescripción.
 
 ## El proceso de fabricación y seguimiento
 
-El corsé para escoliosis no es un producto de catálogo. Se fabrica completamente a medida a partir de un molde o escáner del tronco del paciente, con las correcciones específicas para su tipo de curva. Tras la entrega, el proceso incluye:
+El corsé se fabrica a partir de un molde o un escáner del tronco, siguiendo la prescripción. En la primera prueba del corsé Chêneau reviso el ajuste general y hago el recorte final. Busco que sea cómodo sin perder el objetivo indicado. El proceso incluye:
 
-- Prueba de ajuste con verificación de las presiones
-- Adaptación progresiva hasta las horas prescritas
-- Controles radiológicos periódicos para verificar la corrección
-- Ajustes o fabricación de un corsé nuevo si el paciente crece significativamente
+- Prueba de ajuste y revisión de los puntos de presión
+- Adaptación a las horas prescritas
+- Controles médicos periódicos, con radiografía cuando el facultativo la indique
+- Ajustes o un corsé nuevo si el crecimiento lo hace necesario
 
-El corsé se lleva hasta que el crecimiento se completa, generalmente hasta que el índice de Risser es 4-5, lo que indica madurez esquelética.
+Si aparece una herida, una rojez que no desaparece o un dolor que no es una simple presión, avisa para revisarlo.
+
+El facultativo decide cuándo retirarlo, teniendo en cuenta la madurez del esqueleto y la evolución de la curva.
 
 ## El impacto psicológico en el adolescente
 
-No puede ignorarse. Llevar un corsé durante 18-22 horas al día en plena adolescencia tiene un coste emocional real. La ropa, las actividades físicas, la relación con los compañeros... El acompañamiento psicológico y el apoyo familiar son parte del tratamiento. Los modelos actuales son mucho más discretos que los de hace 20 años y permiten llevar ropa normal en la mayoría de los casos.`
+Llevar un corsé muchas horas al día en plena adolescencia cuesta. La ropa, el deporte, los compañeros... Hablarlo ayuda, y también escuchar qué le molesta a quien lo lleva. Si lo está pasando mal, cuéntaselo al equipo: el apoyo emocional también forma parte del cuidado.
+
+## Fuentes
+
+- [Ensayo BRAIST: corsé en la escoliosis idiopática del adolescente](https://www.nejm.org/doi/abs/10.1056/NEJMoa1307337) (en inglés)`
   },
 
   /* ── 25. DEPORTE ── */
@@ -1101,44 +1174,64 @@ La vuelta al deporte no debe guiarse por la ausencia de dolor. El criterio corre
     id: 26,
     cat: 'consejos',
     title: 'Pie diabético: por qué los pies son el punto más vulnerable en la diabetes',
-    excerpt: 'La diabetes altera la sensibilidad y la circulación en los pies de forma silenciosa. Una herida pequeña puede convertirse en un problema grave si no se detecta a tiempo. La ortopedia preventiva es una de las herramientas más eficaces para evitar complicaciones.',
+    excerpt: 'La diabetes puede reducir la sensibilidad y la circulación de los pies sin que te des cuenta. Te explico qué revisar cada día, qué puede aportar el calzado y cuándo una herida necesita atención sin esperar.',
     date: '17 jul 2025',
     readTime: '7 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['pie diabético', 'diabetes', 'neuropatía', 'calzado ortopédico', 'prevención', 'pies'],
-    content: `La diabetes afecta a más de cinco millones de personas en España. Una de sus complicaciones más graves —y menos conocidas— es el llamado pie diabético: un conjunto de alteraciones en el pie derivadas de la neuropatía (daño nervioso) y la vasculopatía (daño vascular) que la enfermedad genera con el tiempo.
+    content: `La diabetes puede dañar con el tiempo los nervios y los vasos sanguíneos de los pies. Cuando eso da lugar a heridas, infecciones u otras lesiones se habla de pie diabético. Lo difícil es que al principio puede no doler.
+
+## Cuándo no puedes esperar
+
+Pide atención sanitaria **el mismo día** si tienes diabetes y ves en el pie:
+
+- Una herida abierta, una ampolla o una úlcera, aunque no duela
+- Una zona caliente, hinchada o que ha cambiado de color
+- Pus, mal olor o enrojecimiento que se extiende
+
+> Acude a urgencias o llama al 112 si además tienes fiebre o te encuentras mal, si una zona se pone negra o si el pie se queda frío y pálido de repente.
 
 ## Qué hace la diabetes en los pies
 
 **Neuropatía periférica**: la glucosa elevada de forma mantenida daña los nervios periféricos. En los pies esto se traduce en pérdida progresiva de sensibilidad. La persona deja de notar el calor, el frío, la presión y, sobre todo, el dolor. Una rozadura, una piedra en el zapato o una ampolla pueden pasar completamente desapercibidas.
 
-**Vasculopatía periférica**: la diabetes acelera la arteriosclerosis en las arterias de las piernas y los pies. La circulación deteriorada significa menos capacidad de cicatrización. Una herida que en una persona sana tardaría días en cerrar puede cronificarse semanas o meses en una persona con diabetes.
+**Enfermedad arterial periférica**: la diabetes favorece que las arterias de las piernas se estrechen. Si llega menos sangre, una herida puede tardar más en curar.
 
 La combinación de no sentir el daño y no poder curar bien es lo que hace al pie diabético tan peligroso.
 
-## De la pequeña herida a la amputación
+## Por qué importa una herida pequeña
 
-No es alarmismo: la cadena complicaciones del pie diabético está bien documentada. Una úlcera no tratada se infecta, la infección se extiende al hueso (osteomielitis) y en casos graves la amputación es la única salida. España registra alrededor de 9.000 amputaciones al año relacionadas con la diabetes, y se estima que hasta el 85% podrían prevenirse con un manejo adecuado.
+Una úlcera que no se trata puede infectarse, y la infección puede llegar al hueso. En los casos graves existe riesgo de amputación. Por eso cuenta tanto encontrar la lesión pronto.
 
-> Revisar los pies cada día, con espejo si la visión del dorso es difícil, es uno de los hábitos más simples y más eficaces para la prevención.
+> Mírate los pies cada día, también la planta y entre los dedos. Usa un espejo o pide ayuda si no llegas a verlos bien.
 
 ## El papel del calzado y las ortesis
 
-En el pie diabético, el calzado no es un accesorio: es una herramienta terapéutica. Los puntos de presión excesiva generan úlceras de forma lenta y silenciosa. Un calzado ortopédico adecuado:
+El calzado debe proteger sin crear puntos de presión. Conviene comprobar que:
 
-- Elimina costuras internas que rocen
-- Distribuye la presión de forma uniforme en toda la planta
-- Tiene puntera amplia para no comprimir los dedos
-- Usa materiales que no generen calor excesivo
-- Incorpora plantillas de descarga específicas para las zonas de mayor riesgo
+- No tiene costuras internas que rocen
+- Deja espacio suficiente para los dedos
+- Sujeta el pie sin apretar
+- Tiene sitio para la plantilla, si la llevas
+- No hay nada dentro antes de ponértelo: pasa la mano, porque una piedra puede no notarse
 
-Las plantillas para pie diabético no son plantillas convencionales. Se fabrican con materiales de baja dureza que absorben el impacto y redistribuyen la carga, con alivios específicos en las zonas de riesgo ulceroso.
+Las plantillas para pie diabético se adaptan al objetivo indicado por el facultativo, que puede ser proteger una zona o descargarla. En la prueba te pregunto cómo sientes el calzado con la plantilla puesta, pero no me quedo solo con eso: si hay poca sensibilidad, puedes no notar una presión excesiva.
 
-## Clasificación del riesgo y seguimiento
+Por eso el uso empieza de forma gradual, mirando la piel y buscando marcas nuevas o rojeces. Si el ajuste y la descarga indicados no dan el resultado esperado, revisamos con el facultativo si hace falta cambiar los materiales.
 
-No todos los pies diabéticos tienen el mismo riesgo. Existe una clasificación internacional (Wagner, Texas) que estratifica el riesgo según la sensibilidad, la circulación y la presencia de heridas. En función del riesgo, la frecuencia del seguimiento podría ser anual, semestral o incluso mensual.
+## Riesgo del pie y clasificación de una úlcera
 
-En ortopedia podemos hacer una primera valoración del estado del pie, identificar zonas de riesgo y recomendar el tipo de calzado y plantilla más adecuado. Siempre en coordinación con el equipo médico que lleva la diabetes del paciente.`
+Son dos cosas distintas. El **riesgo de tener una úlcera** se valora antes de que aparezca: se miran la sensibilidad, la circulación, las deformidades y si ha habido úlceras o amputaciones. Ese riesgo orienta cada cuánto hay que revisar el pie, desde una vez al año si es bajo hasta con mucha más frecuencia si es alto.
+
+Las escalas como Wagner o Texas **describen una úlcera que ya existe**. No sirven para decir qué riesgo tiene un pie sin herida.
+
+En ortopedia puedo observar los apoyos, revisar el calzado y adaptar la descarga prescrita. Si veo una herida abierta, te remito a valoración sanitaria y, si el caso lo requiere, a urgencias. Si ya estás en tratamiento, adapto la descarga según lo indicado.
+
+## Fuentes
+
+- [NICE NG19: pie diabético, prevención y manejo](https://www.nice.org.uk/guidance/ng19/chapter/Recommendations) (en inglés)
+- [IWGDF: guías de prevención y estratificación del riesgo](https://iwgdfguidelines.org/guidelines-2023/) (en inglés)
+- [IWGDF: clasificación de úlceras del pie](https://iwgdfguidelines.org/classification-2023/) (en inglés)`
   },
 
   /* ── 27. MOVILIDAD ── */
@@ -1146,40 +1239,48 @@ En ortopedia podemos hacer una primera valoración del estado del pie, identific
     id: 27,
     cat: 'movilidad',
     title: 'Silla de ruedas manual: cómo elegir la correcta y qué errores evitar',
-    excerpt: 'Elegir una silla de ruedas sin asesoramiento técnico es uno de los errores más comunes. El tamaño, la altura del asiento, el tipo de ruedas o la posición del respaldo tienen un impacto directo en la salud postural, la autonomía y el riesgo de lesiones por uso.',
+    excerpt: 'Una silla puede parecer correcta en la tienda y dar problemas después. Te explico qué reviso durante la prueba: anchura, apoyo lateral, altura, ruedas y el sitio donde se va a usar.',
     date: '31 jul 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['silla de ruedas', 'movilidad', 'postura', 'adaptación', 'autonomía'],
-    content: `La silla de ruedas es el dispositivo de movilidad más prescrito en ortopedia, y también el que genera más problemas cuando se elige sin criterio técnico. Una silla mal adaptada no solo es incómoda: produce úlceras por presión, escoliosis posturales, lesiones en el hombro por propulsión incorrecta y limita la autonomía de la persona.
+    content: `Una silla mal adaptada puede ser incómoda, favorecer lesiones por presión, cargar los hombros o limitar la autonomía. Muchos de esos problemas se ven antes si la persona la prueba sentada y en movimiento.
+
+Si todavía no conoces los tipos y las medidas básicas, empieza por [cómo elegir una silla para cada situación](/bionica/silla-de-ruedas-manual-como-elegir-la-adecuada-para-cada).
 
 ## No existe la silla universal
 
 El primer error es buscar "una silla de ruedas" como si fuera un producto estándar. Hay múltiples variables que condicionan la elección:
 
-**Anchura del asiento**: debe ser aproximadamente 2-3 cm mayor que la anchura de caderas del usuario. Una silla demasiado ancha obliga a los brazos a una posición de abducción forzada para alcanzar las ruedas. Una demasiado estrecha genera presión lateral en las caderas.
+**Anchura del asiento**: para la silla de prueba parto de la anchura de las caderas con la persona sentada más unos 2-3 cm de margen **en total**. Es una referencia aproximada de mi taller, pensada para la ropa de invierno. Si quedan más de 2 cm por cada lado, o la persona se inclina, reviso si la silla es demasiado ancha y si hay suficiente apoyo lateral. Inclinarse también puede tener otras causas.
 
-**Altura del asiento**: con los pies bien apoyados en los reposapiés, el ángulo de rodilla debe ser de aproximadamente 90°. Un asiento demasiado alto eleva los muslos y toda la carga recae en el isquion. Demasiado bajo genera flexión excesiva de rodilla y dificulta la propulsión.
+**Asiento a medida**: aquí no sirve la misma regla. La holgura puede quedar casi a cero, según el apoyo que se busque.
+
+**Altura del asiento**: con los pies bien apoyados en los reposapiés, se parte de un ángulo de rodilla de unos 90° y se ajusta a la persona. Si los pies quedan colgando o las rodillas demasiado altas, cambia el reparto del apoyo.
 
 **Profundidad del asiento**: el respaldo debe llegar a la zona lumbar sin comprimir el hueco poplíteo. Si el asiento es demasiado profundo, la persona se inclina hacia delante para aliviar la presión; si es demasiado corto, la superficie de apoyo es insuficiente.
 
-**Posición de las ruedas traseras**: en usuarios activos que propulsan por sí mismos, el eje trasero debe estar lo más adelantado posible (cerca del centro de gravedad), lo que facilita la propulsión, reduce el esfuerzo en el hombro y mejora la maniobrabilidad.
+**Posición de las ruedas traseras**: adelantar el eje puede facilitar el impulso y los giros, pero también hace que la silla vuelque hacia atrás con más facilidad. Se ajusta en la prueba, buscando un equilibrio entre maniobrabilidad y seguridad.
 
 ## Tipos de silla según el uso
 
 **Silla estándar plegable**: para uso ocasional o transporte. Más pesada, menos eficiente para la propulsión autónoma. Adecuada cuando la usa principalmente un acompañante.
 
-**Silla activa de aluminio o fibra de carbono**: para usuarios que se propulsan de forma autónoma. Más ligera, más reactiva, diseñada para minimizar el esfuerzo de propulsión. Existe amplia evidencia de que el peso de la silla y la posición del eje influyen directamente en la carga sobre el hombro y el riesgo de lesión a largo plazo.
+**Silla activa de aluminio o fibra de carbono**: para personas que se impulsan solas. Pesa menos y permite más ajustes.
 
-**Silla de posicionamiento**: para usuarios con escaso o nulo control de tronco. Incorpora sistemas de sujeción lateral, reposapiés ajustables y opciones de inclinación para mantener una postura correcta y prevenir deformidades.
+**Silla de posicionamiento**: para personas con poco o ningún control del tronco. Incorpora apoyos laterales, reposapiés ajustables y opciones de inclinación para mantener la postura indicada.
 
-> En usuarios que pasan más de 8 horas al día en silla, el cojín antiescaras no es opcional. La presión mantenida sobre el isquion sin redistribución puede generar úlceras en pocas horas en personas con sensibilidad reducida.
+> El cojín forma parte de la silla. Si la persona pasa muchas horas sentada, tiene poca sensibilidad o no puede cambiar de postura, hay que valorar el riesgo de lesiones por presión. Una zona roja que no desaparece necesita consulta.
 
-## El proceso correcto de prescripción
+## De la prescripción a la prueba
 
-La prescripción de una silla de ruedas debería incluir siempre una valoración en sedestación: medidas del usuario, evaluación del control de tronco, capacidad de propulsión, entorno en el que se va a usar y actividades que quiere realizar. La silla se adapta después de esa valoración, no antes.
+La prescripción corresponde al facultativo. Con ella, en ortopedia tomamos medidas en sedestación y miramos cómo se sostiene el tronco, cómo se impulsa la persona, dónde va a usar la silla y qué quiere hacer con ella.
 
-Muchas familias compran una silla sin esta valoración, basándose en el precio o en recomendaciones genéricas, y los problemas aparecen semanas después. En ortopedia podemos hacer esa valoración y orientar hacia la opción más adecuada para cada caso.`
+Antes de decidir, trae también las medidas de puertas, ascensor y maletero. Una silla cómoda que no entra en casa tampoco resuelve el problema.
+
+## Fuentes
+
+- [OMS: guía sobre provisión de sillas de ruedas](https://www.who.int/publications/i/item/9789240074521/) (en inglés)`
   },
 
   /* ── 28. ORTESIS ── */
@@ -1227,14 +1328,28 @@ Antes de recomendar una rodillera, en ortopedia valoramos qué estructura está 
     id: 29,
     cat: 'dolor',
     title: 'Hernia de disco lumbar: qué puedes hacer antes de plantearte la cirugía',
-    excerpt: 'La gran mayoría de las hernias de disco mejoran sin cirugía. Pero "mejoran solas" no significa que no haya que hacer nada. El manejo conservador —del que la ortesis lumbar puede ser parte— marca una gran diferencia en la recuperación y en la prevención de recaídas.',
+    excerpt: 'Muchas hernias de disco mejoran sin cirugía, pero eso no significa que no haya que hacer nada. Te explico qué incluye el manejo conservador, qué se puede esperar de una faja y qué señales no pueden esperar.',
     date: '4 sep 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['hernia discal', 'lumbar', 'lumbago', 'ortesis', 'columna'],
-    content: `La hernia de disco lumbar es una de las causas más frecuentes de dolor de espalda incapacitante. Se calcula que entre el 1 y el 3% de la población ha tenido o tendrá una hernia sintomática a lo largo de su vida, con mayor incidencia entre los 30 y los 50 años.
+    content: `La hernia de disco lumbar puede causar dolor de espalda, hormigueo o dolor que baja por la pierna. También hay hernias que no dan ningún síntoma y aparecen por casualidad en una prueba.
 
-La buena noticia, poco conocida, es que entre el 70 y el 90% de las hernias de disco mejoran con tratamiento conservador en un plazo de 6 a 12 semanas. El disco herniado se reabsorbe parcialmente y la compresión nerviosa disminuye de forma natural. La cirugía es necesaria en una minoría de casos.
+Muchas mejoran poco a poco sin operar. La cirugía se reserva para una parte de los casos, y esa decisión corresponde al facultativo.
+
+## Cuándo acudir a urgencias
+
+Llama al **112** o acude a urgencias si aparece alguno de estos signos:
+
+- Dificultad nueva para empezar a orinar, no poder orinar o no controlar la orina
+- No notar que necesitas ir al baño o no controlar las heces
+- Pérdida de sensibilidad en los genitales, alrededor del ano o en la zona que apoyas al sentarte
+- Debilidad o adormecimiento en las dos piernas, si es importante o va a más
+- Ciática en las dos piernas a la vez
+
+> Pueden indicar una compresión de la cola de caballo, que necesita atención hospitalaria cuanto antes. No esperes a la próxima revisión.
+
+Si pierdes fuerza en una sola pierna, por ejemplo si te cuesta levantar la punta del pie, pide valoración médica sin demora. Si va a más, acude a urgencias.
 
 ## Qué es exactamente una hernia de disco
 
@@ -1242,76 +1357,76 @@ El disco intervertebral actúa como amortiguador entre las vértebras. Está for
 
 ## El tratamiento conservador: qué incluye
 
-**Control del dolor en fase aguda**: el reposo relativo (no el reposo absoluto en cama, que está contraindicado) junto con analgesia y antiinflamatorios prescritos por el médico permite manejar la fase más aguda. Permanecer activo dentro de los límites del dolor acelera la recuperación.
+**Control del dolor en fase aguda**: permanecer activo dentro de lo que el dolor te permita suele ser preferible a quedarse en cama. La medicación la valora el facultativo.
 
-**Fisioterapia**: cuando el dolor lo permite, el trabajo de estabilización lumbar y la movilización progresiva son fundamentales para la recuperación funcional y la prevención de recaídas. La musculatura profunda del tronco (transverso del abdomen, multífidos) es el corsé natural de la columna.
+**Fisioterapia y ejercicio**: cuando el dolor lo permite, ayudan a recuperar movimiento y confianza. El programa se adapta a cada persona.
 
-**Ortesis lumbar**: en la fase aguda, un soporte lumbar puede reducir el dolor al limitar los movimientos que comprimen el disco y generar un efecto de aumento de presión intraabdominal que descarga parcialmente la columna. No es un tratamiento en sí mismo, pero puede facilitar la movilidad durante la fase dolorosa.
+**Ortesis lumbar**: la guía NICE recomienda no ofrecer fajas ni corsés para tratar la lumbalgia, con o sin ciática. Por eso no la presento como parte habitual del tratamiento. Si el facultativo la prescribe por un motivo concreto, en ortopedia se toma la medida y se ajusta a esa indicación.
 
-> La ortesis lumbar no debe convertirse en un hábito permanente. Su uso prolongado puede generar dependencia y debilitar la musculatura que debe proteger la columna. La regla general: en actividades de carga o posiciones que agravan, sí; en reposo y en actividades que no comprometan la columna, sin ortesis.
+> Si te han prescrito una faja, pregunta para qué actividades, cuántas horas y hasta cuándo. No alargues su uso por tu cuenta.
 
-**Infiltraciones epidurales**: en casos con mucho dolor irradiado que no cede con otras medidas, el médico puede valorar infiltraciones de corticoides en el espacio epidural. Reducen la inflamación local y pueden dar una ventana de alivio que permita avanzar en la rehabilitación.
-
-## Señales de alarma que requieren valoración urgente
-
-Hay signos que indican que la hernia está causando una compresión grave que no puede esperar:
-
-- Pérdida de fuerza progresiva en la pierna (dificultad para levantar el pie, debilidad en el muslo)
-- Pérdida de control de esfínteres (incontinencia urinaria o fecal)
-- Entumecimiento en la zona perineal ("síndrome de la cola de caballo")
-
-Estos síntomas requieren valoración médica urgente, ya que pueden ser indicación de cirugía de emergencia.
+**Infiltraciones epidurales**: el facultativo puede valorarlas en una ciática aguda e intensa.
 
 ## Cuándo se opera una hernia
 
-La indicación quirúrgica principal es el fracaso del tratamiento conservador bien realizado durante al menos 6-12 semanas, con un dolor que limita significativamente la vida diaria. O los signos de alarma descritos arriba.
+El facultativo puede plantearla cuando el dolor de la pierna sigue limitando mucho la vida diaria a pesar del tratamiento, y las pruebas coinciden con los síntomas. Los signos de urgencia descritos arriba siguen otro camino y no esperan a agotar el tratamiento conservador.
 
-La cirugía tiene buenos resultados para el dolor irradiado (ciática), pero no garantiza la eliminación del dolor lumbar de base.`
+Antes de decidir, pregunta qué síntoma se espera mejorar. El objetivo suele ser aliviar el dolor de la pierna, y eso no garantiza que desaparezca el dolor de espalda.
+
+## Fuentes
+
+- [NHS: hernia de disco](https://www.nhs.uk/conditions/Slipped-disc/) (en inglés)
+- [NHS: ciática y signos de alarma](https://www.nhs.uk/conditions/Sciatica/) (en inglés)
+- [NICE NG59: lumbalgia y ciática](https://www.nice.org.uk/guidance/ng59/chapter/Recommendations) (en inglés)`
   },
 
   /* ── 30. MAYORES ── */
   {
     id: 30,
     cat: 'mayores',
-    title: 'Artrosis de cadera y rodilla: cómo el calzado y las plantillas reducen el dolor diario',
-    excerpt: 'La artrosis es la enfermedad articular más frecuente en personas mayores de 60 años. No tiene cura, pero su manejo puede marcar la diferencia entre una vida activa y una vida limitada por el dolor. El calzado adecuado y las plantillas son parte de ese manejo.',
+    title: 'Artrosis de cadera y rodilla: qué papel tienen el calzado y las plantillas',
+    excerpt: 'El calzado y las plantillas pueden formar parte del manejo de la artrosis, pero no son una solución para todos. Te explico qué mirar en un zapato, cuándo se plantea una plantilla y qué no se puede prometer.',
     date: '18 sep 2025',
     readTime: '5 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['artrosis', 'cadera', 'rodilla', 'plantillas', 'calzado', 'mayores'],
-    content: `La artrosis es el desgaste progresivo del cartílago articular. Sin cartílago, el hueso roza con hueso, y ese roce genera inflamación, dolor y rigidez. En España afecta a más de siete millones de personas, con mayor incidencia a partir de los 60 años. Las articulaciones más afectadas son rodilla (gonartrosis) y cadera (coxartrosis).
+    content: `La artrosis afecta al conjunto de la articulación, no solo al cartílago. Puede causar dolor y rigidez, y limitar lo que haces cada día. La rodilla (gonartrosis) y la cadera (coxartrosis) son dos de las articulaciones en las que más se nota.
 
-## Por qué el pie influye en cadera y rodilla
+## Qué tiene que ver el pie
 
-Puede parecer contraintuitivo que una plantilla en el pie mejore el dolor de cadera o rodilla, pero el aparato locomotor es una cadena. La forma en que el pie contacta con el suelo determina cómo se distribuyen las fuerzas a través del tobillo, la rodilla y la cadera en cada paso.
+Al caminar, el pie, la rodilla y la cadera trabajan juntos. Cambiar el apoyo puede cambiar cómo se reparte la carga, y eso se puede observar en una plataforma.
 
-Un pie con hiperpronación (que cae hacia dentro) genera una rotación interna de la tibia que aumenta el estrés en el compartimento interno de la rodilla —justamente donde suele localizarse la gonartrosis—. Corregir esa pisada con una plantilla reduce esa carga anómala en cada uno de los miles de pasos diarios.
+De ahí a decir que una plantilla quita el dolor hay un salto. Un cambio en las presiones describe cómo apoyas durante la prueba. No garantiza que la cadera o la rodilla duelan menos.
 
-## Qué puede hacer el calzado
+## Qué mirar en el calzado
 
-El calzado correcto para una persona con artrosis no es el más caro ni el más tecnológico. Es el que cumple estas características:
+No hay un zapato para la artrosis que sirva a todo el mundo. Esto es lo que conviene comprobar:
 
-- **Amortiguación adecuada**: reduce el impacto que llega a la articulación en cada paso. Especialmente importante en superficies duras.
-- **Suela rígida en la zona del antepié**: reduce el momento de flexión en la rodilla durante la fase de despegue.
-- **Horma ancha**: previene compresiones que alteren la mecánica del antepié.
-- **Tacón bajo y estable**: entre 1,5 y 3 cm. Los zapatos completamente planos no siempre son los más adecuados para articulaciones degeneradas.
-- **Cierre ajustable**: garantiza que el pie no se mueva dentro del zapato, lo que genera fuerzas de cizalla adicionales.
+- **Base estable**: que no se tuerza ni te haga sentir inseguro al apoyar
+- **Espacio para los dedos**: sin apretar en la puntera ni en los metatarsos
+- **Cierre ajustable**: para que el pie no se mueva dentro
+- **Tacón moderado y ancho**: un tacón alto lleva más carga a la parte delantera del pie
+- **Espacio para la plantilla**: si la llevas, pruébate el zapato con ella puesta
 
-> El calzado deportivo de running moderno, con buena amortiguación y estructura de soporte, suele ser una opción excelente para uso cotidiano en personas con artrosis. No hace falta que sea estéticamente "deportivo": existen modelos de aspecto casual con las mismas características técnicas.
+> Camina un rato con el zapato antes de decidir. La comodidad y la seguridad al andar cuentan más que la etiqueta.
 
-## Las plantillas en artrosis: qué tipo y para qué
+## Cuándo se plantea una plantilla
 
-**Plantilla de descarga**: para artrosis avanzadas con zonas de apoyo dolorosas. Materiales blandos que absorben el impacto y redistribuyen la presión.
+La guía NICE recomienda no ofrecer plantillas de rutina en la artrosis. Las reserva para casos con inestabilidad o una carga anómala, cuando el ejercicio no basta o no se puede hacer sin esa ayuda y se espera que mejore el movimiento y la función.
 
-**Cuña de valgo o varo**: específica para artrosis unicompartimental de rodilla. Inclina ligeramente el pie para transferir la carga al compartimento sano. Hay evidencia moderada de su eficacia para reducir el dolor en artrosis del compartimento interno.
+Si el facultativo la prescribe, adapto la pieza al objetivo indicado, sea corrección o descarga. Después comparo los apoyos y la marcha para ver qué ha cambiado durante la prueba.
 
-**Plantilla de control de pisada**: para casos donde la artrosis coexiste con una alteración biomecánica de la pisada. Combina corrección y amortiguación.
+Si aparecen molestias nuevas o dolor en una articulación, avisa para revisar el ajuste. No hay que aguantar hasta acostumbrarse.
 
 ## Lo que la ortopedia no puede hacer
 
-La artrosis es una enfermedad degenerativa progresiva. Las plantillas y el calzado adecuado reducen los síntomas y pueden ralentizar la progresión funcional, pero no regeneran el cartílago ni detienen la enfermedad. El manejo completo incluye control de peso, ejercicio físico adaptado (natación, bicicleta), fisioterapia y, cuando la limitación funcional es severa, valoración de tratamientos más invasivos o quirúrgicos (prótesis de rodilla o cadera).
+Una plantilla no regenera el cartílago ni hay motivo para prometer que frene la artrosis. El ejercicio adaptado es la base del tratamiento, junto con el control del peso si hace falta. Si la limitación es importante, el facultativo puede valorar otras opciones, incluida la cirugía.
 
-Lo que sí puede hacer una buena ortesis es mejorar la calidad de vida de forma significativa y permitir mantener una actividad que de otro modo sería imposible.`
+Lo que sí podemos hacer en ortopedia es ajustar bien lo que esté indicado, comprobarlo contigo y corregirlo si no funciona como se esperaba. Sobre la rodilla en concreto, tienes más en [Artrosis de rodilla: qué es y qué no es](/bionica/artrosis-de-rodilla-que-es-que-no-es-y-como-mejorar-la).
+
+## Fuentes
+
+- [NICE NG226: artrosis, recomendaciones](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations) (en inglés)`
   },
 
   /* ── 31. DEPORTE ── */
@@ -2422,6 +2537,7 @@ function updateProgress() {
    == texto       → bloque "En resumen" (recuadro cobre)
    - item         → lista no ordenada
    1. item        → lista ordenada
+   [texto](url)   → enlace (https:// o /bionica/…)
    **negrita**    **cursiva*   (via fmt())
 
    Para añadir una marca nueva: añadir un else if aquí y su función de render. */
@@ -2465,6 +2581,7 @@ function resumenBlock(content) {
 
 function fmt(s) {
   return s
+    .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+|\/bionica\/[^\s)]+)\)/g, '<a href="$2">$1</a>')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/\*(.+?)\*/g,     '<em>$1</em>');
 }
