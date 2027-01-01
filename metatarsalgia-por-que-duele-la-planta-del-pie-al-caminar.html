@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Metatarsalgia: por qu&#233; duele la planta del pie al caminar">
 <meta name="twitter:description" content="El dolor en la parte delantera de la planta del pie —los metatarsos— es muy frecuente pero muchas veces incomprendido. No siempre es un problema del pie: puede venir del calzado, de la pisada o de la postura global.">
-<link rel="stylesheet" href="/bionica/estilos.css?v=c0d89142">
+<link rel="stylesheet" href="/bionica/estilos.css?v=6186959b">
 </head>
 <body>
 
@@ -29,10 +29,12 @@
       <span class="logo-name">LQNTE</span>
           <span class="logo-label">Lo Que Nadie Te Explica</span>
     </div>
-    <nav class="site-nav">
-      <a href="/bionica/" class="nav-hide" onclick="showView('list');return false;">Inicio</a>
-      <a href="/bionica/sobre" class="nav-hide" onclick="showView('sobre');return false;">Sobre mí</a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" onclick="toggleMenu()">Menú</button>
+    <nav class="site-nav" id="siteNav" aria-label="Principal">
+      <a href="/bionica/" onclick="showView('list');return false;">Inicio</a>
+      <a href="/bionica/sobre" onclick="showView('sobre');return false;">Sobre mí</a>
       <a href="mailto:loquenadieteexplica.blog@gmail.com?body=Por%20favor%2C%20no%20env%C3%ADes%20informes%20m%C3%A9dicos%2C%20fotograf%C3%ADas%20cl%C3%ADnicas%20ni%20datos%20personales%20de%20salud%20por%20este%20buz%C3%B3n." class="nav-cta" title="Por favor, no envíes informes médicos, fotografías clínicas ni datos personales de salud por este buzón.">Propón un tema →</a>
+      <p class="aviso-buzon">Por favor, no envíes informes médicos, fotografías clínicas ni datos personales de salud por este buzón.</p>
     </nav>
   </div>
 </header>
@@ -555,6 +557,6 @@
   <span id="toastMsg"></span>
 </div>
 
-<script src="/bionica/app.js?v=db8daaf0"></script>
+<script src="/bionica/app.js?v=a8aa83bc"></script>
 </body>
 </html>

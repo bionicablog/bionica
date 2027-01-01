@@ -2047,6 +2047,29 @@ let prevView      = 'list'; // para saber a dónde volver desde la vista legal
 const PER_PAGE    = 4;      // artículos por página
 
 /* ═══════════════════════════════
+   MENÚ EN MÓVIL
+   El botón «Menú» abre y cierra los enlaces de la cabecera.
+   Se cierra al elegir un enlace, al salir de la cabecera o con Escape.
+═══════════════════════════════ */
+function toggleMenu(abrir) {
+  const b = document.getElementById('navToggle');
+  b.setAttribute('aria-expanded', abrir ?? b.getAttribute('aria-expanded') !== 'true');
+}
+document.getElementById('siteNav').addEventListener('click', e => {
+  if (e.target.closest('a')) toggleMenu(false);
+});
+['click', 'focusin'].forEach(tipo => document.addEventListener(tipo, e => {
+  if (!e.target.closest('.site-header')) toggleMenu(false);
+}));
+document.addEventListener('keydown', e => {
+  const b = document.getElementById('navToggle');
+  if (e.key === 'Escape' && b.getAttribute('aria-expanded') === 'true') {
+    toggleMenu(false);
+    b.focus();
+  }
+});
+
+/* ═══════════════════════════════
    NAVEGACIÓN ENTRE VISTAS
    El blog usa una sola página HTML con cuatro "vistas" (list, article, legal, sobre).
    Solo una está activa a la vez. showView() se encarga de cambiar entre ellas
