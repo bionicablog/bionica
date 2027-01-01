@@ -2320,7 +2320,15 @@ Lo que debe tener un zapato para alojarla está en [Cómo elegir bien el calzado
 
 ## Cuándo consultar
 
-Pide valoración médica si el dolor es fuerte, empeora, no mejora tras dos semanas de cuidados o se acompaña de hormigueo o pérdida de sensibilidad. Si tienes diabetes, no esperes a que duela. Tras un golpe o un aplastamiento, busca atención urgente si no puedes apoyar, el pie ha cambiado de forma o el dolor es muy intenso.
+Si el dolor lleva dos semanas sin mejorar, pide valoración médica.
+
+**No esperes a ese plazo** si:
+
+- El dolor es fuerte o empeora
+- Notas hormigueo o pérdida de sensibilidad
+- Tienes diabetes, aunque el dolor sea leve
+
+**Busca atención urgente** si, tras un golpe o un aplastamiento, no puedes apoyar, el pie ha cambiado de forma o el dolor es muy intenso.
 
 !! Prueba el calzado de pie, al final del día y con el calcetín de trabajo | Revisa la suela, el interior y el cierre, y avisa si están deteriorados | Si llevas plantillas y usas calzado de seguridad, habla antes con prevención | Apunta qué días y a qué hora aparece la molestia: ayuda a describirla
 
