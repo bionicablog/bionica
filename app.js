@@ -253,49 +253,63 @@ Con eso puedo describir el apoyo y la marcha. Si hay dolor o hace falta un trata
   {
     id: 4,
     cat: 'movilidad',
-    title: '5 ejercicios para recuperar movilidad si pasas muchas horas sentado',
-    excerpt: 'El sedentarismo no solo afecta al corazón: acorta músculos, rigidiza articulaciones y altera la postura de forma gradual. Estos cinco ejercicios diarios de 10 minutos marcan una diferencia real.',
+    title: '5 movimientos para recuperar movilidad si pasas muchas horas sentado',
+    excerpt: 'No es lo mismo estar ocho horas en una oficina que alternar la silla con el almacén. Te explico qué pregunto sobre tu jornada y te dejo cinco movimientos sencillos como idea, no como tratamiento.',
     date: '22 feb 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['movilidad', 'sedentarismo', 'ejercicios', 'postura'],
-    content: `El cuerpo humano no está diseñado para pasar 8 horas en la misma posición. Cuando lo hacemos, los músculos isquiotibiales se acortan, los flexores de cadera se tensan, la columna pierde su curvatura natural y los hombros se proyectan hacia adelante. Es un proceso lento, silencioso y perfectamente reversible si se actúa a tiempo.
+    content: `Pasar muchas horas en la misma postura puede dejarte rígido y con ganas de estirarte. Pero antes de hablar de ejercicios hay que saber cómo es tu día.
 
-## Por qué la movilidad es más importante que la flexibilidad
+## Lo primero que pregunto
 
-Flexibilidad es la longitud pasiva del músculo. Movilidad es la capacidad de mover activamente una articulación en toda su amplitud con control. Lo que necesitas para tu vida diaria es movilidad, no solo flexibilidad estática.
+Qué molestias tienes y si tu jornada es **sedentaria de principio a fin o alterna con ratos de actividad**.
 
-> No hace falta ser atleta para necesitar buena movilidad. Basta con querer levantarte del suelo con facilidad dentro de 20 años.
+No es lo mismo pasar tres horas delante del ordenador y cinco de pie preparando paquetes en el almacén que estar ocho horas en una oficina. Las dos personas pueden decir «trabajo sentado», pero el cuerpo no hace lo mismo.
 
-## 1. Rotación de cadera en suelo
+## Qué conviene contar
 
-Túmbate boca arriba con rodillas flexionadas y pies apoyados. Deja caer ambas rodillas hacia un lado lentamente, mantén 3 segundos y vuelve. Alterna lados. Duración: 2 minutos.
+- Cuánto tiempo seguido pasas sentado y cuánto de pie
+- Si cargas peso, caminas o repites el mismo gesto
+- Dónde aparece la molestia y a qué hora del día
+- Si mejora al levantarte o al cambiar de postura
+- Qué calzado llevas y qué haces fuera del trabajo
 
-Trabaja cadera y zona lumbar, las primeras en resentirse con el sedentarismo.
+## Interrumpir el rato sentado
 
-## 2. Apertura de pecho con silla
+La Organización Mundial de la Salud recomienda reducir el tiempo sedentario y cambiar parte de él por actividad, también si es ligera. No hace falta que sea una sesión de ejercicio. Levantarte a por agua, hablar por teléfono de pie o dar un paseo corto también cuenta.
 
-Siéntate en el borde de una silla, espalda recta. Lleva los codos hacia atrás abriendo el pecho, como si quisieras juntar los omóplatos. Mantén 5 segundos y suelta. Duración: 2 minutos.
+> No se trata de encontrar la postura perfecta. Se trata de no quedarte siempre en la misma.
 
-Contrarresta la postura encorvada del trabajo frente al ordenador.
+## Cinco movimientos sencillos
 
-## 3. Estiramiento de isquiotibiales de pie
+Son ideas para moverte, no un programa para tratar un dolor. Hazlos despacio, sin forzar, y deja el que te moleste. Si tienes una lesión, una operación reciente o problemas de equilibrio, pregunta antes al facultativo o a fisioterapia.
 
-De pie, apoya un talón sobre el asiento de una silla con la pierna extendida. Inclínate ligeramente hacia adelante desde la cadera. 30 segundos por pierna.
+**1. Rotación de cadera en el suelo.** Túmbate boca arriba con las rodillas dobladas y los pies apoyados. Deja caer las rodillas despacio hacia un lado, vuelve al centro y cambia.
 
-> No fuerces la posición. El estiramiento debe notarse, no doler.
+**2. Apertura de pecho en la silla.** Siéntate en el borde con la espalda recta. Lleva los codos hacia atrás, como si quisieras acercar los omóplatos, y suelta.
 
-## 4. Movilidad de tobillo en pared
+**3. Parte de atrás del muslo.** Sentado en el borde de una silla estable, estira una pierna con el talón en el suelo. Inclínate un poco hacia delante desde la cadera, hasta notar una tensión suave.
 
-De pie frente a una pared, apoya las manos. Lleva una rodilla hacia la pared sin despegar el talón del suelo. Alterna piernas. Duración: 2 minutos.
+**4. Tobillo frente a la pared.** De pie, apoya las manos en la pared. Acerca una rodilla hacia ella sin levantar el talón y cambia de pierna.
 
-## 5. Respiración abdominal con giro
+**5. Giro sentado.** Toma aire. Al soltarlo, gira el tronco despacio hacia un lado, vuelve al centro y cambia.
 
-Sentado, inhala expandiendo el abdomen. Al exhalar, gira el tronco llevando una mano a la rodilla contraria. Mantén 3 segundos. Alterna lados. Duración: 3 minutos.
+No tienes que hacerlos todos ni seguidos. Elige los que te resulten cómodos y repártelos por el día como te encaje.
 
-## Cómo integrarlos en el día a día
+## Cuándo consultar
 
-No hace falta hacerlos seguidos. Repártelos a lo largo del día. La constancia durante 3-4 semanas produce cambios notables en la amplitud de movimiento y la sensación general de ligereza.`
+Si la molestia no mejora en unas semanas o te impide hacer tu vida normal, pide valoración médica.
+
+**No esperes a ese plazo** si el dolor empeora, te despierta por la noche o baja por una pierna con hormigueo o pérdida de fuerza.
+
+**Acude a urgencias** si con el dolor de espalda aparecen problemas nuevos para controlar la orina o las heces, pérdida de sensibilidad en los genitales o alrededor del ano, o debilidad o adormecimiento en las dos piernas. Lo explico en [Dolor lumbar](/bionica/dolor-lumbar-que-lo-causa-realmente-y-cuando-preocuparse).
+
+## Fuentes
+
+- [OMS: actividad física y sedentarismo](https://www.who.int/news-room/fact-sheets/detail/physical-activity) (en inglés)
+- [OPS y OMS: directrices de 2020 sobre actividad física y hábitos sedentarios](https://www.paho.org/es/noticias/26-11-2020-cada-movimiento-cuenta-para-mejorar-salud-dice-oms)
+- [NHS: dolor de espalda](https://www.nhs.uk/conditions/back-pain/) (en inglés)`
   },
 
   /* ── 5. CONSEJOS PRÁCTICOS ── */
@@ -490,40 +504,71 @@ La cobertura **depende del producto y de las condiciones del Catálogo General**
   {
     id: 8,
     cat: 'deporte',
-    title: 'Rodilla del corredor: por qué aparece y cómo prevenirla de verdad',
-    excerpt: 'El síndrome de la cintilla iliotibial —conocido como "rodilla del corredor"— es la lesión más frecuente en runners de fondo. Su causa no está donde duele. Entender el mecanismo real cambia completamente el enfoque.',
+    title: 'Rodilla del corredor: por qué aparece y qué conviene observar',
+    excerpt: 'El síndrome de la cintilla iliotibial, conocido como «rodilla del corredor», es una causa habitual de dolor en la cara externa de la rodilla. Te explico qué se sabe, qué pregunto y cuándo consultar.',
     date: '20 mar 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['cintilla iliotibial', 'rodilla', 'running', 'lesión'],
-    content: `La cintilla iliotibial es una banda de tejido conectivo que recorre el exterior del muslo desde la cadera hasta la tibia. En corredores de fondo y ciclistas, es una de las estructuras que más se resiente. Cuando se inflama, genera un dolor en la cara externa de la rodilla que puede ser incapacitante.
+    content: `La cintilla iliotibial es una banda de tejido conectivo que recorre el exterior del muslo, desde la cadera hasta justo debajo de la rodilla. Es una zona que se resiente con frecuencia en corredores y ciclistas, y suele doler en la **cara externa de la rodilla**.
+
+El nombre puede confundir: también hay quien llama «rodilla del corredor» al dolor de la parte delantera. De ese hablo en [Dolor de rodilla al bajar escaleras](/bionica/dolor-de-rodilla-que-empeora-al-bajar-escaleras).
+
+## Lo primero que pregunto
+
+Cuando alguien me cuenta que le duele la rodilla al correr, le pregunto **cuánto tiempo llevaba corriendo cuando empezó**. Es un dato sencillo y ayuda a describir la molestia al facultativo. Por sí solo no dice cuál es la causa.
 
 ## Qué ocurre exactamente
 
-Durante la carrera, la cintilla roza repetidamente contra el cóndilo femoral externo —una prominencia ósea justo por encima de la rodilla— en el momento en que el pie contacta con el suelo. Con el volumen de kilómetros suficiente, ese rozamiento acumulado inflama la bursa que amortigua el contacto y la propia cintilla.
+Durante años se ha explicado como un roce: la cintilla pasaría una y otra vez sobre el hueso de la cara externa de la rodilla hasta irritarse. Es la explicación que más vas a encontrar.
 
-El dolor aparece casi siempre en el mismo punto del recorrido: habitualmente entre los 15 y los 30 minutos de carrera, cuando la musculatura está caliente. Obliga a parar. Cede con el reposo y vuelve en la siguiente salida.
+Algunos estudios de anatomía la discuten. Proponen que la cintilla apenas se desplaza y que lo que se irrita es el tejido que queda comprimido debajo. El mecanismo sigue en discusión.
 
-## Por qué no es un problema de rodilla
+## Qué puede influir
 
-> La rodilla es el lugar donde duele, no el lugar donde está el problema.
+No suele haber una causa única. Entre los factores que se describen están:
 
-Las causas reales suelen estar en otros niveles:
+- **Un aumento brusco del entrenamiento**, en distancia o en intensidad
+- **Poco descanso** entre sesiones
+- **La superficie**: correr siempre por el mismo lado de una carretera inclinada
+- **Falta de fuerza** en la cadera, los glúteos o el abdomen
 
-- **Debilidad del glúteo medio**: no estabiliza correctamente la cadera en el apoyo, lo que aumenta la tensión en toda la cintilla
-- **Hiperpronación**: el exceso de rotación interna del pie transmite tensión hacia arriba en cadena
-- **Incremento brusco del volumen de entrenamiento**: el tejido conectivo tarda más en adaptarse que los músculos
-- **Superficie de carrera**: correr siempre en el mismo sentido de una carretera inclinada
+> Que el pie prone no demuestra que esa sea la causa del dolor.
 
-## Tratamiento y prevención
+## Qué observar y qué contar en consulta
 
-- Reducir temporalmente el volumen de kilómetros —no parar completamente si no es necesario
-- Fortalecer el glúteo medio con ejercicios de abducción de cadera
-- Revisar la pisada y valorar si hay hiperpronación que necesite corrección
-- Trabajo de foam roller en la cara lateral del muslo para reducir tensión
-- Incrementos de carga no superiores al 10% semanal
+- En qué punto te duele: por fuera, por delante, por dentro o detrás
+- Cuánto tiempo llevabas corriendo cuando empezó, y si te obligó a parar
+- Si cede con el reposo y vuelve en la siguiente salida
+- Qué cambió en las semanas anteriores: distancia, ritmo, cuestas, terreno o descanso
+- Qué zapatillas usabas y desde cuándo
+- Si has tenido antes lesiones u operaciones en la rodilla, la cadera o el tobillo
 
-El retorno a la carrera debe ser progresivo. Volver demasiado pronto es la causa principal de recaída.`
+## Qué tratamiento se plantea
+
+Lo habitual es un tratamiento sin cirugía: reposo de la actividad que provoca el dolor, fisioterapia y una vuelta gradual. Los ejercicios, la carga y el momento de volver los marca el facultativo o fisioterapia. No hay un porcentaje semanal que sirva para todos.
+
+## Qué puedo aportar desde la ortopedia
+
+La plataforma me permite observar la marcha, la pisada y el reparto de presiones. Es una valoración técnica del apoyo, no un diagnóstico de la rodilla. Si el facultativo se plantea una plantilla, esos datos le sirven de apoyo, y yo la fabrico o la adapto según lo indicado.
+
+## Cuándo consultar
+
+Si el dolor no mejora en unas semanas, pide valoración médica.
+
+**No esperes a ese plazo** y busca atención urgente si:
+
+- El dolor es muy intenso
+- No puedes mover la rodilla o apoyar la pierna
+- Está muy hinchada o ha cambiado de forma
+- Se bloquea, falla o da chasquidos dolorosos
+- Está caliente o enrojecida y tienes fiebre o escalofríos
+
+## Fuentes
+
+- [AAOS: síndrome de la cintilla iliotibial](https://orthoinfo.aaos.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/) (en inglés)
+- [Fairclough y otros, 2007: ¿es de verdad un síndrome de roce?, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/16996312/) (en inglés)
+- [NHS: dolor de rodilla](https://www.nhs.uk/symptoms/knee-pain/) (en inglés)`
   },
 
   /* ── 9. PERSONAS MAYORES ── */
@@ -867,42 +912,77 @@ Pide valoración médica si el dolor no mejora, notas hormigueo o pérdida de se
     id: 16,
     cat: 'dolor',
     title: 'Hallux valgus (juanete): cuándo operar y cuándo no',
-    excerpt: 'El juanete es una de las deformidades del pie más frecuentes. Pero no toda desviación del dedo gordo necesita cirugía. Entender en qué fase estás y qué opciones conservadoras existen puede ahorrarte una operación innecesaria.',
+    excerpt: 'El juanete es una de las deformidades del pie más frecuentes, y no siempre hay que operarlo. Te explico qué pueden hacer el calzado y una plantilla, qué no pueden hacer y cuándo se valora la cirugía.',
     date: '7 abr 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['juanete', 'hallux valgus', 'pie', 'cirugía'],
-    content: `El hallux valgus —conocido popularmente como juanete— es la desviación hacia fuera del dedo gordo del pie, con la consiguiente prominencia ósea en el lado interno de la articulación metatarsofalángica. Afecta a alrededor del 23% de la población adulta y al 35% de los mayores de 65 años. Es notablemente más frecuente en mujeres.
+    content: `El hallux valgus, conocido como juanete, es la desviación del dedo gordo del pie hacia los demás dedos. En el lado interno aparece un bulto en la base del dedo. Es muy frecuente, sobre todo en mujeres y con la edad.
 
-## Qué lo causa
+Aquí me centro en la decisión de operar o no. Si quieres empezar por qué es y por qué aparece, lee [Juanete: qué es y cuándo puede ayudar una plantilla](/bionica/juanete-que-es-por-que-aparece-y-cuando-puede-ayudar-una).
 
-El hallux valgus tiene un componente hereditario claro: si tu madre o abuela lo tienen, es probable que tú también lo desarrolles. Pero el factor genético predispone; el calzado acelera o frena el proceso.
+## Qué puede influir
 
-El calzado de puntera estrecha y tacón alto concentra el peso del cuerpo en el antepié y comprime los dedos hacia el eje central, forzando la desviación del dedo gordo de forma progresiva y sistemática.
+Suele haber más de un factor. Influyen los antecedentes familiares, la forma del pie y algunas enfermedades, como la artritis reumatoide. El calzado estrecho, en punta o con mucho tacón aprieta los dedos y puede empeorar las molestias.
 
-Otros factores contribuyentes: pie plano, hiperlaxitud ligamentosa, y determinadas enfermedades reumáticas como la artritis reumatoide.
+## El tamaño no lo decide todo
 
-## Grados y síntomas
+El grado se mide en una radiografía, pero no siempre coincide con lo que duele. Hay juanetes grandes que apenas molestan y otros pequeños que impiden encontrar un zapato cómodo. Lo que conviene contar en consulta es:
 
-La deformidad se clasifica en leve, moderada y severa según el ángulo de desviación medido en radiografía. No siempre hay correlación entre el grado radiológico y los síntomas:
+- Dónde duele: en el bulto, dentro de la articulación o en la planta
+- Con qué zapatos y actividades aparece
+- Si ha cambiado en los últimos meses
+- Si los otros dedos se montan, se doblan o rozan
+- Qué has probado ya y cómo te fue
 
-- **Leve a moderada**: dolor en la prominencia por rozamiento con el calzado, dificultad para encontrar zapatos cómodos
-- **Moderada a severa**: dolor articular por artrosis secundaria, deformidad de los dedos adyacentes (dedos en garra, dedo en martillo), alteración del patrón de marcha
+## Qué se puede hacer sin operar
 
-## Opciones conservadoras
+Estas medidas buscan aliviar. **No corrigen la desviación.**
 
-El tratamiento conservador no corrige la deformidad estructural —eso solo lo puede hacer la cirugía— pero puede controlar los síntomas durante años:
+- **Calzado con espacio delante**, tacón bajo y suela blanda y estable
+- **Protectores o almohadillas** para evitar el roce. Si aprietan más el bulto, pueden empeorarlo
+- **Plantillas**, cuando el facultativo las indica para repartir la carga y aliviar
 
-- **Calzado ancho en puntera**: elimina el rozamiento y reduce el dolor de forma inmediata
-- **Separadores interdigitales y protectores de silicona**: alivian la presión sobre la prominencia
-- **Plantillas ortopédicas**: corrigen la distribución de carga y pueden frenar la progresión en deformidades leves
-- **Ejercicios de movilidad del dedo gordo**: mantienen el rango articular y reducen la rigidez
+> No hay pruebas suficientes de que una plantilla frene el avance del juanete. Una revisión de 2024 encontró pocos estudios y con resultados distintos entre sí.
 
-> El tratamiento conservador no revierte el juanete. Su objetivo es controlar el dolor y frenar la progresión. Si la calidad de vida ya está comprometida, la cirugía merece valorarse.
+## Qué miro en el zapato
 
-## Cuándo tiene sentido operar
+Si hay roce sobre el juanete, compruebo el espacio **a la altura de los metatarsos**, que es donde el pie suele ser más ancho. Si falta, valoro una horma más amplia o si un zapatero puede dar espacio en ese punto, según el material.
 
-Las indicaciones quirúrgicas más sólidas son: dolor articular que no responde al tratamiento conservador, deformidad severa que limita significativamente las actividades de la vida diaria, y complicaciones estructurales como artrosis articular avanzada. La edad no es una contraindicación en sí misma, aunque el tiempo de recuperación es más largo en personas mayores.`
+Si traes calzado usado, miro el desgaste y cómo caminas con él. Cuando hay una plantilla prescrita, compruebo también que quepa sin apretar el pie.
+
+Eso es la parte técnica. Si hace falta tratamiento, y cuál, lo decide el facultativo.
+
+## Cuándo se valora operar
+
+La cirugía es la forma de corregir la deformidad. Se plantea cuando el juanete **duele mucho o afecta de forma importante a tu vida** y las medidas sencillas no han bastado. No se recomienda solo para cambiar el aspecto del pie.
+
+La decisión la tomas con el facultativo. Estas preguntas pueden ayudarte:
+
+- ¿Qué mejoría se puede esperar en mi caso y qué riesgos hay?
+- ¿Puede volver a salir?
+- ¿Cuánto tiempo tardaré en apoyar, trabajar o conducir?
+- ¿Qué pasa si espero?
+
+## Cuándo consultar
+
+Si el dolor no mejora tras unas semanas con un calzado más ancho, pide valoración médica.
+
+**No esperes a ese plazo** si:
+
+- El dolor te impide hacer tu vida normal
+- El juanete está empeorando
+- Tienes diabetes, aunque duela poco
+- Hay una herida o la piel está abierta
+- Aparece en un niño o un adolescente
+
+Si la zona se pone roja, caliente y muy dolorida, o tienes fiebre, busca atención médica pronto. Podría ser una infección o un ataque de gota.
+
+## Fuentes
+
+- [NHS: juanetes](https://www.nhs.uk/conditions/bunions/) (en inglés)
+- [AAOS: juanetes](https://orthoinfo.aaos.org/en/diseases--conditions/bunions/) (en inglés)
+- [Revisión sobre ortesis y hallux valgus, 2024, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/39240758/) (en inglés)`
   },
 
   /* ── 17. MOVILIDAD ── */
@@ -1020,34 +1100,64 @@ Si el dolor viene de un golpe reciente y no puedes apoyar, el pie ha cambiado de
     id: 19,
     cat: 'mayores',
     title: 'Adaptaciones ortopédicas tras un ictus: qué papel juega el técnico ortoprotésico',
-    excerpt: 'Después de un ictus, la recuperación de la movilidad es uno de los mayores retos para el paciente y su familia. Las ortesis y adaptaciones funcionales forman parte del equipo rehabilitador desde el primer momento.',
+    excerpt: 'Después de un ictus, recuperar movilidad es uno de los mayores retos para la persona y su familia. Te explico para qué puede servir una ortesis, quién la indica y qué compruebo yo cuando la adapto.',
     date: '17 abr 2025',
     readTime: '7 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['ictus', 'hemiplejía', 'rehabilitación', 'ortesis'],
-    content: `El ictus —accidente cerebrovascular— produce daño neurológico que puede afectar de muy diversas formas a la función motora. La hemiplejía (parálisis de un lado del cuerpo) y la hemiparesia (debilidad parcial) son las secuelas motoras más frecuentes. La recuperación es un proceso largo que implica a varios profesionales, y el técnico ortoprotésico tiene un papel específico y complementario al del fisioterapeuta y el médico rehabilitador.
+    content: `Un ictus puede afectar al movimiento de formas muy distintas. Son frecuentes la **hemiplejia** (parálisis de un lado del cuerpo) y la **hemiparesia** (pérdida de fuerza en un lado). La recuperación implica a varios profesionales, y el técnico ortoprotésico tiene un papel concreto dentro de ese equipo.
 
-## Fases de la rehabilitación y papel de la ortopedia
+> Si alguien tiene de repente la cara caída de un lado, debilidad en un brazo o dificultad para hablar, llama al **112**. No esperes a ver si se le pasa.
 
-**Fase aguda (primeras semanas)**: el objetivo es prevenir complicaciones secundarias. Las posiciones incorrectas durante esta fase pueden generar retracciones musculares y deformidades difíciles de revertir más adelante. El uso de ortesis de posicionamiento —férulas que mantienen el tobillo en posición neutra durante el reposo— es habitual y precoz.
+## Quién decide y qué hago yo
 
-**Fase subaguda (semanas a meses)**: a medida que se trabaja la recuperación motora, aparecen las necesidades funcionales. Si hay pie equino o paresia del pie, una AFO (ortesis tobillo-pie) permite trabajar la marcha en fisioterapia y ganar autonomía antes. La ortesis no frena la recuperación neurológica: la facilita al permitir que el paciente practique el patrón de marcha correcto.
+**El facultativo** valora a la persona y prescribe la ortesis: qué busca, en qué posición y cuándo debe llevarse. **Fisioterapia y terapia ocupacional** trabajan el movimiento y las actividades del día a día.
 
-**Fase crónica**: cuando la recuperación se estabiliza, la ortesis puede ser permanente o puede retirarse si el control muscular es suficiente. En algunos pacientes, la solución definitiva es una ortesis de uso diario; en otros, con rehabilitación suficiente, puede prescindirse de ella.
+**Yo adapto la ortesis a esa indicación.** Puede ser prefabricada o a medida. No decido si hace falta ni cambio el objetivo por mi cuenta.
 
-## El abordaje del miembro superior
+## Un ejemplo de mi trabajo: las ortesis de reposo
 
-La mano y el brazo también pueden verse afectados. Las ortesis de muñeca y mano tienen dos funciones en el post-ictus:
+Adapto ortesis de posicionamiento para el pie o la mano. Son las que mantienen la extremidad en una postura determinada mientras la persona descansa.
 
-**Posicionamiento**: mantener la muñeca y los dedos en posición funcional para prevenir retracciones por espasticidad. Se usan durante las horas de reposo.
+En la prueba compruebo dos cosas:
 
-**Función**: ortesis que asisten activamente el agarre o la apertura de la mano. Mucho más sofisticadas y especializadas. Se prescriben cuando hay suficiente función residual para beneficiarse de la asistencia.
+- Que la extremidad pueda **reposar en la posición prescrita**
+- Que no aparezcan **puntos de sobrecarga**
 
-> La ortesis no es el objetivo. Es una herramienta para que el paciente pueda alcanzar sus objetivos funcionales: caminar, vestirse, participar en la vida diaria.
+Si la posición no se consigue o la ortesis presiona donde no debe, hay que revisarla. Si el problema no es de ajuste, lo valora el equipo que lleva a la persona.
 
-## Coordinación con el equipo
+## Ortesis para caminar
 
-El técnico ortoprotésico no trabaja solo. En el contexto del ictus, la relación con el médico rehabilitador y el fisioterapeuta es esencial. El fisio trabaja el movimiento; el técnico proporciona el soporte externo que hace posible ese movimiento cuando la musculatura todavía no puede hacerlo sola. Son roles complementarios, no alternativos.`
+Cuando cuesta levantar la punta del pie o controlar el tobillo o la rodilla al apoyar, el equipo puede plantear una **ortesis de tobillo y pie**, también llamada AFO. La guía británica NICE aconseja valorarla dentro del programa de rehabilitación y comprobar la comodidad, la velocidad y la facilidad al caminar. También hay que ver si la persona puede ponérsela o si tendrá ayuda.
+
+Puede ser temporal o mantenerse más tiempo. Eso depende de la evolución y lo decide el equipo. Explico más sobre este problema en [Pie equino](/bionica/pie-equino-que-es-por-que-ocurre-y-como-se-trata-en-adultos).
+
+## Muñeca y mano
+
+No se recomiendan de rutina a toda persona con debilidad en el brazo después de un ictus. La misma guía propone considerarlas en casos concretos, por ejemplo si la mano está inmóvil o muy tensa. Los objetivos pueden ser:
+
+- **Posición**: mantener el recorrido de la articulación y la longitud de los tejidos
+- **Función**: ayudar a agarrar o a usar la mano
+- **Cuidado**: facilitar la higiene o la comodidad
+
+> La ortesis no es el objetivo. Es una herramienta para que la persona pueda acercarse a los suyos: caminar, vestirse, participar en la vida diaria.
+
+## Qué vigilar en casa
+
+Después de un ictus puede haber menos sensibilidad. La persona puede no notar que algo le aprieta, así que **mirar la piel** es tan importante como preguntar. Pide que te enseñen a poner, quitar y cuidar la ortesis, y a quién llamar si hay dudas.
+
+Consulta con el equipo que la ha indicado si ves:
+
+- Rojeces o marcas que no desaparecen al quitarla
+- Heridas, ampollas o piel abierta
+- Hinchazón, cambio de color o más dolor
+- Que ya no encaja como el primer día
+
+## Fuentes
+
+- [NICE: rehabilitación después de un ictus, NG236](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) (en inglés)
+- [NHS: síntomas de un ictus](https://www.nhs.uk/conditions/stroke/symptoms/) (en inglés)
+- [NHS: recuperación después de un ictus](https://www.nhs.uk/conditions/stroke/recovery/) (en inglés)`
   },
 
   /* ── 20. DEPORTE Y SALUD ── */
@@ -1094,36 +1204,63 @@ Una plantilla no asegura más rendimiento ni evita por sí sola una lesión. Si 
     id: 21,
     cat: 'consejos',
     title: '¿Qué es un técnico ortoprotésico y qué hace exactamente?',
-    excerpt: 'La primera pregunta que me hacen muchos pacientes cuando entran por la puerta es: "¿usted es el médico?" No, no soy el médico. Soy algo distinto, con una formación específica y un papel concreto. Te lo explico sin rodeos.',
+    excerpt: '«¿Usted es el médico?» No, no soy el médico. Soy técnico ortoprotésico, con una formación específica y un papel concreto. Te explico qué hago, qué no hago y qué traer a la consulta.',
     date: '6 may 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['técnico ortoprotésico', 'ortopedia', 'formación', 'prescripción', 'ortesis'],
-    content: `"¿Usted es el médico?" Es la pregunta que más veces me han hecho al entrar por primera vez en la consulta. La respuesta es no. Soy técnico ortoprotésico. Y si no sabes muy bien qué significa eso, no te preocupes: no eres el único.
+    content: `«¿Usted es el médico?» Es una pregunta que me han hecho muchas veces. La respuesta es no. Soy técnico ortoprotésico. Y si no sabes muy bien qué significa eso, no te preocupes: no eres el único.
 
 ## Qué estudia un técnico ortoprotésico
 
-La formación oficial es el **Técnico Superior en Ortoprótesis y Productos de Apoyo**, un ciclo de Grado Superior dentro de la familia sanitaria. Son dos años y unas 2.000 horas que combinan anatomía, fisiopatología, biomecánica, tecnología de materiales y mucha práctica real en centros de trabajo.
+El título oficial es **Técnico Superior en Ortoprótesis y Productos de Apoyo**, un ciclo de grado superior de la familia de Sanidad. Son 2.000 horas.
 
-No es una carrera universitaria, pero tampoco es poco: hay que entender cómo funciona el cuerpo humano, qué pasa cuando algo falla y cómo diseñar un dispositivo que lo compense. Y después saber fabricarlo con las manos.
+No es una carrera universitaria. Prepara para diseñar, elaborar y adaptar ortesis, prótesis y productos de apoyo, siguiendo la prescripción, y para hacer su seguimiento. Hay que entender cómo funciona el cuerpo y también saber fabricar.
 
 ## Lo que hago y lo que no hago
 
-Aquí está la confusión habitual: el técnico ortoprotésico **no prescribe**, aplica la prescripción.
+**El facultativo** hace la valoración clínica, diagnostica y prescribe.
 
-El médico —traumatólogo, rehabilitador, neurólogo— es quien decide que necesitas, por ejemplo, una ortesis de tobillo o una plantilla correctora. Yo recibo esa prescripción y me encargo de todo lo demás: valorarte físicamente, diseñar el dispositivo específico para tu anatomía, fabricarlo o adaptarlo, ajustarlo hasta que funcione bien y hacer el seguimiento.
+**Yo no diagnostico ni prescribo.** Recojo información, observo, hago el estudio técnico y fabrico o adapto el producto según lo indicado. Después compruebo el ajuste contigo.
 
-En la práctica, la consulta conmigo no se parece en nada a una compra en una tienda. Te miro caminar, mido, hago preguntas, analizo. Y si algo no está bien en el ajuste después de unos días, vuelves y lo corregimos.
+> Cuando hablo de «valoración técnica» me refiero a cómo apoyas, cómo caminas y cómo te queda la pieza. No es un diagnóstico.
+
+## Cómo trabajo cuando vienes
+
+Empiezo por preguntar: qué molestias tienes, qué actividad haces, qué calzado usas y si has tenido operaciones o lesiones, por ejemplo de rodilla o esguinces. Si traes informes, los tengo en cuenta.
+
+Si hacemos un estudio de la pisada, te veo **descalzo y con tu calzado habitual**, el de trabajo o el de deporte, según el caso. El informe recoge:
+
+- El apoyo de pie, en parado
+- La media de varias pasadas caminando
+- La secuencia de imágenes del paso
+- Lo que me has contado
+- Mi valoración técnica del apoyo y la marcha
+
+Si falta una valoración clínica, remito el informe al facultativo. Lo explico paso a paso en [Qué esperar de un estudio biomecánico](/bionica/que-esperar-de-un-estudio-biomecanico-el-proceso-paso-a-paso).
 
 ## Cómo encajo con el resto del equipo
 
-**Con el fisioterapeuta**: él trabaja el movimiento; yo proporciono el soporte externo que permite que ese movimiento ocurra cuando el cuerpo aún no puede hacerlo solo. Es trabajo en paralelo, no en competencia.
+**Con el facultativo**: valora, diagnostica y prescribe. Yo llevo esa prescripción a una pieza concreta. Si veo que algo no encaja con la persona o con su calzado, lo hablo con quien la ha prescrito.
 
-**Con el médico**: él diagnostica y prescribe; yo ejecuto con criterio técnico propio. Si algo de la prescripción no es compatible con la anatomía real del paciente, lo hablo con el especialista.
+**Con fisioterapia**: trabaja el movimiento y la recuperación. Yo me ocupo de que la ortesis o la plantilla se ajuste a lo indicado.
 
-**Con el podólogo**: tiene competencia específica sobre el pie. Muchas veces trabajamos con la misma persona desde ángulos distintos.
+**Con podología**: está especializada en el pie. Podemos coincidir con la misma persona desde trabajos distintos.
 
-> Lo más útil que puedes hacer si vas a venir a consulta: traer la prescripción médica si la tienes, y el calzado que usas habitualmente. Esos dos elementos dicen mucho antes de empezar.`
+Un ejemplo de ese trabajo en equipo está en [Adaptaciones ortopédicas tras un ictus](/bionica/adaptaciones-ortopedicas-tras-un-ictus-que-papel-juega-el).
+
+## Qué traer a la consulta
+
+- La prescripción, si la tienes
+- Los informes que quieras que tenga en cuenta
+- El calzado que más usas, también el de trabajo o deporte
+- Las plantillas u ortesis que lleves ahora
+
+== No soy el médico. Soy quien convierte una prescripción en una pieza que puedas usar, y quien comprueba contigo cómo se ajusta.
+
+## Fuentes
+
+- [BOE: Real Decreto 905/2013, título de Técnico Superior en Ortoprótesis y Productos de Apoyo](https://www.boe.es/eli/es/rd/2013/11/22/905)`
   },
 
   /* ── 22. PIES ── */
@@ -1691,65 +1828,65 @@ Pide **valoración médica** si el dolor empeora, vuelve una y otra vez, lleva d
   {
     id: 32,
     cat: 'consejos',
-    title: 'Alzas ortopédicas: cuándo poner un alza y cuándo el cuerpo ya se ha adaptado',
-    excerpt: 'Tener una pierna más corta que la otra es muy frecuente. Pero no toda dismetría necesita corrección. A veces el cuerpo ha encontrado su propio equilibrio, y añadir un alza puede generar más problemas de los que resuelve. Te explicamos cuándo tiene sentido y cuándo hay que ir con calma.',
+    title: 'Alzas ortopédicas: quién indica la altura y cómo se adapta al zapato',
+    excerpt: 'Tener una pierna algo más corta que la otra es frecuente, y no siempre hay que corregirlo. Te explico quién decide si hace falta un alza y en qué me fijo para que quepa y funcione en tu zapato.',
     date: '10 jun 2026',
     readTime: '7 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['alza ortopédica', 'dismetría', 'pierna corta', 'plantilla', 'biomecánica'],
-    content: `La dismetría de miembros inferiores —tener una pierna más corta que la otra— es mucho más frecuente de lo que se cree. Se estima que entre el 60 y el 70% de la población tiene algún grado de diferencia de longitud entre ambas piernas. La gran mayoría nunca lo sabe, nunca lo nota y nunca necesita tratamiento.
+    content: `Tener una pierna algo más larga que la otra, lo que se llama **dismetría**, es muy frecuente. Más de la mitad de la población tiene una pequeña diferencia, y lo normal es que no dé problemas.
 
-Entonces, ¿cuándo sí importa? ¿Y cuándo se pone un alza?
+Entonces, ¿cuándo importa? ¿Y quién decide si se pone un alza?
 
 ## Dos tipos de dismetría: estructural y funcional
 
-Antes de hablar de corrección, es fundamental distinguir de qué tipo de dismetría se trata.
+**Estructural**: hay una diferencia real en la longitud de los huesos. Puede ser de nacimiento o aparecer después, por ejemplo tras una fractura o una cirugía.
 
-**Dismetría estructural**: hay una diferencia real en la longitud del hueso. Puede ser congénita (de nacimiento) o adquirida (tras fractura, cirugía de cadera o rodilla, enfermedad ósea). Esta diferencia existe independientemente de la postura.
+**Funcional**: los huesos miden igual o casi, pero la postura, una contractura o la posición de la pelvis hacen que el cuerpo funcione *como si* hubiera una pierna más corta.
 
-**Dismetría funcional**: la longitud ósea es igual o muy similar, pero la postura, la tensión muscular o una alteración de la pisada hacen que el cuerpo funcione *como si* hubiera una diferencia. Un pie más pronado que el otro, una pelvis inclinada por acortamiento del cuadrado lumbar, una escoliosis funcional... todo esto puede simular una pierna corta sin que exista diferente longitud ósea real.
+> Distinguir una de otra forma parte de la valoración médica. No se puede decidir un alza solo porque la pelvis parezca inclinada o un zapato se gaste más que el otro.
 
-Tratar una dismetría funcional con un alza es un error frecuente. El alza añade corrección donde no hay problema estructural y puede agravar el desequilibrio postural que estaba causando la aparente diferencia.
+## Cómo se mide
 
-> Antes de poner cualquier alza, es imprescindible determinar si la dismetría es estructural o funcional. Sin ese diagnóstico, la intervención puede ser contraproducente.
+Se puede medir de pie, colocando alzas de altura conocida bajo la pierna corta hasta nivelar la pelvis. La cinta métrica orienta, pero tiene margen de error. Si hace falta más precisión, el facultativo puede pedir una radiografía u otra prueba de imagen.
 
 ## ¿A partir de qué diferencia se corrige?
 
-No existe un umbral universal. Las guías clínicas hablan de forma general de diferencias mayores a 10-15 mm como punto a partir del cual la corrección empieza a tener más beneficio que riesgo. Pero esto no es una regla absoluta.
+No hay una cifra que sirva para todos. Las diferencias de más de 2 cm son las que más se asocian con problemas, pero también cuentan los síntomas, la edad, la causa y cuánto tiempo lleva la persona así.
 
-Lo que realmente importa es si esa diferencia está generando síntomas: dolor lumbar asimétrico, dolor de cadera o rodilla del lado de la pierna corta, desgaste desigual del calzado, inclinación visible de la pelvis, escoliosis secundaria.
+Una revisión de 2018 encontró que las alzas podían reducir el dolor y mejorar la función en adultos con dismetría y dolor. La calidad de esos estudios era baja, y faltan datos para saber desde qué diferencia conviene corregir y con qué pauta.
 
-Hay personas con 20 mm de diferencia que no tienen ningún síntoma y llevan años funcionando perfectamente sin corrección. Hay personas con 8 mm que presentan dolor lumbar crónico claramente relacionado con la dismetría. El síntoma es el que guía la decisión, no solo el número.
+**La altura viene indicada en la prescripción.** También si se corrige toda la diferencia o solo una parte, y si se hace por etapas. Yo no la calculo por mi cuenta.
 
-## La tolerancia a la corrección: por qué no se corrige todo de golpe
+## Qué hago yo: que esa altura quepa en tu zapato
 
-Aquí está el punto que más sorprende a los pacientes: **no siempre se corrige la totalidad de la diferencia, y nunca de una vez**.
+Con la altura indicada, miro el calzado que vas a usar:
 
-Cuando el cuerpo lleva años —o décadas— compensando una dismetría, ha adaptado toda su cadena musculoesquelética a ese desequilibrio. La columna ha desarrollado curvas compensatorias, los músculos tienen longitudes y tensiones asimétricas, las articulaciones han distribuido las cargas según esa realidad. Todo eso es la adaptación del cuerpo.
+- **Hasta unos 1,5 cm**: suelo valorar una adaptación interior
+- **Si hace falta más altura o el zapato queda justo**: me fijo sobre todo en la **altura de la caña**. Al subir el talón, el pie puede quedarse sin sujeción
+- **Si no cabe bien**: valoro otro calzado o incorporar parte de la elevación por fuera, en la suela
 
-Si de repente se pone un alza de 15 mm para "corregir" la diferencia completa, el sistema recibe un cambio brusco al que no está preparado. El resultado puede ser dolor lumbar agudo, contracturas, o incluso empeorar los síntomas que se querían mejorar.
+El centímetro y medio es una referencia de mi taller, no una norma. Un zapato bajo puede quedarse corto antes, y uno con buena caña puede admitir algo más.
 
-La corrección debe ser progresiva. Lo habitual es empezar con un tercio o la mitad de la diferencia real y evaluar la respuesta. Si el cuerpo tolera bien —los síntomas mejoran sin aparecer síntomas nuevos— se aumenta gradualmente. En algunos pacientes con adaptaciones muy consolidadas, la corrección óptima final puede ser menor que la diferencia estructural medida.
+## Qué contar cuando la pruebas
 
-## Cómo se mide correctamente la dismetría
+- Si el talón se sale o el zapato roza
+- Si te notas inestable
+- Si aparece un dolor nuevo en la espalda, la cadera, la rodilla o el pie
+- Si usas otros zapatos en casa o en el trabajo, porque el alza no estará en ellos
 
-La medición clínica con cinta métrica (desde espina ilíaca anterosuperior hasta maléolo interno) tiene limitaciones importantes porque incorpora también las asimetrías posturales. Es útil como orientación, pero no suficiente.
+> No añadas ni quites altura por tu cuenta. Si algo no va bien, yo reviso el ajuste, y el facultativo decide si hay que cambiar la altura.
 
-**La radiografía en bipedestación** (telerradiografía de miembros inferiores en carga) es el método de referencia para medir la diferencia real de longitud ósea. Proporciona la medida real, no influida por la postura.
+## Cuándo consultar
 
-Con esa medida objetiva y la exploración clínica completa es posible tomar decisiones fundadas sobre si corregir, cuánto corregir y a qué ritmo.
+Pide valoración médica si notas que una pierna parece más corta y antes no lo parecía, si tienes dolor o cojera, o si lo observas en un niño. Tras una caída o un golpe, busca atención urgente si no puedes apoyar o la pierna ha cambiado de forma.
 
-## Tipos de corrección: plantilla vs alza de tacón vs modificación del calzado
+== El facultativo valora la diferencia e indica la altura. Yo la adapto al zapato y compruebo que puedas usarla.
 
-**Hasta 10 mm**: puede incorporarse en una plantilla interna elevando el tacón de la plantilla. Es la solución más cómoda y discreta. La mayoría de los zapatos y zapatillas pueden alojarla.
+## Fuentes
 
-**Entre 10 y 20 mm**: combinación de elevación interna (parte dentro del zapato) y elevación externa (modificación de la suela del calzado). Superar los 10 mm solo con plantilla interna hace el zapato muy incómodo y eleva el talón en exceso respecto al antepié.
-
-**Más de 20 mm**: la corrección externa del calzado es imprescindible. Puede hacerse en un zapatero especializado o trabajando directamente con el técnico ortoprotésico. En diferencias muy grandes (más de 40-50 mm), pueden requerirse adaptaciones más complejas del calzado.
-
-!! Empieza siempre con menos corrección de la que crees necesitar | Evalúa la respuesta durante 3-4 semanas antes de ajustar | Si aparecen nuevos dolores al poner el alza, reduce la corrección | No corras: el cuerpo necesita tiempo para adaptarse a cualquier cambio biomecánico
-
-== La dismetría necesita diagnóstico antes de corrección. Saber si es estructural o funcional, medir con precisión y respetar la tolerancia del cuerpo son los tres pilares de una intervención bien hecha. Un alza mal indicada puede generar más problemas que la dismetría que intentaba corregir.`
+- [AAOS: diferencia de longitud de las piernas](https://orthoinfo.aaos.org/en/diseases--conditions/limb-length-discrepancy/) (en inglés)
+- [Revisión sobre alzas en adultos con dolor, 2018, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/29229292/) (en inglés)`
   },
 
 
@@ -1757,39 +1894,68 @@ Con esa medida objetiva y la exploración clínica completa es posible tomar dec
   {
     id: 33,
     cat: 'dolor',
-    title: 'Ese dolor en la parte delantera del pie: qué es y por qué no desaparece solo',
-    excerpt: 'Duele justo donde los dedos se unen al resto del pie. Empeora al final del día o después de mucho andar. A veces es como pisar una piedra que no existe. Se llama metatarsalgia, y tiene solución en la mayoría de los casos.',
+    title: 'Ese dolor en la parte delantera del pie: qué puede ser y cuándo consultar',
+    excerpt: 'Duele donde los dedos se unen al resto del pie. A veces es como pisar una piedra que no existe. Te explico qué se entiende por metatarsalgia, qué miro en el zapato y cuándo conviene consultar.',
     date: '16 oct 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['metatarsalgia', 'pie', 'dolor planta', 'plantilla', 'biomecánica', 'pies'],
-    content: `Una de las descripciones que más escucho en consulta cuando alguien viene con este dolor es: "es como si hubiera una piedra pequeña dentro del zapato, pero cuando lo quito no hay nada". La gente asiente enseguida porque se reconoce. Eso es metatarsalgia.
+    content: `Una de las descripciones que más escucho es: «es como si tuviera una piedra pequeña dentro del zapato, pero me lo quito y no hay nada».
 
-El dolor se localiza en la parte delantera de la planta, justo detrás de los dedos. No en el talón, no en el arco: ahí, en la bola del pie. Suele empeorar a lo largo del día, con calzado cerrado, o al caminar descalzo sobre suelo duro.
+Cuando el dolor está en la parte delantera de la planta, justo detrás de los dedos, se habla de **metatarsalgia**. Es el nombre de una zona que duele, no de una causa. Suele notarse más al caminar, al pasar mucho rato de pie o con algunos zapatos.
 
-## Por qué duele exactamente ahí
+## Por qué duele ahí
 
-Los metatarsianos terminan en unas cabezas que forman la bola del pie. En cada paso, durante el despegue, esa zona soporta todo el peso del cuerpo. Cuando la carga se distribuye bien entre las cinco cabezas, no pasa nada. Cuando se concentra en dos o tres, empieza la inflamación.
+Los metatarsianos son los huesos largos del pie. Sus extremos forman la bola del pie, que recibe mucha carga cada vez que despegas el talón del suelo. Hay varias cosas que pueden aumentar esa carga o irritar la zona:
 
-¿Por qué se concentra? Puede ser por el arco transversal del antepié que se ha aplanado con los años, por un juanete que hace que el dedo gordo deje de cargar su parte y la transfiera a los metatarsianos centrales, o simplemente por muchas horas de pie con calzado que no reparte bien la presión.
+- Un calzado estrecho, con tacón alto o con la suela muy fina
+- Más actividad de la habitual, sobre todo correr o saltar
+- Un juanete u otros cambios en la forma de los dedos
+- Muchas horas de pie
 
-> Hay un error muy común: tratar el síntoma sin buscar la causa. Si el metatarsiano que sobrecarga lo está haciendo por culpa de un juanete no corregido, poner una almohadilla ayuda, pero no resuelve del todo el problema.
+> Un mapa de presiones puede mostrar dónde cargas más. No demuestra por sí solo por qué te duele.
+
+Tienes una explicación más general en [Metatarsalgia: por qué duele la planta del pie](/bionica/metatarsalgia-por-que-duele-la-planta-del-pie-al-caminar).
 
 ## Una cosa aparte: el neuroma de Morton
 
-Si el dolor es más bien quemante, con hormigueo o sensación rara en los dedos, y mejora claramente al descalzarse y apretar la zona con los dedos, puede que no sea metatarsalgia común sino un neuroma de Morton. Es un engrosamiento del nervio que pasa entre el tercer y cuarto dedo.
+Es un engrosamiento del tejido que rodea un nervio del pie. Puede dar un dolor quemante o como un pinchazo entre el tercer y el cuarto dedo, a veces con hormigueo. También puede notarse como una piedra en el zapato, así que esa sensación no basta para distinguirlo. El diagnóstico lo hace el facultativo.
 
-Vale la pena comentárselo al médico porque el diagnóstico se hace con ecografía y el enfoque es algo diferente.
+## Qué miro en tu calzado
 
-## Qué suele ayudar
+Si traes calzado usado, reviso el desgaste y cómo caminas con él. Después miro:
 
-**Una plantilla con soporte metatarsal**: es lo que mejor funciona en la mayoría de los casos. Una pequeña almohadilla colocada justo detrás de las cabezas redistribuye la presión y el alivio suele notarse bastante rápido. La posición exacta importa mucho: unos milímetros más arriba o más abajo cambian el resultado.
+- **El espacio delante**: que los dedos no vayan comprimidos, sobre todo si hay un juanete
+- **La altura del tacón**: cuanto más sube, más carga pasa a la parte delantera. Una cuña moderada depende del conjunto del zapato
+- **La base**: que sea estable
+- **El hueco para la plantilla**, si vas a llevar una
 
-**Calzado con puntera más amplia**: si los zapatos comprimen la parte delantera del pie, eso agrava la concentración de presión. No hace falta nada especial, solo que los dedos tengan espacio para estar en posición natural.
+Lo cuento con más detalle en [Cómo elegir bien el calzado](/bionica/como-elegir-bien-el-calzado-lo-que-realmente-importa-mas). Si es calzado de seguridad, no lo modifiques sin leer antes [Calzado de trabajo](/bionica/calzado-de-trabajo-lo-que-le-pasa-a-tu-pie-ocho-horas).
 
-**Suela algo más rígida en el antepié**: reduce la flexión que ocurre en el despegue. En metatarsalgias crónicas, el tipo de suela tiene tanto impacto como la plantilla.
+## Qué puede aportar una plantilla
 
-!! Evita tacones superiores a 3 cm de forma habitual | Busca calzado con puntera que no comprima los dedos | Si pasas muchas horas de pie, una plantilla con soporte metatarsal puede cambiar mucho tu día | Recoger una toalla del suelo con los dedos del pie es un ejercicio sencillo para fortalecer la musculatura del antepié`
+El facultativo puede prescribir una plantilla con un apoyo metatarsal, una pieza que se coloca **detrás** de la zona que duele, no justo debajo. Busca repartir la carga de otra manera.
+
+La fabrico o la adapto a esa indicación y compruebo que quepa en el zapato. Con la plataforma puedo comparar los apoyos antes y durante la prueba. Eso describe un cambio técnico, no garantiza que el dolor desaparezca.
+
+Si el apoyo se clava, roza o aparece una molestia nueva, hay que revisar el ajuste.
+
+## Cuándo consultar
+
+Si el dolor lleva dos semanas sin mejorar, pide valoración médica.
+
+**No esperes a ese plazo** si:
+
+- Empeora o vuelve una y otra vez
+- Notas hormigueo o pérdida de sensibilidad
+- Tienes diabetes, aunque el dolor sea leve
+
+**Busca atención urgente** si el dolor es muy intenso, si ha empezado tras un golpe y no puedes apoyar, si el pie ha cambiado de forma o si está rojo, caliente e hinchado y tienes fiebre.
+
+## Fuentes
+
+- [NHS: dolor en la bola del pie](https://www.nhs.uk/symptoms/foot-pain/pain-in-the-ball-of-the-foot/) (en inglés)
+- [NHS: neuroma de Morton](https://www.nhs.uk/conditions/mortons-neuroma/) (en inglés)`
   },
 
   /* ── 34. PIES ── */
@@ -1840,40 +2006,69 @@ Cuando hay síntomas y el pie plano es la causa, la plantilla actúa sosteniendo
     cat: 'dolor',
     image: SVG_IMAGES.brazo,
     title: 'Muñequera, codera, cabestrillo: cuándo ayudan y cuándo solo dan una falsa seguridad',
-    excerpt: 'Son de los productos que más se venden en ortopedia y también de los que peor se usan. La muñequera que no está en la posición correcta no hace nada. La codera colocada donde duele tampoco. Te explico cómo funcionan realmente.',
+    excerpt: 'Son productos muy conocidos y es fácil confundirlos entre sí. Te explico para qué sirve cada uno, por qué una banda de epicondilitis no es una codera y cuándo conviene consultar antes de ponerse nada.',
     date: '13 nov 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['muñequera', 'ortesis miembro superior', 'codo', 'hombro', 'túnel carpiano', 'ortesis'],
-    content: `Hay una frase que se me escapó en consulta hace tiempo y que desde entonces repito bastante: "el problema no es el producto, es que nadie te explicó cómo usarlo". Las ortesis de brazo, muñeca y codo son de las más vendidas en farmacias, pero también de las que con más frecuencia se usan mal.
+    content: `**En la ilustración:** la banda que aparece bajo el codo es una **banda de epicondilitis**. No es una codera, y no indica cómo se coloca cualquier producto para el codo.
 
-## Muñeca: aquí está la gran confusión con el túnel carpiano
+Hay una frase que repito bastante: «el problema no es el producto, es que nadie te explicó cómo usarlo». Con las ortesis de muñeca, codo y hombro pasa a menudo, porque se parecen entre sí y no hacen lo mismo.
 
-Si tienes hormigueo en los dedos por las noches, o te despiertas con la mano dormida, es bastante probable que alguien te haya recomendado una muñequera. Bien hecho. El problema es la muñequera.
+## Muñeca: no todas las muñequeras hacen lo mismo
 
-La que necesitas para el túnel carpiano **no es la típica muñequera de deporte**. Es una muñequera nocturna de posicionamiento, que mantiene la muñeca en posición neutra (ni flexionada ni extendida) durante el sueño. Esa posición reduce la presión sobre el nervio mediano que discurre por el túnel. Las muñequeras de farmacia estándar habitualmente no mantienen ese ángulo con precisión, y el resultado es que la persona la usa dos semanas, no mejora y concluye que "no sirve".
+El **síndrome del túnel carpiano** puede dar hormigueo, adormecimiento y dolor en la mano y los dedos, sobre todo por la noche. En ese caso se usa una férula que mantiene la **muñeca recta** mientras duermes, para reducir la presión sobre el nervio.
 
-Otra cosa aparte es la **tendinitis de De Quervain**: ese dolor en la base del pulgar que empeora al girarlo o al agarrar cosas. Aquí la ortesis inmoviliza específicamente el pulgar y la muñeca. Suele funcionar bastante bien en fase aguda.
+Una muñequera elástica de deporte no sujeta la muñeca en esa posición. La diferencia está en lo que hace la pieza, no en si la compras en una farmacia o en una ortopedia. Puede tardar hasta seis semanas en notarse una mejoría.
 
-## Codo: el error clásico con la codera
+La **tendinitis de De Quervain** es otra cosa. Duele en el lado del pulgar, sobre todo al agarrar o girar la muñeca. Ahí puede indicarse una ortesis que incluya también el **pulgar**.
 
-La codera para el codo de tenista (epicondilitis) tiene un mecanismo de acción que no es el obvio. No aprieta donde duele para protegerlo. Lo que hace es aplicar una compresión en el vientre muscular del antebrazo, **unos 2-3 cm por debajo del codo**, para que la tensión que llega a la inserción tendinosa en cada contracción sea menor.
+Si buscas información para una persona mayor, lee [Muñeca dolorida en mayores](/bionica/muneca-dolorida-en-mayores-cuando-ayuda-una-munequera).
 
-> Si colocas la codera directamente sobre el punto de dolor, no produce ningún efecto terapéutico. Solo da calor y sensación de sujeción, que no es lo mismo que tratar.
+## Codo: codera y banda no son lo mismo
 
-Lo otro importante con la epicondilitis: la codera ayuda, pero no cura. El tratamiento de base es la fisioterapia y el trabajo excéntrico de la musculatura extensora. La codera es un apoyo mientras eso ocurre.
+- **La codera** rodea la articulación. Da compresión y sensación de sujeción
+- **La banda de epicondilitis** se coloca en el antebrazo, por debajo del codo, para descargar la zona donde el tendón se une al hueso
 
-## Hombro: donde la ortesis tiene menos que decir
+La banda puede aliviar los síntomas del codo de tenista, pero no sustituye el tratamiento. La posición y la presión dependen del modelo, así que pide que te enseñen a ponértela.
 
-Para la mayoría de los dolores crónicos de hombro —tendinopatía del manguito, síndrome subacromial— las ortesis tienen un papel bastante limitado. El tratamiento que funciona es el ejercicio de fortalecimiento, punto.
+> Si se te duerme la mano, cambia de color o el dolor aumenta, quítatela y consulta.
 
-Donde sí tienen sentido los cabestrillos y ortesis de inmovilización es en situaciones concretas: después de una cirugía del manguito rotador, tras una luxación de hombro en la fase de estabilización, o en fracturas de clavícula mientras consolidan. En esos casos la prescripción viene del médico y el tiempo de uso es el que él indica, no el que uno calcula a ojo.
+## Hombro: el cabestrillo no es para cualquier dolor
 
-> Inmovilizar sin criterio no es una medida de precaución: es un riesgo. El hombro es la articulación con mayor rango de movimiento del cuerpo, y también una de las que más rápido pierde esa movilidad cuando se restringe el movimiento sin necesidad. Dos semanas de cabestrillo innecesario pueden generar una rigidez que luego cuesta meses de fisioterapia resolver.
+El cabestrillo se usa en situaciones concretas, como algunas fracturas, luxaciones o después de una cirugía. **El facultativo indica si hace falta, cómo llevarlo y cuánto tiempo.**
 
-## Ortesis a medida vs lo que encuentras en la farmacia
+En muchos dolores de hombro sin lesión reciente, dejar de moverlo del todo puede dificultar la mejoría. Por eso no conviene inmovilizarlo por precaución.
 
-Para lesiones puntuales y leves, un producto estándar bien elegido y bien colocado puede ser suficiente. Pero cuando hay una patología más específica, una secuela quirúrgica o una anatomía que no encaja en los moldes estándar, la ortesis termoplástica fabricada a medida da resultados significativamente mejores. La diferencia está en que se ajusta exactamente a tu muñeca o tu codo, no a la media estadística de una talla M.`
+## Qué indica el facultativo y qué compruebo yo
+
+**El facultativo** valora qué te pasa y prescribe la ortesis: qué articulación hay que sujetar, en qué posición y durante cuánto tiempo.
+
+**En el taller** compruebo la talla, que la pieza quede en la posición indicada y que no apriete ni roce donde no debe. También te enseño a ponértela y quitártela.
+
+Una prefabricada puede ser suficiente en muchos casos. La medida puede tener sentido si la forma de la mano o del brazo no encaja en las tallas o si la prescripción pide una posición concreta. A medida no quiere decir mejor para todo.
+
+## Cuándo consultar
+
+Si el dolor de codo o de hombro lleva dos semanas sin mejorar, pide valoración médica. Hazlo también si el hormigueo de la mano empeora o no desaparece.
+
+**No esperes a ese plazo** y busca atención urgente si:
+
+- El dolor es muy intenso o ha aparecido de repente
+- No puedes mover el brazo
+- Después de un golpe o una caída, la zona ha cambiado de forma o no puedes usarla
+- Está caliente y muy hinchada, o tienes fiebre
+
+Si el dolor de hombro o de brazo viene con dolor u opresión en el pecho, sudor o falta de aire, llama al **112**.
+
+## Fuentes
+
+- [NHS: síndrome del túnel carpiano](https://www.nhs.uk/conditions/carpal-tunnel-syndrome/) (en inglés)
+- [NHS: codo de tenista](https://www.nhs.uk/conditions/tennis-elbow/) (en inglés)
+- [AAOS: codo de tenista y uso de la banda](https://orthoinfo.aaos.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/) (en inglés)
+- [AAOS: tendinitis de De Quervain](https://orthoinfo.aaos.org/en/diseases--conditions/de-quervains-tendinosis/) (en inglés)
+- [NHS: dolor de hombro](https://www.nhs.uk/symptoms/shoulder-pain/) (en inglés)
+- [NHS: síntomas de un infarto](https://www.nhs.uk/conditions/heart-attack/symptoms/) (en inglés)`
   },
 
   /* ── 36. ORTESIS ── */
@@ -2071,51 +2266,74 @@ No sustituye la valoración de un dolor. Y una etiqueta como «pronador» tampoc
   {
     id: 40,
     cat: 'dolor',
-    title: 'El dolor de rodilla que empeora al bajar escaleras: qué está pasando ahí',
-    excerpt: 'Bajar escaleras duele más que subirlas. Sentarse y levantarse también. Pero caminar en llano va bien. Si te identificas con esto, el problema casi siempre está en la rótula, no en el cartílago. Y eso cambia bastante el enfoque.',
+    title: 'El dolor de rodilla que empeora al bajar escaleras: qué puede estar pasando',
+    excerpt: 'Bajar escaleras duele más que subirlas. Levantarte después de un rato sentado también molesta. Te explico qué puede haber detrás, qué pregunto y por qué ese gesto solo no basta para saber la causa.',
     date: '23 feb 2026',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['rodilla', 'rótula', 'dolor rodilla', 'síndrome patelofemoral', 'escaleras'],
-    content: `La queja es tan específica que cuando alguien la describe ya tengo bastante claro por dónde va la cosa: "al bajar escaleras me mata, al subir también pero menos, y si estoy sentado mucho rato y me levanto tengo que esperar un momento antes de caminar bien".
+    content: `Hay quien lo cuenta así: «al bajar escaleras me mata, al subir también pero menos, y si llevo mucho rato sentado tengo que esperar un momento antes de caminar bien».
 
-Ese patrón tiene nombre: síndrome patelofemoral. Y es mucho más frecuente de lo que parece, especialmente en mujeres de entre 20 y 45 años y en corredores.
+Ese patrón se relaciona a menudo con el **dolor patelofemoral**, que se nota en la parte delantera de la rodilla, alrededor de la rótula o detrás de ella. Pero no es la única posibilidad. Ponerle nombre corresponde al facultativo.
 
-## Qué es la rótula y por qué se irrita
+## Lo primero que pregunto
 
-La rótula —el hueso redondo que notas en la parte delantera de la rodilla— actúa como una polea que mejora el brazo de palanca del cuádriceps. Desliza sobre una ranura del fémur durante la flexión y la extensión de la rodilla.
+Dos cosas: si aparece **al subir o al bajar**, y **en qué tramo del movimiento**. No es lo mismo que duela al apoyar que a mitad de la flexión. Son datos para describir la molestia al facultativo. El gesto por sí solo no señala la causa.
 
-Cuando ese deslizamiento no es perfectamente centrado —porque la rótula tira más hacia un lado que hacia otro— la presión se concentra en una zona del cartílago que hay detrás. Con el tiempo, esa presión repetida genera irritación, inflamación y dolor.
+## Qué es la rótula y qué hace
 
-## Por qué duele más al bajar que al subir
+La rótula es el hueso redondo que notas en la parte delantera de la rodilla. Actúa como una polea: mejora la palanca del cuádriceps y se desliza por una ranura del fémur cuando doblas y estiras la pierna.
 
-Aquí está la clave biomecánica. Al bajar escaleras, la rodilla tiene que frenar el peso del cuerpo en flexión excéntrica. La fuerza que actúa sobre la articulación patelofemoral puede multiplicarse por cuatro o cinco veces el peso corporal en esa situación. Al subir, el gesto es más concéntrico y la carga es menor.
+## Por qué puede doler más al bajar
 
-El dolor al estar sentado mucho rato —lo que en inglés se llama "movie sign"— ocurre porque la rótula comprime el cartílago de forma sostenida con la rodilla en flexión prolongada.
+Al bajar un escalón, la rodilla se dobla mientras el muslo frena el peso del cuerpo. Ese esfuerzo aumenta la carga entre la rótula y el fémur. Por eso suelen molestar también las cuclillas, los saltos o levantarte tras un buen rato sentado.
 
-> Si caminar en llano no duele pero las escaleras y el cine son un problema, el síndrome patelofemoral es el primer diagnóstico a descartar.
+## Qué puede influir
 
-## Por qué ocurre: casi nunca es solo la rodilla
+- **Un cambio brusco de actividad**: más días, más distancia o más intensidad
+- **La repetición** de gestos que doblan la rodilla con carga, como correr, agacharse o subir escaleras
+- **La fuerza del muslo y de la cadera**
+- **La forma en que se desliza la rótula**, en algunas personas
 
-El síndrome patelofemoral raramente tiene su origen exclusivo en la rodilla. Los factores que más contribuyen:
+No todos pesan lo mismo ni están presentes siempre. Cuando se revisan los estudios, varios factores que se daban por seguros no predicen bien quién tendrá dolor.
 
-**Debilidad del glúteo medio**: cuando el glúteo no estabiliza bien la cadera, el fémur rota internamente durante el apoyo. Eso arrastra la rótula hacia fuera de su ranura.
+## Qué observar y qué contar en consulta
 
-**Hiperpronación del pie**: la rotación interna del pie en el apoyo genera una cadena de rotación interna que llega hasta la rodilla.
+- Si duele por delante, por dentro, por fuera o detrás
+- Si aparece al subir, al bajar o en los dos casos, y en qué momento del escalón
+- Qué pasa al agacharte, al estar sentado mucho rato y al caminar en llano
+- Si se hincha, se bloquea o notas que falla
+- Qué cambió antes: la actividad, el trabajo o el calzado
+- Si has tenido lesiones u operaciones de rodilla
 
-**Desequilibrio del cuádriceps**: si el vasto lateral está más desarrollado o más tenso que el vasto medial, tira de la rótula hacia afuera.
+## Qué tratamiento se plantea
 
-**Aumento brusco de la carga**: en corredores, es frecuente que aparezca tras un incremento rápido del volumen de entrenamiento.
+Lo habitual es empezar sin cirugía, con cambios en la actividad y un programa de ejercicio terapéutico. Qué ejercicios y con qué carga lo decide el facultativo o fisioterapia.
 
-## Qué ayuda
+**¿Y una plantilla?** Una revisión de estudios publicada en 2011 no encontró una ventaja clara de las ortesis plantares frente a unas plantillas simples o la fisioterapia en este dolor. En uno de los ensayos hubo mejoría a las seis semanas, pero no se mantenía al año. Por eso no prometo que una plantilla lo resuelva.
 
-El tratamiento conservador tiene buena evidencia. Lo que más funciona es el fortalecimiento específico del glúteo medio y el vasto medial, combinado con la corrección de los factores contribuyentes.
+Si el facultativo la prescribe, la fabrico o la adapto a ese objetivo. Con la plataforma puedo comparar el apoyo y la marcha durante la prueba. Eso describe un resultado técnico, no demuestra que la rodilla vaya a dejar de doler.
 
-Si hay hiperpronación asociada, una plantilla que corrija la caída del arco reduce la rotación interna en cadena y alivia la carga sobre la rótula de forma bastante eficaz y bastante rápida.
+## Cuándo consultar
 
-Lo que no ayuda es el reposo absoluto: la rótula necesita movimiento para nutrirse. Lo que sí ayuda es reducir temporalmente las actividades que la sobrecargan —bajar escaleras, sentadillas profundas, ciclismo con sillín muy bajo— mientras se trabaja la causa.
+Si el dolor no mejora en unas semanas, pide valoración médica.
 
-!! Evita temporalmente bajar escaleras corriendo y las sentadillas profundas | Fortalece el glúteo medio: abducción de cadera tumbado de lado, 3 series de 15 | Revisa tu pisada si el dolor es bilateral o si llevas tiempo con pronación conocida | Si el dolor lleva más de 6 semanas sin mejorar, pide valoración`
+**No esperes a ese plazo** y busca atención urgente si:
+
+- El dolor es muy intenso
+- No puedes mover la rodilla o apoyar la pierna
+- Está muy hinchada o ha cambiado de forma
+- Se bloquea, falla o da chasquidos dolorosos
+- Está caliente o enrojecida y tienes fiebre o escalofríos
+
+Si el dolor está en la cara externa y aparece al correr, puede interesarte [Rodilla del corredor](/bionica/rodilla-del-corredor-por-que-aparece-y-como-prevenirla-de).
+
+## Fuentes
+
+- [AAOS: dolor patelofemoral](https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/) (en inglés)
+- [NHS: dolor de rodilla](https://www.nhs.uk/symptoms/knee-pain/) (en inglés)
+- [Revisión Cochrane sobre ortesis plantares, 2011, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/21249707/) (en inglés)
+- [Revisión sobre factores de riesgo, 2019, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/30242107/) (en inglés)`
   },
 
   /* ── 41. MAYORES ── */
@@ -2228,43 +2446,63 @@ Si hay degeneración tendinosa avanzada o el arco ha empezado a colapsar, la val
   {
     id: 43,
     cat: 'movilidad',
-    title: 'Muletas: cómo usarlas bien para no acabar con el hombro o la axila destrozados',
-    excerpt: 'Las muletas se dan en urgencias con una demostración de treinta segundos. Luego la persona llega a casa y las usa como puede. El resultado suele ser dolor en hombros, manos o axilas que no tenía antes. Hay una técnica correcta y vale la pena aprenderla.',
+    title: 'Muletas: cómo se ajustan y qué conviene saber antes de usarlas',
+    excerpt: 'Unas muletas mal ajustadas pueden cargarte las manos, los hombros o la axila. Te explico qué compruebo al entregarlas, qué indica el facultativo y por qué las escaleras necesitan una explicación aparte.',
     date: '19 may 2026',
     readTime: '5 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['muletas', 'movilidad', 'técnica muletas', 'rehabilitación', 'marcha'],
-    content: `Hay algo que me llama la atención cada vez que alguien llega a consulta con muletas: la mayoría las lleva mal. No porque sean torpes — es que nadie les ha explicado bien cómo se usan. En urgencias dan las muletas, regulan la altura más o menos y mandan para casa. Con eso no alcanza.
+    content: `Salir con unas muletas y no saber muy bien cómo usarlas es más fácil de lo que parece. La altura importa, pero también cuánto puedes apoyar la pierna. Y eso no lo decide la muleta.
 
-## El error más frecuente: la altura
+## Qué indica el facultativo y qué compruebo yo
 
-La muleta axilar —la de toda la vida, con el apoyo en la axila— tiene que estar regulada de forma que el apoyo axilar quede a unos dos o tres dedos por debajo de la axila cuando la muleta está apoyada en el suelo a unos 15 cm del pie. El codo debe quedar ligeramente flexionado, unos 20-30 grados.
+**El facultativo** indica cuánto puedes cargar: nada, una parte del peso o lo que toleres. También decide cuándo cambiar esa carga y cuándo dejar las muletas.
 
-Si la muleta está demasiado alta, el apoyo axilar presiona el paquete neurovascular de la axila con cada paso. Eso puede causar lesiones del nervio radial —parálisis temporal del brazo— que se conocen como "parálisis del sábado noche" o, en este caso, "parálisis de la muleta".
+**Yo ajusto la ayuda a esa indicación.** En la entrega compruebo que tu forma de usarlas permita descargar la pierna como te han dicho.
 
-Si está demasiado baja, el peso cae sobre las muñecas y los hombros en una posición forzada que genera dolor en pocos días.
+> Si no tienes claro cuánto puedes apoyar, pregúntalo antes de empezar a caminar con ellas.
 
-> La muleta axilar nunca debe apoyar directamente en la axila para cargar el peso. El apoyo va en la empuñadura, con las manos. La parte axilar es solo para estabilizar.
+## El ajuste de las muletas de antebrazo
 
-## Muleta axilar vs muleta inglesa: cuál es para qué
+También se llaman muletas inglesas. Tomo la **altura de la cadera** como referencia inicial y compruebo que el **brazo quede casi extendido** al sujetar la empuñadura.
 
-**Muleta axilar**: para descarga completa o casi completa de una extremidad. Fractura, cirugía reciente, lesión que no permite ningún apoyo. Permite mayor descarga pero es más incómoda para uso prolongado.
+Si vas a llevarlas bastante tiempo, puedo valorar unas **empuñaduras más blandas o adaptadas**. Depende de la duración prevista, de lo cómodo que estés y del presupuesto.
 
-**Muleta inglesa** (con soporte en el antebrazo): para apoyo parcial o para personas que van a necesitar las muletas durante semanas o meses. Reparte mejor la carga, es más manejable y permite un patrón de marcha más natural. Es la que se recomienda en procesos de recuperación más largos.
+## Si son muletas axilares
 
-## La técnica de marcha: lo que nadie explica
+Son las que llegan hasta debajo del brazo. Las instrucciones de la AAOS, la academia de cirujanos ortopédicos de Estados Unidos, piden dejar entre 2,5 y 5 cm libres bajo la axila.
 
-**Con dos muletas y apoyo parcial**: las dos muletas avanzan a la vez junto con el pie afectado, luego el pie sano. No una muleta sola delante — las dos juntas con la pierna lesionada.
+**El peso va en las manos, nunca en la axila.** Apoyarse en ella puede dañar los nervios y los vasos sanguíneos que pasan por ahí.
 
-**Con una sola muleta**: va en el lado contrario a la pierna afectada. Siempre. Esto es contraintuitivo pero tiene toda la lógica biomecánica: la muleta en el lado sano crea un brazo de palanca que descarga la cadera afectada, igual que hace el bastón en personas con artrosis de cadera.
+## Caminar con ellas
 
-**Para las escaleras**: sube primero el pie sano, luego la pierna lesionada y las muletas. Baja primero las muletas y la pierna lesionada, luego el pie sano. El mantra es "lo bueno sube primero, lo malo baja primero".
+La secuencia cambia según uses una o dos muletas y según la carga permitida. Por eso no te doy una regla para todos. Pide a fisioterapia o al equipo que te las ha indicado que te vea dar unos pasos.
 
-## Cuánto tiempo usarlas
+En casa ayuda quitar alfombras sueltas y cables, llevar calzado cerrado y revisar que las conteras de goma no estén gastadas.
 
-El tiempo lo marca el médico o el fisioterapeuta según la lesión. Lo que sí puedo decir desde la ortopedia es que usarlas más tiempo del necesario no protege: debilita la musculatura de la pierna afectada y retrasa la recuperación funcional. En cuanto el médico da el visto bueno para el apoyo progresivo, hay que empezar a cargarlo.
+## Las escaleras, aparte
 
-!! Comprueba la altura: apoyo axilar a dos dedos de la axila, codo ligeramente flexionado | Nunca cargues el peso en la axila — solo en las empuñaduras | Una sola muleta siempre en el lado contrario a la lesión | Escaleras: sube con el pie sano primero, baja con la pierna mala primero`
+**En mi entrega no hago una prueba de escaleras.** Si en tu casa hay escalones, dilo antes de salir del hospital o de la consulta y pide que te enseñen.
+
+Como orientación, la AAOS recuerda que hacen falta fuerza y flexibilidad. Aconseja usar el pasamanos, ir escalón a escalón y tener a alguien cerca, al menos al principio. Si te sientes inestable, propone subir o bajar sentado. La técnica concreta depende de si puedes apoyar la pierna.
+
+## Cuándo pedir ayuda
+
+Pide que revisen el ajuste o la forma de usarlas si notas dolor nuevo en las manos, las muñecas o los hombros. Si tienes hormigueo o pérdida de fuerza en un brazo o una mano, consulta con el facultativo.
+
+**Busca atención urgente** si:
+
+- Te has caído y el dolor es intenso o no puedes hacer el apoyo que tenías permitido
+- Una pierna se hincha, duele o está caliente, sobre todo en la pantorrilla o el muslo. Podría ser un coágulo
+
+Si además te falta el aire o te duele el pecho, llama al **112**.
+
+Si buscas una ayuda para un familiar, lee [Cómo elegir un bastón o andador](/bionica/como-elegir-un-baston-o-andador-para-un-familiar-mayor).
+
+## Fuentes
+
+- [AAOS: cómo usar muletas, bastones y andadores](https://orthoinfo.aaos.org/en/recovery/how-to-use-crutches-canes-and-walkers/) (en inglés)
+- [NHS: trombosis venosa profunda](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/) (en inglés)`
   },
 
   /* ── 44. CONSEJOS ── */
