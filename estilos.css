@@ -977,6 +977,16 @@ img { display: block; }
 .footer-legal-links a:hover { color: rgba(255,255,255,0.7); }
 
 /* ═══════════════════════════════
+   SOBRE MÍ (márgenes; en móvil se ajustan en los @media)
+═══════════════════════════════ */
+.sobre-cab { padding: 80px 48px 72px; }
+.sobre-cuerpo { max-width: 780px; margin: 0 auto; padding: 60px 48px; }
+.sobre-hoja { background: #fff; border: 1px solid var(--rule); border-radius: var(--r-lg); padding: 52px 56px; }
+.sobre-cita { padding: 20px 28px; }
+.sobre-curso { display: flex; align-items: flex-start; gap: 16px; padding: 18px 20px; background: var(--forest-t); border-radius: var(--r); }
+.sobre-caja { padding: 36px; }
+
+/* ═══════════════════════════════
    RESPONSIVE
 ═══════════════════════════════ */
 @media (max-width: 900px) {
@@ -1003,6 +1013,9 @@ img { display: block; }
   .legal-header { padding: 44px 20px 40px; }
   .legal-body { padding: 28px 20px; }
   .legal-doc { padding: 24px 18px; }
+  .sobre-cab { padding: 44px 20px 40px; }
+  .sobre-cuerpo { padding: 28px 20px; }
+  .sobre-hoja { padding: 32px 28px; }
   .nav-toggle { display: block; }
   .site-nav {
     display: none; position: absolute; top: 100%; left: 0; right: 0;
@@ -1037,6 +1050,11 @@ img { display: block; }
   .logo-name { font-size: 18px; }
   .logo-label { display: none; }
   .inline-cta { padding: 24px 18px; }
+  .sobre-cuerpo { padding: 20px 12px; }
+  .sobre-hoja { padding: 24px 16px; }
+  .sobre-cita { padding: 16px 18px; }
+  .sobre-curso { gap: 12px; padding: 16px 14px; }
+  .sobre-caja { padding: 26px 18px; }
 }
 
 /* ═══════════════════════════════

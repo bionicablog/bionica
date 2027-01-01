@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Linfedema en personas mayores: qu&#233; es y c&#243;mo ayuda la compresi&#243;n m&#233;dica">
 <meta name="twitter:description" content="Una pierna hinchada puede tener causas muy distintas, y no todas se tratan con una media. Te explico qu&#233; es el linfedema, qui&#233;n indica la compresi&#243;n y cu&#225;ndo sirve una prenda de serie o hace falta una a medida.">
-<link rel="stylesheet" href="/bionica/estilos.css?v=7d198e00">
+<link rel="stylesheet" href="/bionica/estilos.css?v=1b117a79">
 </head>
 <body>
 
@@ -401,7 +401,7 @@
      VISTA: SOBRE MÍ
 ══════════════════════════════ -->
 <div id="vSobre" class="view">
-  <div style="background:var(--forest);padding:80px 48px 72px;position:relative;overflow:hidden;">
+  <div class="sobre-cab" style="background:var(--forest);position:relative;overflow:hidden;">
     <div style="position:absolute;right:-80px;top:-80px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(61,122,94,0.3),transparent 65%);"></div>
     <div style="max-width:780px;margin:0 auto;position:relative;">
       <button onclick="showView('list')" style="display:inline-flex;align-items:center;gap:8px;color:rgba(255,255,255,.45);font-family:var(--sans);font-size:13px;background:none;border:none;margin-bottom:28px;cursor:pointer;transition:color .2s;" onmouseover="this.style.color='rgba(255,255,255,.8)'" onmouseout="this.style.color='rgba(255,255,255,.45)'">← Volver al blog</button>
@@ -416,11 +416,11 @@
     </div>
   </div>
 
-  <div style="max-width:780px;margin:0 auto;padding:60px 48px;">
-    <div style="background:#fff;border:1px solid var(--rule);border-radius:var(--r-lg);padding:52px 56px;">
+  <div class="sobre-cuerpo">
+    <div class="sobre-hoja">
 
       <!-- Cita -->
-      <div style="border-left:3px solid var(--forest-3);padding:20px 28px;background:var(--forest-t);border-radius:0 var(--r) var(--r) 0;margin-bottom:44px;">
+      <div class="sobre-cita" style="border-left:3px solid var(--forest-3);background:var(--forest-t);border-radius:0 var(--r) var(--r) 0;margin-bottom:44px;">
         <p style="font-family:var(--serif);font-size:20px;font-style:italic;color:var(--forest);line-height:1.65;margin:0;">"Llevo más de siete años viendo cómo los pacientes salen de consulta con dudas que nadie ha tenido tiempo de responder. Este blog es mi manera de cambiar eso."</p>
       </div>
 
@@ -443,7 +443,7 @@
       <div style="display:flex;flex-direction:column;gap:12px;">
 
         <!-- Curso 1 · Ottobock · 2020 -->
-        <div style="display:flex;align-items:flex-start;gap:16px;padding:18px 20px;background:var(--forest-t);border-radius:var(--r);">
+        <div class="sobre-curso">
           <div style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;">
             <svg width="18" height="18" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
           </div>
@@ -453,7 +453,7 @@
           </div>
         </div>
         <!-- Curso 2 · Batec · 2022 -->
-        <div style="display:flex;align-items:flex-start;gap:16px;padding:18px 20px;background:var(--forest-t);border-radius:var(--r);">
+        <div class="sobre-curso">
           <div style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;">
             <svg width="18" height="18" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
           </div>
@@ -463,7 +463,7 @@
           </div>
         </div>
         <!-- Curso 3 · Ideo · 2023 -->
-        <div style="display:flex;align-items:flex-start;gap:16px;padding:18px 20px;background:var(--forest-t);border-radius:var(--r);">
+        <div class="sobre-curso">
           <div style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:var(--forest);display:flex;align-items:center;justify-content:center;">
             <svg width="18" height="18" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
           </div>
@@ -508,7 +508,7 @@
       <div style="height:1px;background:var(--rule);margin:40px 0;"></div>
 
       <!-- Contacto pacientes -->
-      <div style="background:var(--forest);border-radius:var(--r-lg);padding:36px;text-align:center;margin-bottom:20px;">
+      <div class="sobre-caja" style="background:var(--forest);border-radius:var(--r-lg);text-align:center;margin-bottom:20px;">
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:600;color:#fff;margin-bottom:12px;">¿Hay un tema que quieras leer aquí?</h3>
         <p style="font-family:var(--body);font-size:15px;font-weight:300;color:rgba(255,255,255,.65);margin-bottom:22px;line-height:1.65;">Si hay algo que no encuentras explicado o quieres que trate un aspecto concreto de la ortopedia, escríbeme. Las preguntas del lector son lo que da forma a este blog.</p>
         <p class="aviso-buzon">Por favor, no envíes informes médicos, fotografías clínicas ni datos personales de salud por este buzón.</p>
@@ -516,7 +516,7 @@
       </div>
 
       <!-- Colaboración profesional -->
-      <div style="background:var(--paper-2);border:1px solid var(--rule);border-radius:var(--r-lg);padding:36px;text-align:center;">
+      <div class="sobre-caja" style="background:var(--paper-2);border:1px solid var(--rule);border-radius:var(--r-lg);text-align:center;">
         <div style="font-family:var(--sans);font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:2.5px;color:var(--ink-4);margin-bottom:14px;">Para profesionales</div>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:600;color:var(--ink);margin-bottom:12px;">¿Eres profesional del sector?</h3>
         <p style="font-family:var(--body);font-size:15px;font-weight:300;color:var(--ink-2);margin-bottom:22px;line-height:1.65;">Si trabajas en ortopedia, fisioterapia, podología, rehabilitación o cualquier área relacionada, me encantaría colaborar. Puedes corregirme si ves algo mejorable, aportar tu perspectiva en un artículo, o proponer un tema desde tu experiencia clínica. No busco validación — busco conversación real entre profesionales.</p>
