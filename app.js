@@ -48,43 +48,87 @@ const POSTS = [
     id: 1,
     cat: 'dolor',
     title: 'Por qué te duele el talón al levantarte por las mañanas',
-    excerpt: 'Ese primer paso doloroso nada más saltar de la cama tiene nombre: fascitis plantar. Te explicamos qué la causa, cómo evoluciona y qué puedes hacer para aliviarlo sin medicación en la mayoría de los casos.',
+    excerpt: 'Ese primer paso doloroso al salir de la cama suele hacer pensar en una fascitis plantar, pero no es la única causa. Te explico qué pregunto, qué puedes probar en casa y cuándo conviene consultar.',
     date: '15 mar 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['fascitis plantar', 'talón', 'pisada', 'dolor'],
-    content: `La fascitis plantar es una de las lesiones más frecuentes en ortopedia. Afecta a personas de todas las edades, aunque es especialmente común entre los 40 y los 60 años y en corredores que pasan muchas horas de pie.
+    content: `El dolor de talón al dar los primeros pasos es una de las molestias más habituales del pie. Muchas veces se relaciona con la fascia plantar, aunque no todo dolor de talón es una fascitis. Ponerle nombre corresponde al facultativo.
+
+## Lo primero que pregunto
+
+Cuando alguien me cuenta que le duele el talón, empiezo por algo sencillo: **¿mejora al empezar a caminar o se mantiene?**
+
+- Si solo aparece cuando haces más actividad, repaso contigo qué haces, cuánto y desde cuándo lo notas
+- Si se mantiene y no mejora, te oriento a una valoración por el facultativo
+
+Son preguntas para describir bien la molestia, no para diagnosticarla.
 
 ## ¿Qué es exactamente la fascia plantar?
 
-La fascia plantar es una banda de tejido fibroso que recorre la planta del pie desde el talón hasta los dedos. Su función es absorber impactos y sostener el arco durante la marcha. Cuando se inflama —por microlesiones acumuladas— aparece el dolor característico.
+La fascia plantar es una banda de tejido resistente que recorre la planta del pie, desde el talón hasta la parte delantera, y ayuda a sostener el arco. Cuando soporta más carga de la que tolera, puede irritarse y doler.
 
-El síntoma más reconocible es el **dolor agudo en el talón** al dar los primeros pasos de la mañana. Mejora a los pocos minutos de caminar, pero puede volver tras períodos largos de pie.
+Lo más típico es un dolor en la planta, cerca del talón, que es peor en los **primeros pasos** después de dormir o descansar. Suele aflojar al moverte y puede volver si pasas mucho tiempo de pie o caminando.
 
 ## ¿Por qué duele más por la mañana?
 
-Durante el sueño el pie descansa en flexión plantar y la fascia se acorta. Al levantarse y apoyar todo el peso de golpe, el tejido inflamado sufre una tracción brusca. De ahí ese dolor inicial que mejora cuando la fascia "se calienta".
+Mientras duermes, el pie suele quedar con la punta hacia abajo y la fascia permanece relajada. Al levantarte, vuelve a tensarse con todo tu peso encima. De ahí ese primer paso tan desagradable.
 
-## Factores que aumentan el riesgo
+## Qué puede influir
 
-- Sobrepeso o aumento reciente de peso
-- Calzado con poco soporte o muy plano
-- Actividad física intensa sin preparación gradual
-- Pie plano o pie cavo pronunciado
-- Muchas horas de pie sobre superficies duras
+- Aumentar de golpe la actividad
+- Pasar muchas horas de pie, sobre todo en suelos duros
+- El exceso de peso
+- Tener poca movilidad en el tobillo o la pantorrilla tensa
+- Un pie muy plano o con mucho arco
 
 ## Qué puedes hacer desde casa
 
-> El reposo absoluto no es la solución. Lo que funciona es reducir la carga y trabajar la flexibilidad de forma progresiva.
+> Reduce durante un tiempo lo que más te molesta, sin dejar de moverte. Puedes cambiarlo por una actividad que no cargue el pie, como nadar.
 
-- Antes de levantarte, estira el pie tirando de los dedos hacia ti durante 30 segundos
-- Rueda una pelota de tenis bajo la planta 2-3 minutos
-- Evita caminar descalzo sobre suelo frío o duro
-- Aplica frío local 15 minutos tras actividad intensa
+- Antes de levantarte, tira suavemente de los dedos del pie hacia ti
+- Usa un calzado con talón acolchado y buen apoyo, y evita caminar descalzo sobre suelos duros
+- Prueba una talonera o una plantilla blanda
+- Aplica frío envuelto en un paño, nunca directamente sobre la piel y como máximo 20 minutos
+- Para si un ejercicio te aumenta el dolor
 
-## Cuándo consultar a un especialista
+## Cuándo acudir a urgencias
 
-Si el dolor persiste más de tres semanas o afecta tu vida diaria, conviene una valoración. Un estudio de la pisada permite identificar exactamente qué está fallando y diseñar la corrección adecuada. En muchos casos una plantilla personalizada resuelve el problema sin más intervenciones.`
+Busca atención urgente si el dolor aparece tras un golpe, una caída o un mal gesto y además:
+
+- Es muy intenso o no puedes caminar
+- Has notado un chasquido
+- El pie o el tobillo ha cambiado de forma
+- No puedes ponerte de puntillas
+
+Podría haber una fractura o una [rotura del tendón de Aquiles](/bionica/tendinitis-de-aquiles-la-lesion-que-los-deportistas-ignoran).
+
+## Cuándo pedir valoración médica
+
+Consulta con el facultativo si:
+
+- El dolor es fuerte o te impide hacer tu vida normal
+- Empeora o vuelve una y otra vez
+- No ha mejorado después de dos semanas de cuidados en casa
+- Notas hormigueo o pérdida de sensibilidad en el pie
+- Tienes diabetes, aunque el dolor sea leve
+
+## Qué puedo aportar desde la ortopedia
+
+La plataforma me permite observar la marcha, la pisada y el reparto de presiones. Si sospecho que hay un acortamiento, compruebo fuera de la plataforma cuánto puedes levantar la punta del pie hacia la pierna. Si veo una limitación, te recomiendo una valoración de fisioterapia.
+
+Esos datos describen cómo apoyas. No señalan por sí solos la causa del dolor. Si el facultativo se plantea prescribir una plantilla, le sirven de apoyo, y yo la fabrico o la adapto según lo indicado.
+
+¿Y funcionan las plantillas? Una revisión de estudios encontró que pueden reducir algo el dolor de talón a medio plazo, aunque no está claro que la mejora sea importante. Tampoco halló diferencias entre las hechas a medida y las prefabricadas. Por eso no prometo que una plantilla lo resuelva.
+
+Si corres, sigue con [Fascitis plantar en corredores](/bionica/fascitis-plantar-en-corredores-por-que-reaparece-y-como).
+
+## Fuentes
+
+- [NHS: dolor de talón](https://www.nhs.uk/symptoms/foot-pain/heel-pain/) (en inglés)
+- [NHS: fascitis plantar](https://www.nhs.uk/conditions/plantar-fasciitis/) (en inglés)
+- [AAOS: fascitis plantar y espolones](https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/) (en inglés)
+- [Revisión de estudios sobre plantillas y dolor de talón, 2018, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/28935689/) (en inglés)`
   },
 
   /* ── 2. PERSONAS MAYORES ── */
@@ -92,40 +136,61 @@ Si el dolor persiste más de tres semanas o afecta tu vida diaria, conviene una 
     id: 2,
     cat: 'mayores',
     title: 'Cómo elegir un bastón o andador para un familiar mayor',
-    excerpt: 'No todos los bastones son iguales ni sirven para todas las personas. Altura, tipo de empuñadura, peso del andador... Estos son los factores que más influyen en la comodidad y seguridad diaria.',
+    excerpt: 'No hay un bastón ni un andador que sirva para todos. Te explico qué miro primero, cómo comprobar la altura y por qué conviene que la persona venga a probarlo.',
     date: '8 mar 2025',
     readTime: '5 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['bastón', 'andador', 'personas mayores', 'movilidad'],
-    content: `Cuando un familiar mayor necesita apoyo para caminar, elegir el producto adecuado marca una diferencia enorme en su autonomía y seguridad. Sin embargo, es frecuente cometer errores por falta de asesoramiento.
+    content: `Cuando un familiar empieza a necesitar apoyo para caminar, es fácil pensar en comprar algo y dárselo hecho. Yo prefiero que venga a probar las opciones. Importa que le dé estabilidad, pero también que pueda manejarlo y que **quiera usarlo**. Un andador que se queda en el pasillo no ayuda a nadie.
+
+## Lo que miro primero: la estabilidad
+
+La estabilidad guía la elección, junto con la situación de la persona y la recomendación que traiga del facultativo o de fisioterapia. También pregunto por la casa: puertas, alfombras, escalones y dónde va a usarlo.
 
 ## Bastón simple, bastón inglés o andador
 
-**El bastón simple** es adecuado cuando hay buen equilibrio general pero se necesita apoyo puntual. Debe usarse en el lado contrario a la pierna afectada.
+**El bastón simple** puede servir cuando hace falta un apoyo ligero para el equilibrio o para descargar un poco una pierna. Se lleva en la mano **contraria** a la pierna que necesita ayuda.
 
-**El bastón inglés** (con soporte en el antebrazo) reparte mejor la carga. Es más estable y menos cansado para el brazo.
+**El bastón inglés**, o muleta de antebrazo, añade un apoyo en el antebrazo. Requiere fuerza y coordinación en el brazo.
 
-**El andador** está indicado cuando hay mayor inestabilidad o debilidad generalizada. Los rollator (4 ruedas y asiento) permiten descansar en cualquier momento.
+**El andador** puede ofrecer más estabilidad que un bastón. Los modelos sin ruedas hay que levantarlos en cada paso. Los de ruedas, o rollator, avanzan con la persona, así que hay que comprobar que sabe frenarlo. Si lleva asiento, permite descansar, siempre con los frenos puestos.
 
 ## La altura, el factor más ignorado
 
-Un bastón a la altura incorrecta sobrecarga los hombros, encorva la espalda y aumenta el riesgo de caída.
+Una altura equivocada hace que la persona se encorve o levante el hombro para apoyarse.
 
-> La regla básica: con el brazo relajado, el mango del bastón debe quedar a la altura del pliegue de la muñeca.
+> Como referencia: de pie, con el calzado habitual y el brazo relajado, la empuñadura del bastón queda a la altura del pliegue de la muñeca. Al apoyarse, el codo se dobla ligeramente.
 
-Para andadores, los brazos deben quedar ligeramente flexionados al apoyar, nunca en tensión.
+En el andador sirve la misma referencia: empuñaduras a la altura del pliegue de la muñeca y codos ligeramente doblados, sin encorvarse para alcanzarlas.
 
 ## Empuñaduras: no todas son iguales
 
-- **Anatómica**: diseñada para una mano concreta, reparte mejor la presión
-- **En T**: la más común, válida para cualquier mano pero menos ergonómica
-- **Offset**: el peso cae sobre el eje del bastón, más estable
+- **Anatómica**: tiene forma para una mano concreta, así que hay que elegir la derecha o la izquierda
+- **En T**: sencilla y válida para las dos manos
+- **De cuello de cisne**: desplaza el peso sobre el eje del bastón
 
-Si hay artritis, las empuñaduras anchas y acolchadas reducen el dolor.
+Si duelen las manos o cuesta cerrarlas, conviene probar empuñaduras más gruesas o blandas.
 
-## Cuándo pedir consejo profesional
+## Qué comprobar durante la prueba
 
-Si hay patología concreta —Parkinson, hemiplejía, artrosis avanzada— la elección no debe hacerse sin orientación de un técnico ortopédico. El producto correcto puede prevenir caídas que en personas mayores tienen consecuencias muy serias.`
+- Que camina mirando al frente, sin perseguir el andador ni inclinarse sobre él
+- Que puede girar, frenar y sentarse con seguridad
+- Que las conteras de goma y los frenos están en buen estado
+- Que se siente cómodo con la ayuda elegida
+
+**No uses el andador en escaleras**, tampoco en las mecánicas. Si necesita subir o bajar escalones con el bastón, pide que se lo enseñe fisioterapia o el equipo que lo ha indicado.
+
+## Cuándo pedir valoración antes de comprar
+
+Habla con el facultativo si hay caídas, mareos, pérdida de fuerza o si cada vez camina peor. También si tiene párkinson, secuelas de un ictus u otra enfermedad que afecte al equilibrio. Un bastón puede dar apoyo, pero no explica por qué ha empezado a caminar peor.
+
+> Si la dificultad aparece **de golpe**, con debilidad en un brazo o una pierna, la cara torcida o problemas para hablar, llama al **112**. Puede ser un ictus.
+
+## Fuentes
+
+- [AAOS: cómo usar muletas, bastones y andadores](https://orthoinfo.aaos.org/en/recovery/how-to-use-crutches-canes-and-walkers/) (en inglés)
+- [NHS: ayudas para caminar](https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/walking-aids-wheelchairs-and-mobility-scooters/) (en inglés)
+- [NHS: síntomas de un ictus](https://www.nhs.uk/conditions/stroke/symptoms/) (en inglés)`
   },
 
   /* ── 3. DEPORTE Y SALUD ── */
@@ -230,46 +295,59 @@ No hace falta hacerlos seguidos. Repártelos a lo largo del día. La constancia 
     id: 5,
     cat: 'consejos',
     title: 'Qué diferencia una plantilla de farmacia de una ortopédica a medida',
-    excerpt: 'Una plantilla de 8€ y una ortopédica personalizada pueden parecer lo mismo por fuera, pero funcionan de manera radicalmente distinta. Si tienes dudas sobre cuál necesitas, este artículo te aclarará la diferencia.',
+    excerpt: 'Una plantilla de farmacia y una hecha a medida pueden parecerse, pero no se fabrican igual. Te explico en qué se diferencian, cómo trabajo la mía y por qué a medida no significa mejor para todo el mundo.',
     date: '14 feb 2025',
     readTime: '5 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['plantillas', 'ortopedia', 'pisada', 'consejos'],
-    content: `Es la pregunta más frecuente que recibo: "¿No es lo mismo una plantilla de las de farmacia?" La respuesta corta es no. La respuesta larga es este artículo.
+    content: `Es una pregunta que escucho mucho: «¿No es lo mismo una plantilla de las de farmacia?». No, no se hacen igual. Otra cosa es cuál necesitas tú, y ahí la respuesta no siempre es la más cara.
 
 ## Plantillas de serie: qué son y para qué sirven
 
-Las plantillas de farmacia están fabricadas en moldes estándar para los tamaños más comunes. Ofrecen amortiguación o soporte genérico que puede ayudar en molestias leves.
+Las prefabricadas parten de una **horma general**, pensada para muchos pies. Pueden dar amortiguación o un apoyo básico.
 
-Son útiles si:
+Pueden ser suficientes si:
+
 - Tienes molestias leves por pasar muchas horas de pie
-- Buscas mejorar la amortiguación de un calzado concreto
-- No tienes ninguna patología identificada
+- Quieres más amortiguación en un calzado concreto
+- Te las han recomendado para probar antes de otra opción
 
-## Plantillas ortopédicas a medida: un proceso completamente diferente
+## Plantillas a medida: cómo las hago
 
-Una plantilla personalizada parte de un análisis completo de tu pisada y biomecánica. No hay dos plantillas iguales porque no hay dos personas que pisen igual.
+En el taller **escaneo el pie**, construyo la base a partir de esa copia e integro las correcciones indicadas. Por eso, de pie, encaja como un guante. Al empezar a caminar puedes notar la corrección.
 
-El proceso incluye:
+El proceso tiene estos pasos:
 
-- **Estudio estático**: análisis del pie en reposo, medición de arcos, distribución de carga
-- **Estudio dinámico**: análisis de la pisada en plataforma de presiones
-- **Valoración global**: postura, alineación de rodillas y caderas, historial de lesiones
-- **Fabricación**: diseño personalizado a partir de los datos del análisis
+- **Conversación**: qué te molesta, qué haces, qué calzado usas y si traes prescripción o informes
+- **Estudio de pie**: cómo se reparte la carga cuando estás quieto
+- **Estudio caminando**: cómo cambia el apoyo durante el paso
+- **Diseño y fabricación**: la base copia tu pie y añade lo que se ha prescrito
+- **Prueba**: compruebo el ajuste dentro de tu calzado
 
-> Una plantilla a medida corrige, no solo amortigua. La diferencia es fundamental.
+> El facultativo indica el objetivo. Yo hago el estudio técnico y fabrico o adapto la pieza para acercarme a él.
 
-## Cuándo necesitas una plantilla a medida
+## ¿A medida es siempre mejor?
 
-- Fascitis plantar, espolón calcáneo
-- Metatarsalgia (dolor en la planta)
-- Pie plano o cavo que genera dolor
-- Patología de rodilla, cadera o columna relacionada con la pisada
-- Prescripción médica
+No para todo. En el dolor de talón, por ejemplo, una revisión de estudios no encontró diferencias entre las plantillas a medida y las prefabricadas.
 
-## El coste: una inversión con perspectiva
+La medida tiene más sentido cuando hay una prescripción concreta, el pie no se adapta a una horma general o hay que combinar varias correcciones en una misma pieza. Si tienes diabetes, poca sensibilidad o una herida, no pruebes plantillas por tu cuenta: consulta antes con el facultativo.
 
-Una plantilla ortopédica personalizada cuesta más que una de serie. Pero comparar precios sin comparar resultados no tiene sentido. Una plantilla bien hecha dura años, se puede readaptar, y en muchos casos evita tratamientos más costosos. Con prescripción médica puede tener cobertura parcial de la Seguridad Social.`
+## Los primeros días
+
+En mi práctica, mucha gente se nota rara durante los primeros dos o tres días. Es una observación de taller, no un plazo garantizado. Notar algo distinto puede ser normal. Que aparezca una **molestia nueva o dolor en una articulación** no lo es: deja de usarla y pide que revisen el ajuste.
+
+## Precio, duración y cobertura
+
+Una plantilla a medida cuesta más porque lleva estudio, diseño y fabricación. Su duración depende del material, del uso y de los cuidados, así que no hay un plazo igual para todos. Te cuento cómo revisarla en [Cómo cuidar tus plantillas](/bionica/como-cuidar-y-alargar-la-vida-de-tus-plantillas-ortopedicas).
+
+Tener una prescripción no garantiza que la sanidad pública la cubra. En Andalucía depende del producto y del Catálogo General. Consulta la [información de la Junta](https://www.juntadeandalucia.es/temas/salud/derechos/ortoprotesica.html) antes de encargarla.
+
+El zapato también cuenta: antes de comprarlo, mira [qué comprobar si llevas plantillas](/bionica/como-elegir-bien-el-calzado-lo-que-realmente-importa-mas).
+
+## Fuentes
+
+- [Revisión de estudios sobre plantillas y dolor de talón, 2018, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/28935689/) (en inglés)
+- [Junta de Andalucía: prestación ortoprotésica](https://www.juntadeandalucia.es/temas/salud/derechos/ortoprotesica.html)`
   },
 
   /* ── 6. DOLOR Y POSTURA ── */
@@ -482,41 +560,58 @@ Si un familiar mayor ha caído dos o más veces en el último año, o una sola v
     id: 10,
     cat: 'consejos',
     title: 'Cómo cuidar y alargar la vida de tus plantillas ortopédicas',
-    excerpt: 'Una plantilla ortopédica bien fabricada puede durar años. Pero si no se cuida correctamente, pierde propiedades mucho antes. Estas son las claves del mantenimiento que nadie te explica al recogerlas.',
+    excerpt: 'Una plantilla no se cambia por calendario, sino por su estado y por si sigue cumpliendo su función. Te explico cómo limpiarla, qué reviso en el taller y cuándo basta con modificarla.',
     date: '3 abr 2025',
     readTime: '4 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['plantillas', 'mantenimiento', 'ortopedia', 'consejos'],
-    content: `Una plantilla ortopédica a medida es una inversión. Como cualquier dispositivo que trabaja a diario bajo carga, necesita cuidados para mantener sus propiedades a lo largo del tiempo. Sin embargo, la mayoría de las personas las reciben, las colocan en el calzado y no vuelven a pensar en ellas hasta que nota que algo ha cambiado.
+    content: `Muchas plantillas se recogen, se meten en el zapato y no se vuelven a mirar hasta que algo molesta. Con unos cuidados sencillos y un vistazo de vez en cuando se detectan antes los problemas.
 
-## Limpieza: lo básico que casi nadie hace
+## Limpieza y secado
 
-Las plantillas acumulan sudor, humedad y partículas que degradan los materiales de forma progresiva. La limpieza regular es el cuidado más importante y el más olvidado.
+Sigue primero las instrucciones del material que te hayan dado. Como pauta general:
 
-- **Frecuencia recomendada**: una vez por semana si se usan a diario
-- **Método**: trapo húmedo con agua tibia y jabón neutro. Nunca sumergirlas en agua
-- **Secado**: al aire, nunca sobre un radiador o en el sol directo. El calor deforma las bases termoplásticas y deslaminiza los materiales
+- **Limpia** la superficie con un paño ligeramente húmedo y, si hace falta, jabón neutro
+- **No la sumerjas** ni la metas en la lavadora
+- **Sécala al aire**, lejos de radiadores, secadores y sol directo. El calor puede deformar algunos materiales
+- **No la dobles** ni la enrolles para guardarla
 
-> Nunca laves las plantillas en lavadora ni en lavavajillas aunque el fabricante no lo indique expresamente. El agua caliente y el movimiento mecánico destruyen las laminaciones y los adhesivos.
+> Cuando la saques para limpiarla, aprovecha para mirarla por las dos caras.
 
-## Rotación: un detalle que multiplica su vida útil
+## Déjalas airear
 
-Usar las plantillas siempre en el mismo par de zapatos las somete a una humedad constante. Si es posible, tener dos pares de calzado y rotar permite que los materiales se recuperen entre usos. La espuma de amortiguación necesita tiempo para recuperar su grosor tras la compresión.
+Después de usarlas, sácalas o abre bien el zapato para que se sequen. Si tienes dos pares de calzado en los que ajustan bien, alternarlos ayuda a que no estén siempre húmedos.
 
 ## Señales de que necesitan revisión o sustitución
 
-- Deformación visible: bordes levantados, zonas aplastadas que no se recuperan
-- Tacón de la plantilla desgastado en la zona de impacto
-- Cambio en la sensación: si notes que ya no apoyas igual que al principio
-- Olor persistente a pesar de la limpieza (indica saturación del material)
+- Bordes levantados, grietas o zonas aplastadas
+- Una parte despegada o que se mueve
+- Roces, marcas nuevas en la piel o una molestia que antes no tenías
+- La sensación de que ya no apoyas igual
+
+Si tienes diabetes o poca sensibilidad, revisa también la piel cada día: una plantilla puede rozar sin que lo notes. Tienes más en [Pie diabético](/bionica/pie-diabetico-por-que-los-pies-son-el-punto-mas-vulnerable).
+
+## Qué reviso en el taller
+
+Primero miro la **estructura** de la plantilla. Si se hizo a partir de un estudio, comparo el anterior con el actual para ver si ha cambiado la pisada. Con eso hay tres caminos:
+
+- **Está bien y sigue cumpliendo su función**: puedes seguir usándola
+- **Hace falta un cambio pequeño**: la modifico
+- **Está deteriorada o el cambio es importante**: recomiendo hacer otra
+
+Si lo que ha cambiado es tu salud o el objetivo de la plantilla, antes tiene que valorarlo el facultativo.
 
 ## Con qué calzado deben usarse
 
-Las plantillas ortopédicas están diseñadas para un tipo de calzado concreto. Usarlas en zapatos con la puntera muy estrecha o con el empeine muy bajo desvirtúa la corrección para la que fueron diseñadas. Si necesitas usarlas en distintos tipos de calzado, lo mejor es comentarlo con el técnico en el momento de la fabricación para que tenga en cuenta esa variabilidad.
+Úsalas en el calzado para el que se adaptaron. Si las cambias a otro con una horma o una altura muy distinta, pueden moverse, apretar el pie o apoyar de otra manera. Pruébalas antes o consúltalo.
 
-## Cuándo volver a la consulta
+Los detalles del zapato están en [Cómo elegir bien el calzado](/bionica/como-elegir-bien-el-calzado-lo-que-realmente-importa-mas).
 
-Se recomienda una revisión al año en adultos. En niños y adolescentes con patología activa, cada seis meses, ya que el pie crece y la plantilla puede quedar desfasada antes.`
+## Cuándo volver
+
+Cuando te lo hayan indicado o antes, si ves un cambio en la plantilla, en la piel o en cómo caminas. En niños y adolescentes el pie crece y conviene comprobar con más atención que sigue quedando bien.
+
+Si aparece una herida, no intentes arreglarla cambiando la plantilla: pide valoración sanitaria.`
   },
 
   /* ── 11. DOLOR Y POSTURA ── */
@@ -699,38 +794,64 @@ El tratamiento incluye rehabilitación propioceptiva específica y, en algunos c
     id: 15,
     cat: 'consejos',
     title: 'Cómo elegir bien el calzado: lo que realmente importa más allá de la marca',
-    excerpt: 'El calzado es el elemento más importante de la cadena pie-suelo. Sin embargo, la mayoría de las personas lo eligen por criterios estéticos o de precio. Estos son los factores funcionales que deberías priorizar.',
+    excerpt: 'La talla es solo el principio. Te explico qué miro en un zapato usado, qué comprobar al probarte uno nuevo y qué necesita el calzado si llevas plantillas.',
     date: '15 abr 2025',
     readTime: '5 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['calzado', 'zapatillas', 'pie', 'consejos'],
-    content: `El pie humano lleva millones de años evolucionando sin zapatos. El calzado es una invención relativamente reciente que, cuando está bien diseñado, protege el pie del terreno y potencia su función. Cuando está mal elegido, puede ser la causa directa de múltiples patologías: fascitis plantar, metatarsalgia, hallux valgus, juanetes y problemas ascendentes en rodilla y cadera.
+    content: `Un zapato puede gustarte, ser de tu número y aun así no irte bien. Si aprieta, roza o te hace caminar inseguro, no hay marca que lo compense.
+
+## Lo que me cuenta un zapato usado
+
+Si traes el calzado que llevas a diario, miro dónde está gastado y cómo caminas con él. El desgaste da pistas sobre el apoyo, pero no dice por sí solo qué te pasa ni qué zapato necesitas.
 
 ## El error más común: comprar por la talla
 
-La talla es solo la longitud del pie. Dos pies de la misma talla pueden tener anchos completamente diferentes, alturas del empeine distintas y arcos de altura muy diferente. Un zapato puede ser de la talla correcta y, sin embargo, comprimir los dedos, presionar el empeine o no dar soporte al arco.
+La numeración cambia entre marcas y modelos. Dos pies con la misma talla pueden tener una anchura y un empeine muy distintos. Por eso manda cómo queda puesto.
 
-> La prueba más importante al comprar calzado es hacerla con el pie cargado (de pie, no sentado) y con el calcetín que usarás habitualmente.
+> Pruébate los dos zapatos de pie, con el calcetín que vayas a usar, y camina un poco. No cuentes con que un zapato que aprieta acabe cediendo.
 
-## Los 5 factores funcionales que sí importan
+## Cinco cosas que comprobar
 
-**1. Anchura de puntera**: debe haber espacio para que los dedos estén en posición natural, sin compresión lateral. El dedo gordo y el quinto dedo no deben tocar la tela interna.
+**1. Espacio delante**: los dedos deben poder moverse sin quedar apretados. Deja alrededor de un centímetro entre el dedo más largo y la punta.
 
-**2. Contrafuerte**: la parte trasera rígida que rodea el talón. Un buen contrafuerte estabiliza el retropié y evita que el tobillo gire hacia dentro. Prueba a presionar el talón del zapato: debe resistir sin hundirse.
+**2. Anchura en los metatarsos**: es la parte más ancha del pie. Si ahí roza, un número más largo no siempre lo arregla; puede hacer falta otra horma.
 
-**3. Flexibilidad en la zona correcta**: el zapato debe doblarse por donde se dobla el pie —la unión del antepié con los dedos— y no por la zona del arco. Una suela que se dobla por el centro no da soporte.
+**3. Talón sujeto**: no debería salirse al andar ni hacerte encoger los dedos para mantenerlo en su sitio.
 
-**4. Amortiguación bajo el talón**: especialmente importante en personas con fascitis plantar, artrosis de rodilla o dolor lumbar. Un pequeño desnivel entre talón y antepié (8-12 mm) reduce la carga sobre la fascia y el tendón de Aquiles.
+**4. Base y tacón**: busca una suela estable. Cuanto más alto es el tacón, más carga pasa a la parte delantera del pie. Una cuña moderada puede ser cómoda o no, según el conjunto del zapato.
 
-**5. Peso**: especialmente relevante para personas mayores o con fatiga muscular. Un zapato pesado aumenta el gasto energético de la marcha y puede alterar el patrón de movimiento.
+**5. Cierre y peso**: un cierre que se ajuste sujeta mejor el pie. El zapato tampoco debería cansarte ni hacerte arrastrarlo.
 
 ## ¿A qué hora del día hay que comprar zapatos?
 
-Al final de la tarde, cuando el pie ha acumulado el edema fisiológico del día. Comprar a primera hora de la mañana puede dar como resultado un calzado que quede apretado por las tardes.
+Mejor al final del día, porque el pie puede hincharse con el paso de las horas. Un zapato que entra justo por la mañana puede apretar por la tarde.
 
-## El calzado y las plantillas ortopédicas
+## Si llevas plantillas
 
-Si usas plantillas a medida, es fundamental que el calzado que elijas tenga plantilla extraíble y suficiente volumen interior para alojar la plantilla ortopédica sin comprimir el pie. Muchas zapatillas deportivas de perfil bajo o zapatos de punta fina no son compatibles con plantillas ortopédicas de grosor normal.`
+Lleva la plantilla cuando vayas a comprar zapatos y pruébalos con ella puesta. Comprueba esto:
+
+- Que se pueda sacar la plantilla de fábrica, si hace falta ese espacio
+- Que la tuya quede plana, sin doblarse ni moverse
+- Que siga habiendo sitio en la puntera y en el empeine
+- Que el talón no se salga al quedar el pie un poco más alto
+- Que el cierre permita ajustar sin apretar
+- Que la base sea estable al caminar
+
+No hay una altura de suela o de tacón que sirva para todas las plantillas. Depende de para qué se hizo la tuya y de dónde la vas a usar.
+
+## Cuando solo roza en un punto
+
+Si el resto del zapato queda bien, un zapatero puede valorar si el material permite dar espacio en esa zona. Si aprieta en varios sitios, suele tener más sentido cambiar de horma. Con un juanete lo explico mejor en [Juanete: cuándo puede ayudar una ortesis](/bionica/juanete-que-es-por-que-aparece-y-cuando-puede-ayudar-una). El calzado de seguridad es otro caso y **no se debe modificar por tu cuenta**: lo cuento en [El calzado de trabajo](/bionica/calzado-de-trabajo-lo-que-le-pasa-a-tu-pie-ocho-horas).
+
+## Cuándo no basta con cambiar de zapato
+
+Pide valoración médica si el dolor no mejora, notas hormigueo o pérdida de sensibilidad, o el pie se hincha sin motivo claro. Si tienes diabetes, consulta ante cualquier herida, ampolla o rozadura, aunque no duela.
+
+## Fuentes
+
+- [AAOS: cómo encontrar un zapato que ajuste bien](https://orthoinfo.aaos.org/en/staying-healthy/shoes-finding-the-right-fit/) (en inglés)
+- [NHS: dolor en la parte delantera del pie](https://www.nhs.uk/conditions/metatarsalgia/) (en inglés)`
   },
 
   /* ── 16. DOLOR Y POSTURA ── */
@@ -819,48 +940,71 @@ El uso de una AFO implica cambios en el calzado: el zapato debe tener la puntera
     id: 18,
     cat: 'consejos',
     title: 'Qué esperar de un estudio biomecánico: el proceso paso a paso',
-    excerpt: 'Muchas personas llegan al estudio biomecánico sin saber muy bien qué les espera. Aquí te explico cómo es el proceso real: qué se mide, qué herramientas se usan y qué información concreta obtienes al final.',
+    excerpt: 'Te cuento cómo es el estudio desde que entras: qué pregunto, qué registro de pie y caminando, qué aparece en el informe y qué decisiones corresponden al facultativo.',
     date: '1 abr 2025',
     readTime: '5 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['estudio biomecánico', 'pisada', 'plataforma de presiones', 'ortopedia'],
-    content: `Un estudio biomecánico de la pisada es el punto de partida para cualquier intervención ortopédica que quiera ser precisa. Sin embargo, muchas personas llegan a la consulta sin saber exactamente qué se va a hacer ni qué información van a obtener. Este artículo describe el proceso tal y como lo realizamos.
+    content: `Si nunca te has hecho un estudio de la pisada, es normal no saber qué te van a pedir. Aquí tienes el recorrido tal y como lo hago.
 
-## Antes de empezar: la entrevista clínica
+> Es un estudio **técnico**. Describe cómo apoyas y cómo caminas. No es un diagnóstico médico.
 
-Antes de quitarse los zapatos, la consulta empieza con una conversación. El técnico necesita entender:
+## Qué conviene traer
 
-- El motivo de consulta: dolor, lesión recurrente, prescripción médica o simplemente prevención
-- El historial ortopédico: lesiones previas, cirugías, tratamientos anteriores
-- El contexto de uso: actividad deportiva, trabajo de pie, tipo de calzado habitual
-- Los objetivos: recuperación, rendimiento, comodidad
+- El calzado que usas a diario, y el laboral o deportivo si la molestia aparece con él
+- Tus plantillas, si ya llevas
+- Los informes o la prescripción del facultativo, si los tienes
 
-Esta información es tan importante como los datos de la plataforma. Una plantilla que funciona para un corredor de competición es completamente diferente a la que necesita una persona mayor con artrosis.
+## Primero hablamos
 
-## Valoración estática
+Antes de mirar la pisada recojo:
 
-Con el paciente de pie, el técnico observa y registra:
+- Qué te molesta, dónde y desde cuándo
+- Qué actividad haces, en el trabajo y fuera de él
+- Qué calzado utilizas
+- Antecedentes, como operaciones de rodilla o esguinces
+- Si ya te ha valorado un facultativo
 
-- **Alineación global**: postura, simetría de hombros y caderas, curvaturas de columna
-- **Morfología del pie**: altura del arco, varo o valgo del retropié, posición de los dedos
-- **Distribución de carga estática**: mediante plataforma de presiones o podoscopio
+Sin esa conversación, el mapa de presiones se queda cojo. El mismo registro puede tener un interés distinto en alguien que corre y en alguien que pasa el día de pie.
 
-## Análisis dinámico con plataforma de presiones
+## De pie, quieto
 
-La plataforma de presiones registra la distribución de la carga durante la marcha a lo largo de todo el ciclo del paso. Los datos que obtienes incluyen:
+La parte estática muestra cómo se reparte la carga cuando no te mueves:
 
-- **Huella dinámica**: cómo evoluciona el apoyo del pie durante el paso
-- **Picos de presión**: en qué zonas se concentra el mayor estrés
-- **Índice de asimetría**: diferencia entre el pie derecho y el izquierdo
-- **Tiempo de contacto** y fases del paso
+- Qué zonas del pie apoyan
+- Cómo se reparte la presión entre la parte delantera y el talón
+- Qué diferencias hay entre un pie y el otro
 
-> El análisis dinámico es mucho más informativo que el estático. El pie cambia su comportamiento enormemente entre estar quieto y caminar.
+## Caminando
 
-## El informe y la propuesta de solución
+Después caminas sobre la plataforma a tu ritmo. Hago **varias pasadas**, porque no todos los pasos son iguales. Estudio el apoyo descalzo y con el calzado habitual, laboral o deportivo, según el caso.
 
-Al final de la consulta, el técnico dispone de datos objetivos para decidir si la intervención más adecuada es una plantilla, una modificación del calzado, una ortesis o simplemente recomendaciones de ejercicio y calzado. La solución se diseña a partir de los datos, no al revés.
+- **Secuencia del paso**: cómo cambia el apoyo desde que el pie contacta hasta que despega
+- **Zonas de presión**: dónde se concentra más carga
+- **Comparación** entre el pie derecho y el izquierdo
+- **Diferencias** entre ir descalzo y calzado
 
-La fabricación con impresión 3D permite un nivel de personalización que los sistemas de termoformado tradicional no pueden alcanzar, con ajustes muy precisos por zona del pie.`
+> De pie y caminando se ven cosas distintas. Una parte completa a la otra.
+
+## Qué encontrarás en el informe
+
+- El registro estático
+- La media de varias pasadas
+- La secuencia de imágenes del paso
+- La información que hemos recogido al principio
+- Mi valoración técnica del apoyo y de la marcha
+
+## Qué pasa después
+
+Si no tienes una valoración clínica y hace falta, remito el informe al facultativo. Es quien interpreta esos datos junto con la exploración, hace el diagnóstico y decide si prescribe un tratamiento.
+
+Si prescribe una plantilla u otra ortesis, la fabrico o la adapto según lo indicado y compruebo el ajuste contigo. Hacerse un estudio **no significa que necesites plantillas**.
+
+Si quieres saber en qué se diferencia de una huella tomada de pie, sigue con [Estudio de la pisada vs pedigrafía](/bionica/estudio-de-la-pisada-vs-pedigrafia-no-es-lo-mismo).
+
+## Cuándo no empezar por el estudio
+
+Si el dolor viene de un golpe reciente y no puedes apoyar, el pie ha cambiado de forma o has notado un chasquido, busca atención urgente. Si tienes una herida en el pie, sobre todo con diabetes, pide atención sanitaria el mismo día. El estudio puede esperar.`
   },
 
   /* ── 19. PERSONAS MAYORES ── */
@@ -979,46 +1123,70 @@ En la práctica, la consulta conmigo no se parece en nada a una compra en una ti
     id: 22,
     cat: 'dolor',
     title: 'Juanete: qué es, por qué aparece y cuándo puede ayudar una ortesis',
-    excerpt: 'El juanete o hallux valgus es una de las deformidades del pie más comunes, especialmente en mujeres. Duele, condiciona el calzado y puede empeorar con los años. Pero no siempre requiere cirugía. Te explicamos en qué casos una ortesis o plantilla puede ralentizar su progresión y aliviar los síntomas.',
+    excerpt: 'Una ortesis no endereza un juanete ya formado, pero puede ayudar a reducir el roce o la presión. Te explico qué mirar en el zapato, qué se puede esperar de una plantilla y cuándo consultar.',
     date: '21 may 2025',
     readTime: '5 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['juanete', 'hallux valgus', 'pie', 'ortesis', 'pies'],
-    content: `El hallux valgus —más conocido como juanete— es la desviación del dedo gordo del pie hacia los demás dedos, con la consiguiente prominencia ósea en la parte interna del antepié. Es una de las alteraciones más frecuentes en consulta ortopédica y afecta en mayor medida a mujeres, aunque también aparece en hombres.
+    content: `El juanete, o hallux valgus, es la desviación del dedo gordo hacia los demás, con un bulto en el lado interno del pie. Es más frecuente en mujeres, aunque también aparece en hombres. Algunos duelen mucho y otros no molestan.
 
-## Por qué se forma un juanete
+## Por qué aparece
 
-La causa principal es genética: la predisposición a tener una articulación metatarsofalángica inestable se hereda. Pero hay factores que aceleran o agravan su desarrollo:
+No suele haber un único motivo. Influyen:
 
-- Calzado con puntera estrecha o tacón alto de forma habitual
-- Pie plano o hiperpronación no corregida
-- Laxitud ligamentosa
-- Actividades con mucha carga sobre el antepié
+- Los antecedentes familiares y la forma del pie
+- El calzado estrecho, en punta o con tacón alto
+- Algunas enfermedades, como la artritis reumatoide
 
-El proceso es progresivo. Al principio puede no haber dolor, solo una pequeña prominencia. Con el tiempo la desviación aumenta, el dedo presiona sobre el segundo dedo y el roce con el calzado genera inflamación y dolor.
+Con el tiempo puede aumentar la desviación, aunque no todos avanzan igual. El dolor tampoco depende solo del tamaño del bulto: muchas veces empieza con el roce del zapato.
+
+## Empieza por el zapato
+
+Si el juanete roza, compruebo el espacio a la altura de los **metatarsos**, no solo en la punta. Si falta sitio, hay dos opciones:
+
+- Buscar una horma más ancha
+- Preguntar a un zapatero si puede dar espacio justo en ese punto, según el material
+
+También miro la altura del tacón, porque al subir aumenta la carga en la parte delantera del pie. Tienes la lista completa en [Cómo elegir bien el calzado](/bionica/como-elegir-bien-el-calzado-lo-que-realmente-importa-mas).
 
 ## Lo que puede y no puede hacer una ortesis
 
-Es importante ser claros: **ninguna ortesis corrige un juanete ya formado**. El hueso no vuelve a su posición con un separador de silicona, aunque en internet haya muchos productos que lo prometan.
+**Ninguna ortesis corrige un juanete ya formado.** El hueso no vuelve a su sitio con un separador de silicona, por mucho que lo prometa el envase.
 
-Lo que sí puede conseguirse con una ortesis adecuada:
+Según el caso, puede servir para:
 
-- **Ralentizar la progresión** en fases tempranas, especialmente en jóvenes con predisposición
-- **Reducir el dolor** aliviando la presión sobre la prominencia ósea
-- **Mejorar la mecánica del pie** con una plantilla que corrija la hiperpronación asociada
-- **Proteger la piel** en el área de roce con el calzado
+- **Proteger la piel** del roce con el zapato
+- **Repartir la presión** si molesta la parte delantera del pie
+- **Separar los dedos** cuando se rozan entre sí
 
-> En niños y adolescentes con hallux valgus incipiente y pie plano asociado, la corrección temprana con plantilla puede cambiar significativamente la evolución. Cuanto antes se interviene, más se puede influir.
+Un protector también ocupa sitio. Si el zapato ya va justo, puede apretar más. Pruébalo un rato corto antes de usarlo todo el día.
 
-## La cirugía: cuándo es la única opción
+> No hay motivo para prometer que una plantilla frene el juanete. Si aparece en un niño o un adolescente, conviene que lo valore el facultativo antes de decidir nada.
 
-Cuando la deformidad es severa, el dolor es constante y limita la vida diaria, la cirugía puede ser la mejor o única solución. Existen distintas técnicas quirúrgicas según el grado de desviación y la estructura del pie.
+## Cuándo se plantea la cirugía
 
-Tras la operación, el técnico ortoprotésico participa en la recuperación: calzado postquirúrgico, plantillas de descarga y, más adelante, plantillas de mantenimiento para evitar recidivas.
+La cirugía puede corregir la deformidad. Se valora cuando el dolor es importante o limita la vida diaria y las medidas más sencillas no bastan, no solo por estética. Lo decide el facultativo contigo. Lo amplío en [Hallux valgus: cuándo operar y cuándo no](/bionica/hallux-valgus-juanete-cuando-operar-y-cuando-no).
 
-## Qué hacer si tienes un juanete
+Después de operar, el calzado y cualquier plantilla se eligen según las indicaciones del equipo que te ha intervenido.
 
-El primer paso es una valoración. No todos los juanetes evolucionan igual ni requieren el mismo abordaje. En consulta podemos evaluar el grado de deformidad, la mecánica de tu pie y los síntomas, y orientarte sobre si una plantilla o protector puede ayudarte o si conviene derivarte al traumatólogo.`
+## Cuándo consultar
+
+Pide valoración médica si:
+
+- El dolor no mejora tras unas semanas con un calzado más ancho
+- Te impide hacer tu vida normal o la desviación aumenta
+- La articulación se pone roja, caliente o muy hinchada
+- Notas pérdida de sensibilidad
+- Tienes diabetes
+
+Si además hay una herida, pus, fiebre o enrojecimiento que se extiende, pide atención **el mismo día**.
+
+En ortopedia puedo revisar el calzado, observar el apoyo y fabricar o adaptar la pieza que te hayan prescrito. El diagnóstico y el tratamiento corresponden al facultativo.
+
+## Fuentes
+
+- [NHS: juanetes](https://www.nhs.uk/conditions/bunions/) (en inglés)
+- [AAOS: juanetes](https://orthoinfo.aaos.org/en/diseases--conditions/bunions/) (en inglés)`
   },
 
   /* ── 23. MAYORES ── */
@@ -1439,47 +1607,70 @@ Lo que sí podemos hacer en ortopedia es ajustar bien lo que esté indicado, com
   {
     id: 31,
     cat: 'deporte',
-    title: 'Fascitis plantar en corredores: por qué reaparece y cómo prevenirla de verdad',
-    excerpt: 'La fascitis plantar es la lesión más frecuente en running. Muchos corredores la superan, vuelven a entrenar y al poco tiempo la tienen de nuevo. El problema casi siempre está en no haber resuelto la causa, solo el síntoma.',
+    title: 'Fascitis plantar en corredores: por qué reaparece y qué revisar antes de volver',
+    excerpt: 'El talón mejora, vuelves a correr y a las pocas semanas duele otra vez. Te explico qué reviso cuando alguien me cuenta eso, qué puede aportar un estudio de la pisada y qué no.',
     date: '2 oct 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['fascitis plantar', 'running', 'corredor', 'plantilla', 'prevención'],
-    content: `Si hay una lesión que los corredores conocen bien, esa es la fascitis plantar. El dolor en el talón al levantarse por la mañana, que mejora al caminar pero vuelve después de una carrera larga, es una historia familiar para muchos. Y también lo es la historia de la recaída: mejora, vuelves a entrenar, y en unas semanas el dolor está de vuelta.
+    content: `Si corres, es probable que conozcas la fascitis plantar. El dolor en el talón al levantarte mejora al caminar y vuelve después de una tirada larga. La recaída también suena conocida: se pasa, vuelves a entrenar y en unas semanas está de vuelta.
 
-## Por qué reaparece
+Aquí me centro en la vuelta a correr. Si quieres empezar por qué es y qué puedes hacer en casa, lee [Por qué te duele el talón al levantarte](/bionica/por-que-te-duele-el-talon-al-levantarte-por-las-mananas).
 
-La fascitis plantar no es una lesión aguda: es el resultado de una sobrecarga acumulada sobre la fascia plantar. Cuando se trata solo el dolor —con reposo, antiinflamatorios o infiltraciones— el síntoma desaparece, pero si no se corrige la causa que genera la sobrecarga, esta vuelve en cuanto el volumen de entrenamiento sube.
+## Qué te pregunto antes de mirar la pisada
 
-Las causas más frecuentes de recidiva en corredores:
+Primero, si el dolor **mejora al empezar a caminar o se mantiene**. Si solo aparece con más actividad, repaso contigo el entrenamiento y los síntomas. Si se mantiene y no mejora, te oriento a una valoración por el facultativo.
 
-**Progresión demasiado rápida del entrenamiento**: el tejido conectivo (fascia, tendones) se adapta mucho más despacio que el sistema cardiovascular o muscular. Un corredor puede sentirse preparado físicamente para aumentar el volumen cuando la fascia todavía no ha consolidado.
+## Por qué puede reaparecer
 
-**Biomecánica no corregida**: hiperpronación, pie cavo, limitación de la dorsiflexión del tobillo... Si el patrón de pisada que sobrecarga la fascia sigue igual, la lesión volverá.
+No suele haber una sola causa. Que el dolor baje no significa que el pie ya tolere la misma carga que antes.
 
-**Calzado inadecuado o desgastado**: las zapatillas de running tienen una vida útil de aproximadamente 600-800 km. Después de ese punto, la amortiguación y el soporte están significativamente degradados aunque la suela exterior no lo parezca.
+Esto es lo que conviene repasar:
 
-**Acortamiento del gemelo y el sóleo**: la limitación de la dorsiflexión del tobillo aumenta la tensión sobre la fascia plantar durante la marcha y la carrera. Es uno de los factores más frecuentes y más infravalorados.
+**El aumento de carga**: más kilómetros, más ritmo, más cuestas o menos descanso. Puedes sentirte con fondo de sobra y que el pie todavía no esté preparado.
+
+**Cómo apoyas**: el estudio puede mostrar cambios en el reparto de la carga. Una pronación, por sí sola, no explica la recaída.
+
+**Las zapatillas**: mira si están muy gastadas, deformadas o si has cambiado de modelo hace poco. No me guío solo por los kilómetros.
+
+**La movilidad del tobillo**: una pantorrilla tensa puede aumentar la carga sobre la fascia. Si sospecho un acortamiento, compruebo fuera de la plataforma cuánto puedes levantar la punta del pie hacia la pierna. Si veo una limitación, te recomiendo una valoración de fisioterapia.
 
 ## El estudio de la pisada: por qué es útil y por qué no lo es todo
 
-El estudio de la pisada en cinta con análisis de video puede aportar información valiosa sobre el patrón de pronación, el ángulo de contacto del talón y la cadencia. Pero tiene limitaciones: corre sobre una cinta, normalmente descalzo o con zapatillas del taller, a una velocidad que puede no reflejar su ritmo real de entrenamiento.
+La plataforma permite observar la marcha, la pisada y el reparto de presiones, y comparar un pie con el otro. Pero caminar unos pasos no es lo mismo que correr a tu ritmo, cansado y con cuestas.
 
-Lo más útil es combinar el análisis de pisada con la exploración clínica del pie: evaluación de la fuerza muscular, el rango de movimiento del tobillo, la tensión de la cadena posterior y la morfología del arco plantar en carga y descarga.
+Por eso junto los datos con lo que me cuentas: el calzado, la actividad y el momento en que aparece el dolor. Lo que obtengo es una valoración técnica del apoyo, no un diagnóstico.
 
-> Una plantilla para fascitis plantar no es solo un soporte de arco. Debe estar diseñada para reducir la tensión sobre la inserción de la fascia en el calcáneo, controlar la pronación si está presente y amortiguar el impacto del talón. Cada pie es diferente.
+> Un cambio en el mapa de presiones describe cómo apoyas. No demuestra por sí solo que el talón vaya a dejar de doler.
 
-## La vuelta al running: protocolo correcto
+## Volver a correr sin prisa
 
-- Esperar a que el dolor en reposo y en los primeros pasos haya desaparecido completamente
-- Empezar con rodajes cortos (20-30 minutos) a ritmo cómodo, con días de descanso entre medias
-- No aumentar el volumen total más de un 10% por semana
-- Mantener el trabajo de flexibilidad de gemelo y sóleo incluso cuando ya no hay dolor
-- Revisar el estado de las zapatillas y cambiarlas si han superado su vida útil
+- Espera a que caminar y los primeros pasos del día sean cómodos
+- Empieza con salidas cortas y suaves, y deja días de descanso
+- Cambia una sola cosa cada vez: la distancia, el ritmo o el terreno
+- Fíjate también en cómo estás a la mañana siguiente
+- Si el dolor vuelve o aumenta, reduce y consulta
 
-## Cuándo la plantilla es parte de la solución
+No hay un porcentaje ni un número de kilómetros que sirva para todos. Si tienes un plan de fisioterapia o del facultativo, ese es el que cuenta.
 
-Cuando la fascitis plantar está asociada a una alteración biomecánica —hiperpronación, pie cavo, acortamiento funcional del arco— una plantilla personalizada puede reducir significativamente la tensión sobre la fascia en cada paso. No sustituye al trabajo de flexibilidad ni a la progresión correcta del entrenamiento, pero forma parte del enfoque integral que previene las recidivas.`
+## Cuándo puede entrar una plantilla
+
+La prescribe el facultativo cuando la considera indicada. El estudio le aporta datos, y yo fabrico o adapto la pieza a ese objetivo. Después compruebo contigo cómo ajusta en la zapatilla.
+
+Una revisión de estudios encontró que las plantillas pueden reducir algo el dolor de talón a medio plazo, sin que esté claro que la mejora sea importante. No halló diferencias entre las hechas a medida y las prefabricadas. No puedo prometer que evite otra recaída.
+
+## Cuándo no seguir probando
+
+Busca **atención urgente** si notas un chasquido, el dolor es muy intenso tras un mal gesto, el pie cambia de forma o no puedes caminar.
+
+Pide **valoración médica** si el dolor empeora, vuelve una y otra vez, no mejora tras dos semanas de cuidados o se acompaña de hormigueo o pérdida de sensibilidad. También si tienes diabetes.
+
+## Fuentes
+
+- [NHS: dolor de talón](https://www.nhs.uk/symptoms/foot-pain/heel-pain/) (en inglés)
+- [NHS: fascitis plantar](https://www.nhs.uk/conditions/plantar-fasciitis/) (en inglés)
+- [AAOS: fascitis plantar y espolones](https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/) (en inglés)
+- [Revisión de estudios sobre plantillas y dolor de talón, 2018, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/28935689/) (en inglés)`
   },
 
 
@@ -1677,40 +1868,55 @@ Para lesiones puntuales y leves, un producto estándar bien elegido y bien coloc
     id: 36,
     cat: 'consejos',
     title: '"Necesito unas plantillas": lo que esa frase puede significar y por qué importa la diferencia',
-    excerpt: 'En el lenguaje popular se llama plantilla a casi cualquier cosa que va dentro del zapato. Pero hay diferencias importantes entre un gel de farmacia, una ortesis prefabricada y una plantilla a medida. Comprar la que no corresponde es el motivo más frecuente por el que la gente concluye que las plantillas no sirven.',
+    excerpt: 'Llamamos plantilla a casi todo lo que va dentro del zapato, desde un gel hasta una pieza hecha a medida. Te explico las diferencias y qué preguntar antes de comprar o encargar una.',
     date: '27 nov 2025',
     readTime: '5 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['ortesis plantar', 'plantilla', 'pie', 'biomecánica', 'a medida', 'ortesis'],
-    content: `Es probablemente la frase que más veces he escuchado en consulta: "es que ya probé plantillas y no me funcionaron". Y casi siempre, cuando pregunto cuáles, la respuesta es un gel de farmacia, o unas de esas que vienen en caja con dibujos de pies y prometen corregirlo todo.
+    content: `«Ya probé plantillas y no me funcionaron». Lo escucho a menudo, y lo primero que pregunto es **cuáles** eran. A veces era un gel; otras, una prefabricada o una hecha a medida para otro calzado.
 
-El problema no era que las plantillas no sirvieran. Era que esas plantillas no eran las adecuadas para lo que esa persona tenía.
+Saberlo ayuda a entender qué se ha probado. No demuestra que la siguiente vaya a funcionar.
 
 ## Tres cosas distintas que llamamos "plantilla"
 
-**Plantilla de confort o amortiguación**: materiales blandos, gel, espuma. Su función es exactamente lo que dice el nombre: amortiguar el impacto y mejorar la comodidad. No corrigen ninguna alteración biomecánica. Si tus pies se cansan al final del día y no tienes ninguna patología, pueden ayudarte. Si tienes fascitis, hiperpronación o una dismetría, no van a cambiar nada estructural.
+**Plantilla de confort**: de gel, espuma u otro material blando. Busca amortiguar y hacer más cómodo el zapato. Puede ser suficiente para una molestia leve.
 
-**Ortesis plantar prefabricada**: ya tiene algo de estructura, soporte de arco, corrección del retropié. Está fabricada en serie para un pie "promedio". Puede funcionar bien en alteraciones leves cuando la morfología del pie no se aleja mucho de ese promedio. Son un paso intermedio útil en muchos casos.
+**Ortesis plantar prefabricada**: parte de una horma general y tiene algo más de estructura. Viene en tallas y a veces admite pequeños ajustes.
 
-**Ortesis plantar a medida**: fabricada específicamente para tu pie, a partir de un molde, escáner 3D o sistema CAD/CAM. Con los materiales y las correcciones exactas que necesita ese pie concreto. Es la que da mejores resultados cuando hay una patología establecida, una morfología especial o cuando las soluciones estándar ya se han probado y no han funcionado.
+**Ortesis plantar a medida**: en mi taller escaneo el pie, construyo la base a partir de esa copia e integro las correcciones indicadas. De pie, la idea es que encaje como un guante. Al caminar puedes notar la corrección.
 
-> Una ortesis a medida no siempre es necesaria. En bastantes casos una prefabricada bien seleccionada resuelve el problema sin más. Lo que sí es necesario siempre es saber cuál de las tres necesitas antes de comprar.
+> A medida no quiere decir mejor para todo. En el dolor de talón, una revisión de estudios no encontró diferencias entre las hechas a medida y las prefabricadas.
 
-## Por qué los materiales importan más de lo que parece
+## Qué aporta cada material
 
-El EVA es el más habitual: ligero, fácil de trabajar, existe en distintas densidades según la corrección que se necesite. Para corrección biomecánica firme.
+**EVA**: es ligera, se trabaja bien y existe en distintas durezas.
 
-El polipropileno termoplástico es para cuando se necesita máximo control, como en pie equino o parálisis. No amortigua, pero dirige el movimiento con precisión.
+**Polipropileno**: es más firme y se usa cuando hace falta una base con más control.
 
-Los materiales muy blandos (Plastazote, PPT) son para pie diabético o zonas con riesgo de úlcera. El objetivo ahí no es corregir sino eliminar presión en puntos concretos.
+**Espumas blandas**: se usan cuando interesa proteger una zona o repartir la presión. En un [pie diabético](/bionica/pie-diabetico-por-que-los-pies-son-el-punto-mas-vulnerable) no basta con que la plantilla sea blanda: el objetivo lo indica el facultativo y hay que vigilar la piel.
 
-La fibra de carbono aparece en deportistas de alto rendimiento: muy ligera, con propiedades de retorno de energía.
+**Fibra de carbono**: es fina, ligera y rígida. Que aparezca en material deportivo no significa que sea la adecuada para ti.
 
-## Cuándo merece la pena una ortesis a medida
+## Quién decide qué necesitas
 
-Cuando hay algo identificado: hiperpronación que genera síntomas, pie cavo que duele, dismetría que necesita corrección, secuelas de fractura. O cuando el calzado que usas tiene una forma específica que los productos de serie no respetan. O cuando ya probaste algo y no funcionó.
+El facultativo valora qué te pasa e indica si hace falta una plantilla y con qué objetivo. Yo hago el estudio técnico, la fabrico o la adapto, y compruebo cómo queda en tu calzado.
 
-Lo que ha cambiado en los últimos años es que la impresión 3D permite fabricar ortesis a medida con una precisión que antes no existía, en menos tiempo y con mejores materiales. El proceso es más accesible de lo que mucha gente cree.`
+La medida puede tener sentido si el pie no se adapta a una horma general, si hay que combinar varias correcciones o si el zapato deja poco espacio.
+
+## Qué preguntar antes de encargarla
+
+- Qué objetivo tiene y quién lo ha indicado
+- En qué zapatos la vas a usar
+- Cómo se comprobará el ajuste
+- Qué hacer si molesta
+
+En mi práctica, la sensación extraña del principio suele durar dos o tres días. No es un plazo garantizado. Si aparecen molestias nuevas o dolor en una articulación, deja de usarla y pide que revisen el ajuste.
+
+Si dudas entre una de farmacia y una a medida, las comparo en [Qué diferencia una plantilla de farmacia de una ortopédica a medida](/bionica/que-diferencia-una-plantilla-de-farmacia-de-una-ortopedica).
+
+## Fuentes
+
+- [Revisión de estudios sobre plantillas y dolor de talón, 2018, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/28935689/) (en inglés)`
   },
 
   /* ── 37. COLUMNA ── */
@@ -1800,49 +2006,52 @@ Lo que no hace ninguna ortesis, en ningún caso, es sustituir al ejercicio. El t
     id: 39,
     cat: 'consejos',
     title: 'Estudio de la pisada vs pedigrafía: no es lo mismo y la diferencia importa',
-    excerpt: 'Muchas personas creen que se han hecho un "estudio de la pisada" cuando en realidad les han pisado un papel con tinta. La pedigrafía y el análisis biomecánico son herramientas completamente distintas. Una dice cómo es tu pie; la otra, cómo funciona.',
+    excerpt: 'Una huella tomada de pie enseña cómo apoyas cuando estás quieto. Un estudio dinámico enseña cómo cambia ese apoyo mientras caminas. Te explico para qué sirve cada una y qué no puede decirte ninguna.',
     date: '9 ene 2026',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['estudio pisada', 'pedigrafía', 'biomecánica', 'plataforma de presiones'],
-    content: `Hay una escena que se repite mucho en consulta. La persona llega diciendo que ya tiene un estudio de la pisada. Le pregunto dónde se lo hicieron. Me dice que en una tienda de deportes, o en la ortopedia del barrio. Le pregunto qué le hicieron exactamente. Y la respuesta habitual es: "pisé un papel con tinta y me dijeron que tengo pie plano".
+    content: `Hay una escena que se repite. Alguien me dice que ya tiene un estudio de la pisada, le pregunto qué le hicieron y responde: «Pisé un papel con tinta y me dijeron que tengo el pie plano».
 
-Eso no es un estudio de la pisada. Es una pedigrafía. Y la diferencia entre las dos cosas es exactamente la diferencia entre saber cómo es tu pie y saber cómo funciona.
+Eso es una huella, y puede ser útil. Pero no enseña lo mismo que un registro del pie mientras caminas.
 
-## Qué es una pedigrafía
+## Qué es una pedigrafía tomada de pie
 
-La pedigrafía es la huella estática del pie: pisas sobre una superficie entintada o sobre una plataforma de podoscopio y queda registrada la forma de tu arco en el momento en que estás quieto y sin moverte. Es barata, rápida y da una información muy concreta: el contorno del pie en carga estática.
+En este artículo hablo de la huella que se toma **de pie y quieto**. Recoge la forma del apoyo en ese momento. Hay otras maneras de registrar huellas, así que lo mejor es preguntar qué método han usado y si te han visto caminar.
 
-Sirve para detectar morfologías evidentes —un arco muy pronunciado o muy aplanado— y como orientación inicial. Nada más.
+Sirve para ver qué zonas apoyan y como primera orientación sobre la forma del pie.
 
-Lo que no puede hacer la pedigrafía:
+Lo que esa huella de pie no muestra:
 
-- Decirte cómo se mueve tu pie al caminar o correr
-- Mostrar dónde se concentra la presión durante el paso
-- Detectar asimetrías entre el pie derecho y el izquierdo en movimiento
-- Explicar por qué te duele la rodilla o la espalda
+- Cómo cambia el apoyo desde que el pie contacta hasta que despega
+- Dónde se concentra la presión en cada momento del paso
+- Qué diferencias hay entre un paso y el siguiente
 
-## Qué es un estudio biomecánico de la pisada
+## Qué añade el estudio caminando
 
-Un análisis biomecánico real implica ver el pie en movimiento. La herramienta de referencia es la plataforma de presiones dinámica, que registra cómo evoluciona la distribución de carga a lo largo de todo el ciclo del paso: desde el contacto del talón hasta el despegue de los dedos.
+La plataforma registra cómo se reparten las presiones mientras caminas. Hago varias pasadas y estudio el apoyo descalzo y con el calzado habitual, laboral o deportivo, según el caso.
 
-Con esos datos se pueden ver cosas que la pedigrafía nunca va a mostrar: un pie que parece normal en estático pero que hiperpronina en la fase de apoyo medio, una asimetría de carga entre ambos pies que explica un dolor de cadera unilateral, o una sobrecarga del segundo metatarsiano que provoca metatarsalgia sin que la huella estática lo refleje.
+El informe incluye la parte estática, la media de varias pasadas, la secuencia de imágenes del paso, lo que me has contado y mi valoración técnica. Te lo explico por partes en [Qué esperar de un estudio biomecánico](/bionica/que-esperar-de-un-estudio-biomecanico-el-proceso-paso-a-paso).
 
-> La pedigrafía te dice cómo es tu pie. La plataforma de presiones te dice qué hace tu pie cuando lo usas. Para diseñar una plantilla correctora, necesitas lo segundo.
+> La huella de pie muestra cómo apoyas cuando estás quieto. El estudio dinámico muestra cómo cambia el apoyo mientras caminas.
 
-## Por qué importa la diferencia en la práctica
+## Por qué importa en la práctica
 
-Una plantilla diseñada solo a partir de una pedigrafía se basa en la morfología estática del arco. Puede funcionar bien en casos sencillos. Pero en patologías donde el problema es dinámico —y la mayoría lo son— es un poco como diseñar los frenos de un coche mirando fotos del vehículo parado.
+Si queremos saber qué ocurre al caminar, mirar solo la huella de pie se queda corto. Es un poco como revisar los frenos de un coche sin moverlo: ves cosas útiles, pero te falta una parte.
 
-He visto personas que habían pasado por tres o cuatro plantillas distintas sin resultado, porque todas se habían fabricado a partir de la misma huella estática que no reflejaba el verdadero problema. Cuando se hace el análisis dinámico, el origen aparece con bastante claridad.
+Tampoco hay que pedirle demasiado al estudio dinámico. Una diferencia entre los dos pies o una zona con más presión **no explica por sí sola** un dolor de rodilla, cadera o espalda.
 
-## La tienda de deporte no es una consulta
+## Qué hace cada uno
 
-Muchas tiendas de zapatillas deportivas tienen plataformas de presiones. Es legítimo y útil para orientar la compra de calzado. Pero el técnico que interpreta esos datos en una tienda tiene un objetivo diferente al de un técnico ortoprotésico en consulta: uno vende zapatillas, el otro diseña una corrección.
+Yo recojo la información, hago el estudio y describo el apoyo y la marcha. Si falta una valoración clínica, remito el informe al facultativo. El diagnóstico y la prescripción son suyos. Si indica una plantilla, la fabrico o la adapto.
 
-Esto no es una crítica — es simplemente reconocer que el contexto cambia lo que se hace con la información. Un análisis en tienda puede decirte si necesitas más amortiguación o más control. Un análisis clínico puede decirte por qué llevas tres años con dolor en el talón.
+## ¿Y el análisis de una tienda de deporte?
 
-!! Pregunta siempre qué herramienta van a usar antes de llamarlo "estudio de pisada" | Si solo pisan tu pie sobre algo, es una pedigrafía | Para fabricar una plantilla correctora, pide que incluyan análisis dinámico | El análisis estático y el dinámico son complementarios, no excluyentes`
+Algunas tiendas tienen plataformas o graban cómo corres. Puede orientar la compra de unas zapatillas, que es para lo que está pensado.
+
+No sustituye la valoración de un dolor. Y una etiqueta como «pronador» tampoco resume toda la pisada: lo cuento en [Pronación al correr](/bionica/pronacion-al-correr-cuando-es-normal-y-cuando-es-un-problema).
+
+!! Pregunta qué se va a registrar y si te verán caminar | Lleva el calzado que usas cuando aparece la molestia | Pide que te expliquen el informe con palabras sencillas | Si hay dolor, comparte el informe con el facultativo`
   },
 
   /* ── 40. DOLOR ── */
@@ -2050,55 +2259,63 @@ El tiempo lo marca el médico o el fisioterapeuta según la lesión. Lo que sí 
     id: 44,
     cat: 'consejos',
     title: 'El calzado de trabajo que nadie elige bien: lo que le pasa a tu pie ocho horas al día',
-    excerpt: 'Ocho horas de pie sobre hormigón, con calzado de seguridad o zapato de uniforme que nadie eligió pensando en el pie. Es la combinación más frecuente de dolor de pies, rodillas y espalda en personas activas. Y tiene solución.',
+    excerpt: 'Muchas horas de pie, suelo duro y un calzado que no has elegido tú. Te explico qué revisar en el zapato de trabajo y por qué no debes meter una plantilla en un calzado de seguridad sin consultarlo antes.',
     date: '12 jun 2026',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['calzado trabajo', 'calzado seguridad', 'pie', 'dolor laboral', 'plantilla'],
-    content: `Cuando alguien llega a consulta con dolor de pies, espalda o rodillas y le pregunto a qué se dedica, hay una respuesta que aparece una y otra vez: trabajo de pie todo el día. Dependiente, sanitario, operario de fábrica, hostelero, policía. Personas que pasan ocho horas —a veces más— sobre superficies duras con un calzado que en muchos casos no han elegido ellos.
+    content: `Cuando alguien me cuenta que acaba la jornada con dolor de pies, le pregunto a qué se dedica y qué calzado lleva. Dependientes, sanitarios, operarios, hosteleros, policías... Muchos pasan horas sobre suelos duros con un zapato que no han elegido ellos.
 
-El calzado de trabajo es uno de los factores biomecánicos más ignorados. Y también uno de los más fáciles de mejorar.
+Si puedes, trae ese calzado usado. Miro el desgaste y cómo caminas con él. También ayuda saber si estás quieto, caminas mucho o cargas peso.
 
-## Lo que hace el suelo duro durante ocho horas
+## Qué pasa al estar tantas horas de pie
 
-El cuerpo humano está diseñado para caminar sobre superficies irregulares que absorben parte del impacto. El hormigón, el terrazo y el mármol no absorben nada: devuelven toda la energía del impacto hacia arriba. Pie, tobillo, rodilla, cadera, columna.
+Estar mucho tiempo de pie sobre una superficie dura puede favorecer el dolor de talón y cansar los pies. Influyen el suelo, el calzado, las pausas, el peso que mueves y cómo estés tú.
 
-Con cada paso, el impacto equivale aproximadamente al doble del peso corporal. En ocho horas de trabajo, eso son decenas de miles de impactos. Si el calzado no amortigua bien, esa carga acumulada termina en algún tejido que no estaba diseñado para aguantarla.
+Por eso cambiar de zapato puede ayudar y, aun así, no resolverlo todo. Si puedes, alterna tareas y cambia de postura a lo largo del turno.
 
-> La fascitis plantar, la metatarsalgia y el dolor lumbar crónico son las tres consecuencias más frecuentes del calzado de trabajo inadecuado. No son inevitables.
+> Que el dolor aparezca los días de trabajo es una pista útil. No demuestra que la causa sea el zapato.
 
-## El calzado de seguridad: el caso más complicado
+## El calzado de seguridad tiene sus propias reglas
 
-El calzado de seguridad tiene la puntera de acero, la suela anticlavos y la resistencia que la normativa exige. Lo que no exige la normativa es que sea cómodo o biomecánicamente adecuado. Y muchos no lo son.
+El calzado de seguridad protege frente a los riesgos de tu puesto. Lo primero es que siga haciéndolo. Después se busca, dentro de los modelos adecuados, el que mejor se ajuste a tu pie.
 
-Los problemas más frecuentes:
+**No lo modifiques por tu cuenta.** Ensancharlo, cortarlo o añadirle piezas puede alterar la protección.
 
-**Suela completamente rígida**: no permite la flexión natural del pie en el despegue. El pie tiene que hacer todo el trabajo sin la ayuda de la suela, y los metatarsianos se resienten.
+**Tampoco metas una plantilla sin consultarlo.** El Instituto Nacional de Seguridad y Salud en el Trabajo (INSST) explica que añadir una plantilla no prevista en la certificación puede alterar las características de protección del calzado.
 
-**Amortiguación insuficiente bajo el talón**: el impacto del talón sobre hormigón durante ocho horas es una de las causas más directas de fascitis plantar en trabajadores.
-
-**Horma estrecha**: la puntera de acero ya ocupa espacio. Si la horma es estrecha además, los dedos quedan comprimidos durante toda la jornada.
-
-**Peso**: un calzado de seguridad pesado aumenta el gasto energético de la marcha y fatiga antes la musculatura de la pierna.
+**Si necesitas plantillas ortopédicas**, avisa a la empresa o al servicio de prevención. Según el INSST, el calzado de protección debe suministrarse ya adaptado y certificado para usarse con ellas. La plantilla en sí no se considera un equipo de protección, y la empresa no está obligada a proporcionarla.
 
 ## Qué buscar al elegir calzado de trabajo
 
-Dentro de las opciones que cumplan la normativa de seguridad de tu sector, hay margen para elegir mejor:
+Dentro de los modelos que cumplan lo que exige tu puesto, comprueba:
 
-- Amortiguación en talón: comprueba que el material bajo el talón tenga consistencia real, no sea una fina capa de goma
-- Suela con algo de flexibilidad en la zona del antepié: dobla el zapato — debe ceder justo donde se dobla el pie
-- Anchura adecuada: los dedos no deben tocar los laterales con el pie en carga
-- Peso contenido: en calzado de seguridad moderno hay diferencias grandes de peso entre modelos
+- Espacio para los dedos y los metatarsos, de pie y con el calcetín de trabajo
+- Talón sujeto y cierre que se pueda ajustar
+- Base estable y suela adecuada al suelo que pisas
+- Comodidad al caminar, agacharte y subir escalones
+- Un peso que no te canse
+- Espacio para la plantilla, si el modelo está previsto para llevarla
 
-## La plantilla como complemento
+## Dónde encaja la plantilla
 
-Cuando el calzado de trabajo no puede cambiarse —porque lo impone la empresa o la normativa— la plantilla ortopédica es la herramienta más eficaz para mejorar la situación dentro del zapato.
+Si el facultativo la prescribe, la adapto al objetivo indicado y al calzado que vayas a usar. En un zapato de uniforme normal compruebo que haya espacio. En uno de seguridad, antes hay que confirmar con el fabricante o con prevención que admite esa plantilla.
 
-Una plantilla de trabajo bien diseñada aporta amortiguación donde el calzado no la tiene, corrige la pisada si hay hiperpronación o pie cavo, y distribuye la presión de forma más uniforme a lo largo de la jornada. No es magia: es reducir la carga acumulada en cada uno de los miles de pasos que da el pie durante el turno.
+Una plantilla puede cambiar cómo se reparte la presión. No garantiza que termines el turno sin dolor ni compensa un zapato que aprieta.
 
-El calzado de trabajo es el que más horas lleva puesto al día. Tiene sentido dedicarle al menos la misma atención que al calzado de deporte.
+Lo que debe tener un zapato para alojarla está en [Cómo elegir bien el calzado](/bionica/como-elegir-bien-el-calzado-lo-que-realmente-importa-mas).
 
-!! Si puedes elegir el calzado de seguridad, prioriza amortiguación en talón y peso contenido | Revísalo cada año aunque parezca en buen estado: la amortiguación se degrada antes que la suela | Una plantilla dentro del calzado de trabajo puede cambiar mucho el final de la jornada | Si el dolor aparece solo en días de trabajo y desaparece en descanso, el calzado es la primera pista`
+## Cuándo consultar
+
+Pide valoración médica si el dolor es fuerte, empeora, no mejora tras dos semanas de cuidados o se acompaña de hormigueo o pérdida de sensibilidad. Si tienes diabetes, no esperes a que duela. Tras un golpe o un aplastamiento, busca atención urgente si no puedes apoyar, el pie ha cambiado de forma o el dolor es muy intenso.
+
+!! Prueba el calzado de pie, al final del día y con el calcetín de trabajo | Revisa la suela, el interior y el cierre, y avisa si están deteriorados | Si llevas plantillas y usas calzado de seguridad, habla antes con prevención | Apunta qué días y a qué hora aparece la molestia: ayuda a describirla
+
+## Fuentes
+
+- [INSST: preguntas frecuentes sobre protección de pies y piernas](https://www.insst.es/materias/equipos/epi/proteccion-de-pies-y-piernas/faq)
+- [NHS: dolor de talón](https://www.nhs.uk/symptoms/foot-pain/heel-pain/) (en inglés)
+- [AAOS: cómo encontrar un zapato que ajuste bien](https://orthoinfo.aaos.org/en/staying-healthy/shoes-finding-the-right-fit/) (en inglés)`
   },
 
 ]; /* ← FIN DEL ARRAY. Para añadir un artículo nuevo, copia uno de los bloques
