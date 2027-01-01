@@ -2481,25 +2481,6 @@ function setLegalTab(tab, btn) {
 }
 
 /* ═══════════════════════════════
-   COOKIES
-   Guardo la elección del usuario en localStorage para no volver
-   a mostrar el banner. Solo dos opciones: 'essential' o 'all'.
-   manageCookies() lo usa el enlace del footer para reabrir el banner.
-═══════════════════════════════ */
-function cookieChoice(choice) {
-  localStorage.setItem('cookie_consent', choice);
-  document.getElementById('cookieBanner').classList.remove('show');
-}
-function manageCookies() {
-  document.getElementById('cookieBanner').classList.add('show');
-}
-function initCookies() {
-  if (!localStorage.getItem('cookie_consent')) {
-    document.getElementById('cookieBanner').classList.add('show');
-  }
-}
-
-/* ═══════════════════════════════
    TOAST (notificaciones rápidas)
    Pequeño mensaje que aparece abajo a la derecha y desaparece solo.
    Lo uso para confirmar la descarga de la guía. Si algún día
@@ -2518,7 +2499,7 @@ function showToast(msg, isError) {
 /* ═══════════════════════════════
    INIT
    Punto de entrada. Se ejecuta cuando el DOM está listo.
-   Orden: render del feed → cookies → botón arriba → enrutado por URL.
+   Orden: render del feed → botón arriba → enrutado por URL.
 
    El enrutado lee la URL al cargar para mostrar el artículo correcto
    si alguien llega directamente desde un enlace o desde Google.
@@ -2527,7 +2508,7 @@ function showToast(msg, isError) {
 function init() {
   renderCatPills();
   renderFeed();
-  initCookies();
+  try { localStorage.removeItem('cookie_consent'); } catch {} // la guardaba el antiguo aviso de cookies
 
   /* ── BOTÓN VOLVER ARRIBA ──
      Aparece cuando llevas más de 400px de scroll.

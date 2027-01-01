@@ -25,14 +25,21 @@
 <meta property="og:title" content="Lo Que Nadie Te Explica · Blog de divulgación ortopédica">
 <meta property="og:description" content="Artículos claros sobre ortopedia, biomecánica y movilidad. Sin tecnicismos innecesarios. Por Julián Urrea, Técnico Ortoprotésico en Granada.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://bionicablog.github.io/bionica/">
+<meta property="og:image" content="https://bionicablog.github.io/bionica/imagen-redes.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_ES">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lo Que Nadie Te Explica · Blog de divulgación ortopédica">
 <meta name="twitter:description" content="Artículos claros sobre ortopedia, biomecánica y movilidad. Por Julián Urrea, TO en Granada.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
+/* ── FUENTES ──
+   Las sirvo desde el propio blog para no enviar datos de los lectores a terceros. */
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 300 600; font-display: swap; src: url(/bionica/inter.woff2) format('woff2'); }
+@font-face { font-family: 'Lora'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/bionica/lora.woff2) format('woff2'); }
+@font-face { font-family: 'Lora'; font-style: italic; font-weight: 400 600; font-display: swap; src: url(/bionica/lora-cursiva.woff2) format('woff2'); }
+
 /* ── BUSCADOR EN BARRA DE CATEGORÍAS ── */
 .cats-strip-inner-wrap {
   max-width: 1200px; margin: 0 auto;
@@ -841,41 +848,6 @@ img { display: block; }
   font-size: 12px; color: var(--ink-3); text-align: right;
 }
 
-/* ═══════════════════════════════
-   COOKIE BANNER
-═══════════════════════════════ */
-.cookie-banner {
-  position: fixed; bottom: 0; left: 0; right: 0;
-  background: var(--ink); color: rgba(255,255,255,0.75);
-  padding: 20px 48px;
-  display: none; align-items: center; gap: 28px;
-  flex-wrap: wrap; z-index: 1000;
-  box-shadow: 0 -4px 32px rgba(0,0,0,0.2);
-}
-.cookie-banner.show { display: flex; }
-.cookie-text {
-  flex: 1; min-width: 260px;
-  font-family: var(--sans); font-size: 13.5px;
-  line-height: 1.6;
-}
-.cookie-text a { color: rgba(255,255,255,0.5); text-decoration: underline; cursor: pointer; }
-.cookie-btns { display: flex; gap: 10px; flex-shrink: 0; }
-.btn-accept {
-  background: var(--copper); color: #fff; border: none;
-  padding: 9px 22px; border-radius: var(--r);
-  font-family: var(--sans); font-size: 13px; font-weight: 500;
-  transition: background .2s;
-}
-.btn-accept:hover { background: var(--copper-2); }
-.btn-essential {
-  background: transparent; color: rgba(255,255,255,0.55);
-  border: 1px solid rgba(255,255,255,0.2);
-  padding: 9px 18px; border-radius: var(--r);
-  font-family: var(--sans); font-size: 13px;
-  transition: all .2s;
-}
-.btn-essential:hover { color: #fff; border-color: rgba(255,255,255,0.45); }
-
 /* Toast */
 .toast {
   position: fixed; bottom: 90px; right: 32px;
@@ -1046,7 +1018,6 @@ img { display: block; }
   .legal-header { padding: 44px 20px 40px; }
   .legal-body { padding: 28px 20px; }
   .legal-doc { padding: 24px 18px; }
-  .cookie-banner { padding: 16px 20px; }
   .site-nav .nav-hide { display: none; }
 }
 
@@ -1064,8 +1035,6 @@ img { display: block; }
   .article-title { font-size: 26px; }
   .article-meta-row { gap: 12px; }
   .stats-grid { grid-template-columns: 1fr 1fr; }
-  .cookie-btns { width: 100%; flex-direction: column; }
-  .btn-accept, .btn-essential { width: 100%; }
   .header-wrap { height: 58px; }
   .cats-strip { top: 58px; }
   .logo-name { font-size: 18px; }
@@ -1120,20 +1089,6 @@ img { display: block; }
     </nav>
   </div>
 </header>
-
-<!-- ══ COOKIE BANNER ══ -->
-<div class="cookie-banner" id="cookieBanner">
-  <p class="cookie-text">
-    Usamos cookies esenciales y de análisis para mejorar tu experiencia.
-    Puedes aceptarlas o elegir solo las esenciales.
-    <a onclick="showLegal('cookies')">Política de cookies</a> ·
-    <a onclick="showLegal('privacidad')">Privacidad</a>
-  </p>
-  <div class="cookie-btns">
-    <button class="btn-essential" onclick="cookieChoice('essential')">Solo esenciales</button>
-    <button class="btn-accept" onclick="cookieChoice('all')">Aceptar todas</button>
-  </div>
-</div>
 
 <!-- ══════════════════════════════
      VISTA: LISTA
@@ -1294,7 +1249,6 @@ img { display: block; }
         <a onclick="showLegal('legal')">Aviso legal</a>
         <a onclick="showLegal('privacidad')">Privacidad</a>
         <a onclick="showLegal('cookies')">Cookies</a>
-        <a onclick="manageCookies()">Gestionar cookies</a>
       </div>
     </div>
   </footer>
@@ -1436,11 +1390,9 @@ img { display: block; }
         <h2>1. Responsable del tratamiento</h2>
         <div class="dato-box"><p><strong>Julián Urrea</strong> · Blog bionicablog.github.io/bionica · <a href="mailto:loquenadieteexplica.blog@gmail.com">loquenadieteexplica.blog@gmail.com</a> · Granada, España</p></div>
         <h2>2. Datos que recogemos</h2>
-        <p>Este sitio no dispone de formularios de registro ni proceso de compra. Si el usuario contacta por email, los datos se usan exclusivamente para atender su consulta. Si acepta cookies analíticas, se recogen datos anónimos de uso mediante Google Analytics.</p>
+        <p>Este sitio no dispone de formularios de registro ni proceso de compra. Si el usuario contacta por email, los datos se usan exclusivamente para atender su consulta. No se usan herramientas de analítica ni de publicidad.</p>
         <h2>3. Base jurídica</h2>
         <ul>
-          <li><strong>Cookies esenciales:</strong> interés legítimo (art. 6.1.b RGPD)</li>
-          <li><strong>Cookies analíticas:</strong> consentimiento explícito (art. 6.1.a RGPD)</li>
           <li><strong>Emails:</strong> ejecución de relación precontractual (art. 6.1.b RGPD)</li>
         </ul>
         <h2>4. Derechos del usuario</h2>
@@ -1452,17 +1404,9 @@ img { display: block; }
         <h2>1. Qué son las cookies</h2>
         <p>Las cookies son pequeños archivos que un sitio almacena en el navegador para recordar preferencias o analizar el uso.</p>
         <h2>2. Cookies que usa este sitio</h2>
-        <h3>Esenciales (siempre activas)</h3>
-        <ul><li><strong>cookie_consent</strong> — Guarda tu preferencia de cookies. Duración: 1 año. Propia.</li></ul>
-        <h3>Analíticas (requieren consentimiento)</h3>
-        <ul>
-          <li><strong>_ga, _ga_*</strong> — Google Analytics. Sesiones anónimas. 2 años. Tercero: Google LLC.</li>
-          <li><strong>_gid</strong> — Google Analytics. 24 horas. Tercero: Google LLC.</li>
-        </ul>
-        <h3>Publicidad</h3>
-        <p>Este sitio <strong>no usa cookies publicitarias</strong>.</p>
+        <p>Este sitio <strong>no usa cookies</strong>, ni propias ni de terceros. Tampoco usa herramientas de analítica ni de publicidad.</p>
         <h2>3. Gestionar preferencias</h2>
-        <p>Puedes cambiar tu elección en cualquier momento desde el enlace "Gestionar cookies" en el pie de página. También puedes configurar tu navegador para bloquearlas. Última actualización: marzo 2025.</p>
+        <p>Como no se usan cookies, no hay preferencias que gestionar. Última actualización: marzo 2025.</p>
       </div>
     </div>
   </div>
@@ -4121,25 +4065,6 @@ function setLegalTab(tab, btn) {
 }
 
 /* ═══════════════════════════════
-   COOKIES
-   Guardo la elección del usuario en localStorage para no volver
-   a mostrar el banner. Solo dos opciones: 'essential' o 'all'.
-   manageCookies() lo usa el enlace del footer para reabrir el banner.
-═══════════════════════════════ */
-function cookieChoice(choice) {
-  localStorage.setItem('cookie_consent', choice);
-  document.getElementById('cookieBanner').classList.remove('show');
-}
-function manageCookies() {
-  document.getElementById('cookieBanner').classList.add('show');
-}
-function initCookies() {
-  if (!localStorage.getItem('cookie_consent')) {
-    document.getElementById('cookieBanner').classList.add('show');
-  }
-}
-
-/* ═══════════════════════════════
    TOAST (notificaciones rápidas)
    Pequeño mensaje que aparece abajo a la derecha y desaparece solo.
    Lo uso para confirmar la descarga de la guía. Si algún día
@@ -4158,7 +4083,7 @@ function showToast(msg, isError) {
 /* ═══════════════════════════════
    INIT
    Punto de entrada. Se ejecuta cuando el DOM está listo.
-   Orden: render del feed → cookies → botón arriba → enrutado por URL.
+   Orden: render del feed → botón arriba → enrutado por URL.
 
    El enrutado lee la URL al cargar para mostrar el artículo correcto
    si alguien llega directamente desde un enlace o desde Google.
@@ -4167,7 +4092,7 @@ function showToast(msg, isError) {
 function init() {
   renderCatPills();
   renderFeed();
-  initCookies();
+  try { localStorage.removeItem('cookie_consent'); } catch {} // la guardaba el antiguo aviso de cookies
 
   /* ── BOTÓN VOLVER ARRIBA ──
      Aparece cuando llevas más de 400px de scroll.

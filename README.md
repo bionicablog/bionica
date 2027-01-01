@@ -12,9 +12,10 @@ Sin tecnicismos innecesarios. Para que entiendas qué te pasa y qué puedes hace
 ## Sobre el proyecto
 
 - 44 artículos publicados en 5 categorías: dolor · mayores · deporte · movilidad · consejos
-- Aplicación de una sola página (HTML/CSS/JS puro, sin frameworks)
+- HTML, CSS y JS puros, sin frameworks. Una página por artículo, generada desde `index.html`
 - Alojado en GitHub Pages
-- URLs amigables via History API + redirección 404
+- Sin cookies, analítica ni recursos de terceros
+- Fuentes Lora e Inter incluidas en el repositorio, con licencia SIL Open Font License
 
 ## Autor
 
