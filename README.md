@@ -11,7 +11,7 @@ Sin tecnicismos innecesarios. Para que entiendas qué te pasa y qué puedes hace
 
 ## Sobre el proyecto
 
-- 44 artículos publicados en 5 categorías: dolor · mayores · deporte · movilidad · consejos
+- 45 artículos publicados en 5 categorías: dolor · mayores · deporte · movilidad · consejos
 - HTML, CSS y JS puros, sin frameworks. Una página por artículo, generada desde `index.html`
 - Alojado en GitHub Pages
 - Sin cookies, analítica ni recursos de terceros
