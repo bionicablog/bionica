@@ -2110,8 +2110,8 @@ function updateSideCTA(cat) {
   const btn   = document.getElementById('sideCtaBtn');
   if (!title || !text || !btn) return;
   if (!cfg) {
-    title.textContent = '¿Tu caso necesita una valoración?';
-    text.textContent  = 'Si lo que lees te resuena y tienes dudas sobre tu caso, escríbeme. Puedo orientarte sin compromiso.';
+    title.textContent = '¿Tienes una pregunta o un tema que proponer?';
+    text.textContent  = 'Si tienes una pregunta general o quieres proponer un tema para el blog, escríbeme.';
     btn.textContent   = 'Proponer un tema →';
     return;
   }
@@ -2218,7 +2218,7 @@ function showLmResult() {
     res.style.background = '#fdf3ee';
     res.style.borderLeft = '3px solid var(--copper)';
     res.style.padding    = '14px 18px';
-    res.innerHTML = '<strong style="font-family:var(--sans);color:var(--copper);">Tu caso apunta a necesitar una plantilla ortopédica a medida</strong><br><span style="font-family:var(--sans);font-size:13px;color:var(--ink-2);">La situación que describes requiere un análisis específico de tu pisada y biomecánica para diseñar la corrección adecuada. Una plantilla genérica no resolverá el problema de fondo.</span><br><a href="mailto:loquenadieteexplica.blog@gmail.com" style="font-family:var(--sans);font-size:13px;color:var(--copper);font-weight:600;">Proponer un tema relacionado →</a>';
+    res.innerHTML = '<strong style="font-family:var(--sans);color:var(--copper);">Tu caso apunta a necesitar una plantilla ortopédica a medida</strong><br><span style="font-family:var(--sans);font-size:13px;color:var(--ink-2);">La situación que describes requiere un análisis específico de tu pisada y biomecánica para diseñar la corrección adecuada. Una plantilla genérica no resolverá el problema de fondo.</span><p class="aviso-buzon claro" style="margin:10px 0 6px;">Por favor, no envíes informes médicos, fotografías clínicas ni datos personales de salud por este buzón.</p><a href="mailto:loquenadieteexplica.blog@gmail.com" style="font-family:var(--sans);font-size:13px;color:var(--copper);font-weight:600;">Proponer un tema relacionado →</a>';
   }
 }
 
