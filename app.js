@@ -389,6 +389,8 @@ El proceso tiene estos pasos:
 - **Diseño y fabricación**: la base copia tu pie y añade lo que se ha prescrito
 - **Prueba**: compruebo el ajuste dentro de tu calzado
 
+Te pido que camines unos pasos con la plantilla en tu zapato habitual. Mientras caminas, me fijo en tu alineación general y te pregunto qué notas: si percibes la corrección, si algo te molesta o si ha cambiado tu sensación al apoyar. Si aparece una molestia nueva o dolor articular, revisamos el ajuste.
+
 > El facultativo indica el objetivo. Yo hago el estudio técnico y fabrico o adapto la pieza para acercarme a él.
 
 ## ¿A medida es siempre mejor?
