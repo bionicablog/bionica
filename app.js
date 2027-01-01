@@ -1496,7 +1496,7 @@ Una prenda de compresión ejerce una presión pensada para ayudar a mover el lí
 
 **El facultativo** indica el tipo de prenda, también después de una operación. **Yo sigo esa indicación.**
 
-Mi parte es tomar las medidas, comprobar qué prendas cumplen lo indicado y explicarte las opciones.
+Comprobamos que los contornos y la longitud encajen en los rangos del modelo indicado. Si quedan fuera del tallaje de serie, valoramos una prenda a medida que cumpla la prescripción.
 
 ## De serie o a medida
 
@@ -2429,7 +2429,9 @@ Si el dolor no mejora en unas semanas o te preocupa, pide valoración médica. N
 - Te cuesta caminar o mantenerte erguido
 - Notas como una descarga eléctrica en el cuello o la espalda
 
-**Llama al 112** si la rigidez de cuello viene con fiebre, dolor de cabeza fuerte, confusión, molestia con la luz o manchas en la piel. También si te cuesta respirar.
+**Llama al 112** si la rigidez de cuello viene con fiebre, dolor de cabeza fuerte, confusión, molestia con la luz o manchas en la piel. **No esperes a que aparezcan todos los síntomas o a que salgan manchas en la piel.**
+
+Llama también al 112 si te cuesta respirar.
 
 ## Fuentes
 
@@ -2657,6 +2659,8 @@ Una caída desde la propia altura puede romper un hueso, sobre todo si hay osteo
 - No puede moverla ni sujetar cosas
 - Ha perdido sensibilidad en la mano
 - El dolor es muy intenso, o está mareado o con náuseas
+
+**Si el dolor empezó tras una caída y persiste, pide valoración médica sin esperar dos semanas, aunque la muñeca no se vea deformada.**
 
 No le pongas una muñequera para «ver si se pasa».
 
