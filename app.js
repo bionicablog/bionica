@@ -322,9 +322,13 @@ No esperes a una cita ni a que se pase solo: pueden ser signos de una compresió
 
 ## Qué puede hacer la ortopedia
 
-Aquí conviene ser claro: una plantilla no es un tratamiento para el dolor lumbar. La guía británica NICE recomienda no ofrecer plantillas ni fajas para tratar la lumbalgia, con o sin ciática.
+**La indicación clínica corresponde al facultativo.** Es quien valora por qué te duele la espalda y qué tratamiento necesitas.
 
-Un estudio de la pisada sirve para describir cómo apoyas y cómo caminas. No dice por qué te duele la espalda. Si además tienes una molestia en el pie o una prescripción del facultativo, esos datos pueden ayudar a adaptar la pieza, pero la causa del dolor lumbar la valora el facultativo.
+La guía británica NICE desaconseja las fajas, los corsés y las ortesis plantares (las plantillas) para tratar el dolor lumbar, con o sin ciática.
+
+Si ya usas una ortesis prescrita para otro fin, consulta con el facultativo antes de cambiar su uso o dejarla.
+
+Como técnico ortoprotésico, mi papel es realizar el estudio técnico y fabricar o adaptar la pieza según la prescripción. El estudio describe cómo apoyas y cómo caminas. No explica por sí solo por qué te duele la espalda.
 
 ## Lo que sabemos con evidencia
 
@@ -374,17 +378,23 @@ Los parámetros esenciales a medir:
 
 Son puntos de partida para elegir la silla de prueba. Un asiento a medida es otra cosa: ahí la holgura puede quedar casi a cero, según el apoyo que se busque.
 
-## Quién prescribe y quién adapta
+## Recomendación clínica y prescripción formal
 
-La silla la prescribe el facultativo. En ortopedia se toman las medidas, se prueban las opciones y se ajusta conforme a esa indicación, teniendo en cuenta la casa, el transporte y lo que la persona quiere hacer. Los cojines, reposacabezas y soportes laterales también se eligen dentro de ese conjunto.
+No son lo mismo. Un profesional sanitario puede **recomendarte** una silla y orientarte sobre qué necesitas. Esa recomendación ayuda a elegir, pero por sí sola no pone en marcha la prestación pública.
 
-## Financiación y prestación ortoprotésica
+La **prescripción formal** es el documento que hace falta para tramitarla. En Andalucía la realiza el personal médico de atención especializada.
 
-En Andalucía, las sillas de ruedas forman parte de la prestación ortoprotésica del Servicio Andaluz de Salud, dentro de su Catálogo General. Hace falta la prescripción de un médico especialista del sistema público. Antes de comprar, pregunta qué modelo cubre tu prescripción y qué trámite corresponde, porque las condiciones pueden cambiar.
+En ortopedia se toman las medidas, se prueban las opciones y se ajusta la silla conforme a lo indicado, teniendo en cuenta la casa, el transporte y lo que la persona quiere hacer. Los cojines, reposacabezas y soportes laterales también se eligen dentro de ese conjunto.
+
+## Cómo se tramita la prestación en Andalucía
+
+Las sillas de ruedas, manuales y a motor, forman parte de la prestación ortoprotésica del Servicio Andaluz de Salud. Con el documento de prescripción hay que acudir a la Unidad de Prestaciones del centro sanitario.
+
+La cobertura **depende del producto y de las condiciones del Catálogo General**. Algunos productos necesitan además un visado o un presupuesto aprobado antes. Consulta la [información oficial de la Junta de Andalucía](https://www.juntadeandalucia.es/temas/salud/derechos/ortoprotesica.html) y confirma tu caso antes de comprar.
 
 ## Fuentes
 
-- [OMS: guía sobre provisión de sillas de ruedas](https://www.who.int/publications/i/item/9789240074521/) (en inglés)
+- [OMS: guía sobre provisión de sillas de ruedas, 2023](https://www.who.int/publications/i/item/9789240074521/) (en inglés)
 - [Junta de Andalucía: prestación ortoprotésica](https://www.juntadeandalucia.es/temas/salud/derechos/ortoprotesica.html)`
   },
 
@@ -890,49 +900,38 @@ El técnico ortoprotésico no trabaja solo. En el contexto del ictus, la relaci�
   {
     id: 20,
     cat: 'deporte',
-    title: 'Biomecánica del ciclismo: qué se mira al ajustar la bici',
-    excerpt: 'En la bici se repite el mismo gesto miles de veces. Te explico qué se mira en el sillín, el manillar y los tacos, y por qué una molestia no siempre se debe a una sola medida.',
+    title: 'Biomecánica del ciclismo: qué conviene saber si la bici te molesta',
+    excerpt: 'En la bici se repite el mismo gesto miles de veces. Te lo explico con un ejemplo, y te cuento qué conviene anotar si aparece una molestia y qué no se puede esperar de una plantilla.',
     date: '10 abr 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['ciclismo', 'biomecánica', 'bike fitting', 'lesión'],
-    content: `El ciclismo repite el mismo gesto miles de veces. Un ejemplo: 150 km a 25 km/h son 6 horas. Si pedaleas a 80 vueltas por minuto, son unas **28.800 vueltas de biela**. Con otra velocidad u otra cadencia, la cifra cambia.
+    content: `El ciclismo repite el mismo gesto muchas veces. Un ejemplo, con sus supuestos: si haces 150 km a una media de 25 km/h, son 6 horas. Si en ese tiempo pedaleas siempre a 80 vueltas por minuto, son **28.800 vueltas de biela**. Con otra velocidad, otra cadencia o ratos sin pedalear, la cifra cambia.
 
-Por eso una posición incómoda puede acabar notándose. También influyen el volumen de entrenamiento, los cambios bruscos y el descanso.
+El cálculo da una idea de la repetición. No dice cuántas vueltas son demasiadas ni predice una lesión.
 
 Una aclaración: este artículo es divulgativo. Actualmente no hago estudios ni ajustes sobre la bici.
 
-## Molestias frecuentes y qué se suele revisar
+## El sitio donde duele no basta
 
-Estas relaciones orientan la revisión, pero no son un diagnóstico.
+Es fácil encontrar listas que unen cada dolor con una medida del sillín, del manillar o de los tacos. Aquí no las incluyo: una molestia en la rodilla, la espalda o el pie no permite saber por sí sola qué hay que cambiar en la bici.
 
-**Dolor en la parte delantera de la rodilla**: se suele revisar si el sillín está demasiado bajo y cómo se coloca el pie en el pedal.
+## Qué conviene anotar
 
-**Dolor en la cara externa de la rodilla**: se suele revisar la altura del sillín y la orientación de los tacos.
+Estos datos ayudan a describir lo que te pasa:
 
-**Dolor lumbar**: se suele revisar la distancia y la altura del manillar.
+- Dónde notas la molestia y en qué momento de la salida empieza
+- Si se va al bajarte de la bici o continúa después
+- Cuántas horas sales y si has aumentado hace poco
+- Si has cambiado de bici, de sillín, de zapatillas o de pedales
 
-**Dolor o adormecimiento en el periné**: se suele revisar la altura, la inclinación y la forma del sillín. Si el adormecimiento se repite o no desaparece, consulta con un facultativo.
-
-**Molestias en el tendón de Aquiles**: se suele revisar la altura del sillín y la posición de los tacos.
-
-## Las medidas que se ajustan
-
-**Altura del sillín**: determina cuánto se estira la rodilla en el punto más bajo del pedaleo. Se utiliza a menudo una referencia de 25 a 35 grados de flexión, que después se adapta a la persona.
-
-**Retroceso del sillín**: cambia la posición de la rodilla respecto al pedal. La rótula sobre el eje del pedal es una referencia clásica, no una regla que garantice evitar lesiones.
-
-**Altura del manillar**: cuanto más bajo, más se inclina el tronco. Una postura de competición puede no ser cómoda para salidas tranquilas.
-
-**Posición del taco**: se ajustan el punto de apoyo del antepié y el giro del pie, respetando una posición que resulte natural.
-
-> Cambia una sola cosa cada vez y anótala. Si mueves el sillín, el manillar y los tacos a la vez, no sabrás qué ha influido.
+Si el dolor persiste, o notas adormecimiento que se repite o no desaparece, consulta con un facultativo. Para la posición sobre la bici, acude a un profesional que haga ese estudio.
 
 ## La conexión entre el pie y la bicicleta
 
-El pie transmite la fuerza al pedal a través de la zapatilla. Si aprieta, baila o concentra la presión en un punto, puede molestar. Conviene mirar primero la talla, la horma y el cierre.
+El pie transmite la fuerza al pedal a través de la zapatilla. Si notas que aprieta, que el pie se mueve dentro o que la presión se concentra en un punto, anótalo también.
 
-Una plantilla para ciclismo solo tiene sentido si hay un motivo para usarla y espacio dentro de la zapatilla. No asegura más rendimiento ni evita por sí sola una lesión. Si el dolor persiste, empieza por una valoración del facultativo.`
+Una plantilla no asegura más rendimiento ni evita por sí sola una lesión. Si el facultativo la prescribe, mi papel es adaptarla a esa indicación y al espacio que deja la zapatilla.`
   },
 
 
@@ -1121,7 +1120,7 @@ Llevar un corsé muchas horas al día en plena adolescencia cuesta. La ropa, el 
 
 ## Fuentes
 
-- [Ensayo BRAIST: corsé en la escoliosis idiopática del adolescente](https://www.nejm.org/doi/abs/10.1056/NEJMoa1307337) (en inglés)`
+- [Ensayo BRAIST: corsé en la escoliosis idiopática del adolescente, resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/24047455/) (en inglés)`
   },
 
   /* ── 25. DEPORTE ── */
@@ -1260,7 +1259,9 @@ El primer error es buscar "una silla de ruedas" como si fuera un producto están
 
 **Profundidad del asiento**: el respaldo debe llegar a la zona lumbar sin comprimir el hueco poplíteo. Si el asiento es demasiado profundo, la persona se inclina hacia delante para aliviar la presión; si es demasiado corto, la superficie de apoyo es insuficiente.
 
-**Posición de las ruedas traseras**: adelantar el eje puede facilitar el impulso y los giros, pero también hace que la silla vuelque hacia atrás con más facilidad. Se ajusta en la prueba, buscando un equilibrio entre maniobrabilidad y seguridad.
+**Posición de las ruedas traseras**: según la OMS, adelantar las ruedas respecto a la persona le da mejor acceso a los aros y facilita maniobrar en espacios pequeños. A cambio, la silla pierde estabilidad hacia atrás y puede volcar con más facilidad. Retrasarlas aumenta esa estabilidad, pero cuesta más impulsarse y se cargan más los brazos.
+
+No hay una posición válida para todos. El ajuste es **individual** y se comprueba con la propia persona sentada en la silla.
 
 ## Tipos de silla según el uso
 
@@ -1280,7 +1281,8 @@ Antes de decidir, trae también las medidas de puertas, ascensor y maletero. Una
 
 ## Fuentes
 
-- [OMS: guía sobre provisión de sillas de ruedas](https://www.who.int/publications/i/item/9789240074521/) (en inglés)`
+- [OMS: guía sobre sillas de ruedas manuales, 2008, con las tablas de estabilidad y posición de las ruedas](https://www.afro.who.int/sites/default/files/2017-07/wchairs_%20guidelines_en.pdf) (PDF en inglés)
+- [OMS: guía sobre provisión de sillas de ruedas, 2023, con la prueba y el ajuste individual](https://www.who.int/publications/i/item/9789240074521/) (en inglés)`
   },
 
   /* ── 28. ORTESIS ── */
@@ -1328,7 +1330,7 @@ Antes de recomendar una rodillera, en ortopedia valoramos qué estructura está 
     id: 29,
     cat: 'dolor',
     title: 'Hernia de disco lumbar: qué puedes hacer antes de plantearte la cirugía',
-    excerpt: 'Muchas hernias de disco mejoran sin cirugía, pero eso no significa que no haya que hacer nada. Te explico qué incluye el manejo conservador, qué se puede esperar de una faja y qué señales no pueden esperar.',
+    excerpt: 'Muchas hernias de disco mejoran sin cirugía, pero eso no significa que no haya que hacer nada. Te explico qué incluye el manejo conservador, qué papel tiene la ortopedia y qué señales no pueden esperar.',
     date: '4 sep 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
@@ -1361,9 +1363,11 @@ El disco intervertebral actúa como amortiguador entre las vértebras. Está for
 
 **Fisioterapia y ejercicio**: cuando el dolor lo permite, ayudan a recuperar movimiento y confianza. El programa se adapta a cada persona.
 
-**Ortesis lumbar**: la guía NICE recomienda no ofrecer fajas ni corsés para tratar la lumbalgia, con o sin ciática. Por eso no la presento como parte habitual del tratamiento. Si el facultativo la prescribe por un motivo concreto, en ortopedia se toma la medida y se ajusta a esa indicación.
+**Fajas, corsés y plantillas**: la guía británica NICE los desaconseja para tratar el dolor lumbar, con o sin ciática. La indicación clínica corresponde al facultativo.
 
-> Si te han prescrito una faja, pregunta para qué actividades, cuántas horas y hasta cuándo. No alargues su uso por tu cuenta.
+> Si ya usas una ortesis prescrita para otro fin, consulta con el facultativo antes de cambiar su uso o dejarla.
+
+Como técnico ortoprotésico, mi papel es realizar el estudio técnico y fabricar o adaptar la pieza según la prescripción.
 
 **Infiltraciones epidurales**: el facultativo puede valorarlas en una ciática aguda e intensa.
 
