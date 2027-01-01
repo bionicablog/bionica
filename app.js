@@ -1209,7 +1209,7 @@ Una plantilla no asegura más rendimiento ni evita por sí sola una lesión. Si 
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['técnico ortoprotésico', 'ortopedia', 'formación', 'prescripción', 'ortesis'],
-    content: `«¿Usted es el médico?» Es una pregunta que me han hecho muchas veces. La respuesta es no. Soy técnico ortoprotésico. Y si no sabes muy bien qué significa eso, no te preocupes: no eres el único.
+    content: `«¿Usted es el médico?» Me lo preguntan. La respuesta es no. Soy técnico ortoprotésico. Y si no sabes muy bien qué significa eso, no te preocupes: no eres el único.
 
 ## Qué estudia un técnico ortoprotésico
 
@@ -1219,11 +1219,17 @@ No es una carrera universitaria. Prepara para diseñar, elaborar y adaptar ortes
 
 ## Lo que hago y lo que no hago
 
-**El facultativo** hace la valoración clínica, diagnostica y prescribe.
+**El facultativo** hace la valoración clínica, diagnostica e indica el tratamiento.
 
-**Yo no diagnostico ni prescribo.** Recojo información, observo, hago el estudio técnico y fabrico o adapto el producto según lo indicado. Después compruebo el ajuste contigo.
+**Yo no diagnostico ni prescribo.** Recojo información, observo, hago el estudio técnico y fabrico o adapto la pieza según lo indicado. Después la pruebo contigo y reviso el ajuste.
 
 > Cuando hablo de «valoración técnica» me refiero a cómo apoyas, cómo caminas y cómo te queda la pieza. No es un diagnóstico.
+
+## Si la adaptación no va bien
+
+A veces algo de la prescripción resulta difícil de aplicar o la persona no lo tolera. Entonces lo comento con el facultativo que la indicó, le explico lo que he observado y le propongo alternativas.
+
+**La decisión clínica sigue siendo suya.** No cambio por mi cuenta lo prescrito, ni doy por bueno un ajuste que te causa molestias. Después te explico lo que se ha decidido.
 
 ## Cómo trabajo cuando vienes
 
@@ -1241,7 +1247,7 @@ Si falta una valoración clínica, remito el informe al facultativo. Lo explico 
 
 ## Cómo encajo con el resto del equipo
 
-**Con el facultativo**: valora, diagnostica y prescribe. Yo llevo esa prescripción a una pieza concreta. Si veo que algo no encaja con la persona o con su calzado, lo hablo con quien la ha prescrito.
+**Con el facultativo**: valora, diagnostica y prescribe. Yo llevo esa prescripción a una pieza concreta y le cuento lo que observo en la prueba.
 
 **Con fisioterapia**: trabaja el movimiento y la recuperación. Yo me ocupo de que la ortesis o la plantilla se ajuste a lo indicado.
 
@@ -1848,7 +1854,9 @@ Entonces, ¿cuándo importa? ¿Y quién decide si se pone un alza?
 
 ## Cómo se mide
 
-Se puede medir de pie, colocando alzas de altura conocida bajo la pierna corta hasta nivelar la pelvis. La cinta métrica orienta, pero tiene margen de error. Si hace falta más precisión, el facultativo puede pedir una radiografía u otra prueba de imagen.
+Se puede medir de pie, colocando alzas de altura conocida bajo la pierna corta hasta nivelar la pelvis. La cinta métrica orienta, pero tiene margen de error. Si hace falta más precisión, el facultativo puede pedir una prueba de imagen.
+
+Si en el taller observamos una posible diferencia entre las piernas, te recomendamos que la valore el facultativo. Si procede, indicará una **telemetría**, una radiografía que permite medir la longitud de las piernas.
 
 ## ¿A partir de qué diferencia se corrige?
 
@@ -1856,11 +1864,11 @@ No hay una cifra que sirva para todos. Las diferencias de más de 2 cm son las q
 
 Una revisión de 2018 encontró que las alzas podían reducir el dolor y mejorar la función en adultos con dismetría y dolor. La calidad de esos estudios era baja, y faltan datos para saber desde qué diferencia conviene corregir y con qué pauta.
 
-**La altura viene indicada en la prescripción.** También si se corrige toda la diferencia o solo una parte, y si se hace por etapas. Yo no la calculo por mi cuenta.
+**La altura siempre la prescribe el facultativo.** También le corresponde decidir si se corrige toda la diferencia o solo una parte, y si se hace por etapas. En el taller decido cómo incorporar esa altura al zapato.
 
 ## Qué hago yo: que esa altura quepa en tu zapato
 
-Con la altura indicada, miro el calzado que vas a usar:
+Con la altura prescrita, miro el calzado que vas a usar:
 
 - **Hasta unos 1,5 cm**: suelo valorar una adaptación interior
 - **Si hace falta más altura o el zapato queda justo**: me fijo sobre todo en la **altura de la caña**. Al subir el talón, el pie puede quedarse sin sujeción
@@ -1895,14 +1903,12 @@ Pide valoración médica si notas que una pierna parece más corta y antes no lo
     id: 33,
     cat: 'dolor',
     title: 'Ese dolor en la parte delantera del pie: qué puede ser y cuándo consultar',
-    excerpt: 'Duele donde los dedos se unen al resto del pie. A veces es como pisar una piedra que no existe. Te explico qué se entiende por metatarsalgia, qué miro en el zapato y cuándo conviene consultar.',
+    excerpt: 'Duele donde los dedos se unen al resto del pie, sobre todo al caminar o al pasar mucho rato de pie. Te explico qué se entiende por metatarsalgia, qué miro en el zapato y cuándo conviene consultar.',
     date: '16 oct 2025',
     readTime: '6 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     tags: ['metatarsalgia', 'pie', 'dolor planta', 'plantilla', 'biomecánica', 'pies'],
-    content: `Una de las descripciones que más escucho es: «es como si tuviera una piedra pequeña dentro del zapato, pero me lo quito y no hay nada».
-
-Cuando el dolor está en la parte delantera de la planta, justo detrás de los dedos, se habla de **metatarsalgia**. Es el nombre de una zona que duele, no de una causa. Suele notarse más al caminar, al pasar mucho rato de pie o con algunos zapatos.
+    content: `Cuando el dolor está en la parte delantera de la planta, justo detrás de los dedos, se habla de **metatarsalgia**. Es el nombre de una zona que duele, no de una causa. Suele notarse más al caminar, al pasar mucho rato de pie o con algunos zapatos.
 
 ## Por qué duele ahí
 
@@ -1919,7 +1925,7 @@ Tienes una explicación más general en [Metatarsalgia: por qué duele la planta
 
 ## Una cosa aparte: el neuroma de Morton
 
-Es un engrosamiento del tejido que rodea un nervio del pie. Puede dar un dolor quemante o como un pinchazo entre el tercer y el cuarto dedo, a veces con hormigueo. También puede notarse como una piedra en el zapato, así que esa sensación no basta para distinguirlo. El diagnóstico lo hace el facultativo.
+Es un engrosamiento del tejido que rodea un nervio del pie. Puede dar un dolor quemante o como un pinchazo entre el tercer y el cuarto dedo, a veces con hormigueo. Lo que notas no basta para distinguirlo de otras causas. El diagnóstico lo hace el facultativo.
 
 ## Qué miro en tu calzado
 
@@ -1936,7 +1942,7 @@ Lo cuento con más detalle en [Cómo elegir bien el calzado](/bionica/como-elegi
 
 El facultativo puede prescribir una plantilla con un apoyo metatarsal, una pieza que se coloca **detrás** de la zona que duele, no justo debajo. Busca repartir la carga de otra manera.
 
-La fabrico o la adapto a esa indicación y compruebo que quepa en el zapato. Con la plataforma puedo comparar los apoyos antes y durante la prueba. Eso describe un cambio técnico, no garantiza que el dolor desaparezca.
+La fabrico o la adapto a esa indicación y compruebo que quepa en el zapato. Cuando la plantilla se ha hecho a partir de un estudio de la pisada, siempre comparo los apoyos durante la prueba. Eso describe un cambio técnico, no garantiza que el dolor desaparezca.
 
 Si el apoyo se clava, roza o aparece una molestia nueva, hay que revisar el ajuste.
 
@@ -2013,7 +2019,7 @@ Cuando hay síntomas y el pie plano es la causa, la plantilla actúa sosteniendo
     tags: ['muñequera', 'ortesis miembro superior', 'codo', 'hombro', 'túnel carpiano', 'ortesis'],
     content: `**En la ilustración:** la banda que aparece bajo el codo es una **banda de epicondilitis**. No es una codera, y no indica cómo se coloca cualquier producto para el codo.
 
-Hay una frase que repito bastante: «el problema no es el producto, es que nadie te explicó cómo usarlo». Con las ortesis de muñeca, codo y hombro pasa a menudo, porque se parecen entre sí y no hacen lo mismo.
+Las ortesis de muñeca, codo y hombro pueden parecerse entre sí, pero no hacen lo mismo. También importa cómo se colocan. Si aparece una molestia, revisamos las dos cosas: cómo queda la ortesis y cómo te la pones.
 
 ## Muñeca: no todas las muñequeras hacen lo mismo
 
@@ -2044,7 +2050,7 @@ En muchos dolores de hombro sin lesión reciente, dejar de moverlo del todo pued
 
 **El facultativo** valora qué te pasa y prescribe la ortesis: qué articulación hay que sujetar, en qué posición y durante cuánto tiempo.
 
-**En el taller** compruebo la talla, que la pieza quede en la posición indicada y que no apriete ni roce donde no debe. También te enseño a ponértela y quitártela.
+**En la entrega** compruebo la talla, la posición y los puntos de presión, y te enseño a ponértela y quitártela. Adapto la prueba al producto y a la persona.
 
 Una prefabricada puede ser suficiente en muchos casos. La medida puede tener sentido si la forma de la mano o del brazo no encaja en las tallas o si la prescripción pide una posición concreta. A medida no quiere decir mejor para todo.
 
@@ -2312,7 +2318,7 @@ Lo habitual es empezar sin cirugía, con cambios en la actividad y un programa d
 
 **¿Y una plantilla?** Una revisión de estudios publicada en 2011 no encontró una ventaja clara de las ortesis plantares frente a unas plantillas simples o la fisioterapia en este dolor. En uno de los ensayos hubo mejoría a las seis semanas, pero no se mantenía al año. Por eso no prometo que una plantilla lo resuelva.
 
-Si el facultativo la prescribe, la fabrico o la adapto a ese objetivo. Con la plataforma puedo comparar el apoyo y la marcha durante la prueba. Eso describe un resultado técnico, no demuestra que la rodilla vaya a dejar de doler.
+Si el facultativo la prescribe, la fabrico o la adapto a ese objetivo. Cuando la plantilla se ha hecho a partir de un estudio de la pisada, siempre comparo los apoyos durante la prueba. Eso describe un resultado técnico, no demuestra que el dolor vaya a desaparecer.
 
 ## Cuándo consultar
 
