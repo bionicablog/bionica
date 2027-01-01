@@ -39,12 +39,53 @@ function makeSVG(cat) {
    Campos obligatorios: id, cat, title, excerpt, date, readTime, author, content
    Campos opcionales:   image, photo, tags
    photo: para fotos reales. { w, h, alt, caption } con el tamaño en píxeles, el texto
-   alternativo y el pie. La foto se ve entera en lugar de recortada.
+   alternativo y el pie; bg (opcional) es el color de relleno de la tarjeta. La foto se ve entera en lugar de recortada.
    Para añadir un artículo nuevo: copia el bloque de uno existente,
-   cambia el id (número siguiente), rellena los campos y añádelo al final del array.
+   cambia el id (número siguiente), rellena los campos y añádelo al PRINCIPIO del array:
+   el orden del array es el de la portada y el de «Recientes».
    Categorías disponibles: dolor · mayores · deporte · movilidad · consejos
 ══════════════════════════════════════════ */
 const POSTS = [
+  /* ── 45. CONSEJOS ── */
+  {
+    id: 45,
+    cat: 'consejos',
+    title: 'Del molde a la pieza: así hacemos un corsé Chêneau',
+    excerpt: 'Qué pasa entre el escaneo del tronco y la primera prueba de un corsé hecho a medida.',
+    date: '1 ene 2027',
+    readTime: '3 min',
+    author: 'Julián Urrea — Técnico Ortoprotésico',
+    image: '/bionica/corse-cheneau-y-molde.jpg',
+    photo: { w: 1088, h: 930, alt: 'Corsé Chêneau estampado junto al molde blanco de espuma', caption: 'Corsé Chêneau de plástico y positivo de espuma usado como molde para el termoformado. Foto del taller, con el fondo retocado.' },
+    tags: ['corsé', 'Chêneau', 'escoliosis', 'ortesis a medida', 'taller'],
+    content: `En la primera prueba de un corsé Chêneau, una de las cosas que te pido es que te sientes. De pie, el borde de la ingle puede parecer que queda bien. Al sentarte, puede empezar a molestar. Para llegar a esa prueba ya hemos tomado la forma del tronco, preparado el diseño y fabricado el corsé. Aun así, ese gesto puede decidir dónde hacemos el último recorte.
+
+El Chêneau es un corsé rígido que puede prescribirse en algunas escoliosis durante el crecimiento. Cuándo se plantea y qué señales conviene revisar lo explico en [Escoliosis en adolescentes](/bionica/escoliosis-en-adolescentes-cuando-es-necesario-un-corse-y).
+
+## Primera visita: tomar la forma del tronco
+
+Partimos de la prescripción del facultativo. Según el caso, recogemos la forma del tronco con medidas manuales o con un escáner 3D. Si la persona puede colaborar durante la toma, normalmente usamos el escáner.
+
+Con esa información preparamos en el taller un modelo del tronco que ya incorpora las correcciones previstas. A esa forma la llamamos el **positivo**. Cuando ves el molde de espuma de la foto, estás viendo el resultado de ese diseño.
+
+## Del positivo de espuma al corsé de plástico
+
+Enviamos nuestro diseño para que fresen el positivo en espuma. Ese es el paso que encargamos fuera. Cuando el molde vuelve, en nuestro taller damos forma al plástico al vacío sobre la espuma.
+
+La espuma nos sirve de molde. La pieza que te llevas es la de plástico, con la forma que hemos preparado para guiar el tronco hacia la posición prevista en la prescripción.
+
+## Segunda visita: la prueba y el recorte
+
+Primero compruebo cómo queda el corsé en conjunto. Luego te pido que te sientes y me fijo especialmente en **las axilas y las ingles**. Si un borde molesta, reviso dónde puedo recortarlo para que la pieza resulte lo más cómoda posible y mantenga el efecto previsto.
+
+Si tenemos tiempo de terminar los retoques en esa visita, puedes llevártelo el mismo día. Si hace falta rematar la pieza, la entrega suele quedar para el día siguiente.
+
+## Después de la entrega
+
+En el taller solemos revisar el ajuste al mes y a los tres meses. Según el caso, podemos hacer otra revisión a los seis. Si aparece una molestia o un problema de ajuste, adelantamos la cita.
+
+Muchas personas no llegan a la revisión de los doce meses con el mismo corsé. Para entonces, el facultativo puede haber dado por terminado el tratamiento o el crecimiento puede hacer necesario fabricar otro. El calendario de revisión se adapta a la persona y al seguimiento indicado.`
+  },
   /* ── 1. DOLOR Y POSTURA ── */
   {
     id: 1,
@@ -2069,7 +2110,7 @@ Pide **valoración médica** si el dolor empeora, vuelve una y otra vez, lleva d
     readTime: '7 min',
     author: 'Julián Urrea — Técnico Ortoprotésico',
     image: '/bionica/zapatos-con-alza.jpg',
-    photo: { w: 1088, h: 600, alt: 'Par de zapatos de cordones: uno lleva la suela mucho más alta que el otro', caption: 'Zapatos con una elevación por fuera, en la suela de uno de ellos. Foto del taller, con el fondo y el tono retocados.' },
+    photo: { w: 1600, h: 880, bg: '#db586a', alt: 'Par de zapatos de cordones: uno lleva la suela mucho más alta que el otro', caption: 'Zapatos con una elevación por fuera, en la suela de uno de ellos. Foto del taller.' },
     tags: ['alza ortopédica', 'dismetría', 'pierna corta', 'plantilla', 'biomecánica'],
     content: `Tener una pierna algo más larga que la otra, lo que se llama **dismetría**, es muy frecuente. Más de la mitad de la población tiene una pequeña diferencia, y lo normal es que no dé problemas.
 
@@ -2937,49 +2978,8 @@ Si el dolor lleva dos semanas sin mejorar, pide valoración médica.
 - [AAOS: cómo encontrar un zapato que ajuste bien](https://orthoinfo.aaos.org/en/staying-healthy/shoes-finding-the-right-fit/) (en inglés)`
   },
 
-  /* ── 45. CONSEJOS ── */
-  {
-    id: 45,
-    cat: 'consejos',
-    title: 'Del molde a la pieza: así hacemos un corsé Chêneau',
-    excerpt: 'Qué pasa entre el escaneo del tronco y la primera prueba de un corsé hecho a medida.',
-    date: '1 ene 2027',
-    readTime: '3 min',
-    author: 'Julián Urrea — Técnico Ortoprotésico',
-    image: '/bionica/corse-cheneau-y-molde.jpg',
-    photo: { w: 1088, h: 930, alt: 'Corsé Chêneau estampado junto al molde blanco de espuma', caption: 'Corsé Chêneau de plástico y positivo de espuma usado como molde para el termoformado. Foto del taller, con el fondo retocado.' },
-    tags: ['corsé', 'Chêneau', 'escoliosis', 'ortesis a medida', 'taller'],
-    content: `En la primera prueba de un corsé Chêneau, una de las cosas que te pido es que te sientes. De pie, el borde de la ingle puede parecer que queda bien. Al sentarte, puede empezar a molestar. Para llegar a esa prueba ya hemos tomado la forma del tronco, preparado el diseño y fabricado el corsé. Aun así, ese gesto puede decidir dónde hacemos el último recorte.
-
-El Chêneau es un corsé rígido que puede prescribirse en algunas escoliosis durante el crecimiento. Cuándo se plantea y qué señales conviene revisar lo explico en [Escoliosis en adolescentes](/bionica/escoliosis-en-adolescentes-cuando-es-necesario-un-corse-y).
-
-## Primera visita: tomar la forma del tronco
-
-Partimos de la prescripción del facultativo. Según el caso, recogemos la forma del tronco con medidas manuales o con un escáner 3D. Si la persona puede colaborar durante la toma, normalmente usamos el escáner.
-
-Con esa información preparamos en el taller un modelo del tronco que ya incorpora las correcciones previstas. A esa forma la llamamos el **positivo**. Cuando ves el molde de espuma de la foto, estás viendo el resultado de ese diseño.
-
-## Del positivo de espuma al corsé de plástico
-
-Enviamos nuestro diseño para que fresen el positivo en espuma. Ese es el paso que encargamos fuera. Cuando el molde vuelve, en nuestro taller damos forma al plástico al vacío sobre la espuma.
-
-La espuma nos sirve de molde. La pieza que te llevas es la de plástico, con la forma que hemos preparado para guiar el tronco hacia la posición prevista en la prescripción.
-
-## Segunda visita: la prueba y el recorte
-
-Primero compruebo cómo queda el corsé en conjunto. Luego te pido que te sientes y me fijo especialmente en **las axilas y las ingles**. Si un borde molesta, reviso dónde puedo recortarlo para que la pieza resulte lo más cómoda posible y mantenga el efecto previsto.
-
-Si tenemos tiempo de terminar los retoques en esa visita, puedes llevártelo el mismo día. Si hace falta rematar la pieza, la entrega suele quedar para el día siguiente.
-
-## Después de la entrega
-
-En el taller solemos revisar el ajuste al mes y a los tres meses. Según el caso, podemos hacer otra revisión a los seis. Si aparece una molestia o un problema de ajuste, adelantamos la cita.
-
-Muchas personas no llegan a la revisión de los doce meses con el mismo corsé. Para entonces, el facultativo puede haber dado por terminado el tratamiento o el crecimiento puede hacer necesario fabricar otro. El calendario de revisión se adapta a la persona y al seguimiento indicado.`
-  },
-]; /* ← FIN DEL ARRAY. Para añadir un artículo nuevo, copia uno de los bloques
-      anteriores justo antes de este comentario y rellena los campos. El id debe
-      ser único y mayor que el anterior. */
+]; /* ← FIN DEL ARRAY. Los artículos nuevos van al principio, justo después de
+      «const POSTS = [». El id debe ser único y mayor que los demás. */
 
 
 /* ═══════════════════════════════
@@ -3257,7 +3257,7 @@ function renderCard(p, featured) {
   const img = p.image || makeSVG(p.cat);
   return `
     <div class="post-card ${featured ? 'featured' : ''}" onclick="openPost(${p.id})">
-      <div class="post-thumb${p.photo ? ' foto' : ''}">
+      <div class="post-thumb${p.photo ? ' foto' : ''}"${p.photo?.bg ? ` style="background:${p.photo.bg}"` : ''}>
         <img src="${img}" alt="${p.photo ? p.photo.alt : p.title}" onerror="this.src='${makeSVG(p.cat)}'">
       </div>
       <div>
